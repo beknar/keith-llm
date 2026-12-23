@@ -1,0 +1,48 @@
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing WG_Party_Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): corerulebook/WG_Party_Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Black Crusade/Sheets and Supplements/CharacterSheetHighRes.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of Dark Heresy - Heed the Higher Call (Ascension Companion).pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Dark Heresy/First Edition/Rulebooks/Dark Heresy - Heed the Higher Call (Ascension Companion).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Dark Heresy/First Edition/Sheets and Supplements/Character Sheets/Character Sheet - 5 pages - official.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Dark Heresy/First Edition/Sheets and Supplements/Character Sheets/Character Sheet - writable lite.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Dark Heresy/First Edition/Sheets and Supplements/Character Sheets/Character Sheet - writable.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Dark Heresy/First Edition/Sheets and Supplements/Character Sheets/ascension-character-sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Dark Heresy/Second Edition/DH 2E - Character Creation Tables.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Dark Heresy/Second Edition/DH 2E - Random Character Background Tables.pdf
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/warhammer 40k/rpg.rem.uz/Warhammer 40,000 RPGs/Deathwatch/Rulebooks/Deathwatch - Honour the Chapter.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Cannot find "/Root" key in trailer
+WARNING pypdf._reader: Searching object with "/Catalog" key
+WARNING keith_llm.data.convert: conversion failed for rpg.rem.uz/Warhammer 40,000 RPGs/Deathwatch/Rulebooks/Deathwatch - Honour the Chapter.pdf: Cannot find Root object in pdf
+WARNING pypdf._reader: EOF marker seems truncated
+WARNING keith_llm.data.convert: conversion failed for rpg.rem.uz/Warhammer 40,000 RPGs/Deathwatch/Rulebooks/Deathwatch - Mark of the Xenos.pdf: startxref not found
+INFO keith_llm.data.pdf_layout: OCR: 43/120 pages of DH 1e Alt. Career Ranks Compilation.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Homebrew megafolder/DH 1e Alt. Career Ranks Compilation.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Only War/Sheets and Supplements/Only War Character Sheet (high-res).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Only War/Sheets and Supplements/Only War Squad Sheet (high-res).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Rogue Trader/Sheets and Supplements/Rogue Trader - Character Sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Rogue Trader - Planetary Characteristic Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Rogue Trader/Sheets and Supplements/Rogue Trader - Planetary Characteristic Sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Rogue Trader - Ship Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Rogue Trader/Sheets and Supplements/Rogue Trader - Ship Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Rogue Trader/Sheets and Supplements/Rogue Trader - Soul Reaver Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Warhammer 40,000 RPGs/Rogue Trader/Sheets and Supplements/Rogue Trader - Weirdboy Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): wg_battlemaps.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/385 pages of CB72600_Wrath_and_Glory_Core_Rulebook_v2.1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing WG_Character_Sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing WG_Party_Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): wrathandglory_corerulebook.zip/corerulebook/WG_Party_Sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing W_G-Character-Sheet-Print-Friendly.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing W_G-Character-Sheet_Calculating.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing W_G-Character-Sheet_Fillable.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/458 pages of Wrath__Glory_Core_Rules_v1_180829.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 8, 'cached': 177, 'rejected': 19, 'skipped': 2, 'archives': 2, 'failed': 2}
+{
+  "converted": 8,
+  "cached": 177,
+  "rejected": 19,
+  "skipped": 2,
+  "archives": 2,
+  "failed": 2
+}

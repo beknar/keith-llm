@@ -1,0 +1,18 @@
+INFO keith_llm.data.pdf_layout: OCR: 9/10 pages of 3e Page Backgrounds.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Edition/3e Page Backgrounds.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Custom Covers/Original Dungeons & Dragons - Print on Parchment/Chainmail Cover.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of ODD Supplement II.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Custom Covers/Original Dungeons & Dragons - Print on Parchment/ODD Supplement II.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of ODD Swords & Spells.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Custom Covers/Original Dungeons & Dragons - Print on Parchment/ODD Swords & Spells.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Custom Covers/Original Dungeons & Dragons - Print on Parchment/Whitebox Cover.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Custom Covers/Original Dungeons & Dragons - Print on Parchment/Woodbox Cover.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 14, 'rejected': 6, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 14,
+  "rejected": 6,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

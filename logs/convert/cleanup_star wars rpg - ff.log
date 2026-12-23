@@ -1,0 +1,32 @@
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Tokens.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/[SWA01] Beginner Game/Tokens/Tokens.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/NoSafeHaven/Brek_Token.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/NoSafeHaven/Nuala_Token.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/NoSafeHaven/ThrantaBlue_Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Maps/sot_alleyway.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Maps/sot_overview.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Maps/sot_roadblock.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Maps/sot_vehicles_int.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Maps/sot_vehicles_noint.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/ShadowOverTarkintown_Cover.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Tokens/264Token.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Tokens/HendrickToken.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Tokens/LiauToken.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Tokens/LonaToken.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Tokens/MeegoToken.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Age Of Rebellion/adventure downloads/ShadowOverTarkintown_CompletePackage/Tokens/UgnaughtToken.png
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Force and Destiny/[SWF01] Beginner Game/Maps/Maps.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Tokens.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Force and Destiny/[SWF01] Beginner Game/Tokens/Tokens.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Tokens.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Force and Destiny/[swr09] the force awakens - beginner game/Tokens/Tokens.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 196, 'rejected': 19, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 196,
+  "rejected": 19,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

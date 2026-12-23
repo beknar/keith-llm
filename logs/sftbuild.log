@@ -1,0 +1,7 @@
+INFO keith_llm.sft.build: SFT dataset written to data/sft/sft.jsonl: {'total': 3023, 'seed': 16, 'grounded': 3007, 'generator': 'both'}
+{
+  "total": 3023,
+  "seed": 16,
+  "grounded": 3007,
+  "generator": "both"
+}

@@ -1,0 +1,41 @@
+INFO keith_llm.data.pdf_layout: OCR: 11/98 pages of A Guide to the Astral Plane.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/98 pages of A Guide to the Ethereal Plane.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 43/43 pages of A Player's Primer to the Outlands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 190/190 pages of Dead Gods.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/70 pages of Doors to the Unknown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Faces of Evil, The Fiends.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 133/133 pages of Faction War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/74 pages of Fires of Dis.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/74 pages of Harbinger House.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 55/256 pages of Hellbound, The Blood War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/42 pages of In the Abyss.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/131 pages of In the Cage, A Guide to Sigil.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/130 pages of Monstrous Compendium - Planescape Appendix I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 23/130 pages of Monstrous Compendium - Planescape Appendix II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of Monstrous Compendium - Planescape Appendix III.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 195/195 pages of On Hallowed Ground.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 257/257 pages of Planes of Chaos.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 246/246 pages of Planes of Conflict.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 247/247 pages of Planes of Law.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/254 pages of Planescape - Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Planescape Conspectus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/42 pages of Rapture.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/70 pages of Something Wild.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/130 pages of Tales From the Infinite Staircase.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 40/40 pages of The Deva Spark.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/42 pages of The Eternal Boundary.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/170 pages of The Factol's Manifesto.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/129 pages of The Great Modron March.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of The Inner Planes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/162 pages of The Planewalkers Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/132 pages of Uncaged, Faces of Sigil.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/146 pages of Well of Worlds.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 33, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 33,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

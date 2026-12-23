@@ -1,0 +1,21 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/one page dungeons/1PDC 2009/Rob Lang - Green Oyster.pdf (No /Root object! - Is this really a PDF?); falling back to pypdf
+WARNING keith_llm.data.convert: conversion failed for 1PDC 2009/Rob Lang - Green Oyster.pdf: Cannot read an empty file
+INFO keith_llm.data.convert: discarded (unreadable / no text): OPDC 2018/E129_MatthewHarveyKatieLoganSylviaGhallagher_SilksandSubterfuge.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): OPDC 2018/E136_V2_JesseDavid_RiverGorgeGauntlet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): OPDC 2018/E157_DirkDetweilerLeichty_Hell-ShrinePilgrimage.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of E21_ShaneStarkey_GoblinGrotto.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing E21_ShaneStarkey_GoblinGrotto.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): OPDC 2018/E21_ShaneStarkey_GoblinGrotto.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of E40_EshanMitra_TheLairofthePunUsher.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing E40_EshanMitra_TheLairofthePunUsher.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): OPDC 2018/E40_EshanMitra_TheLairofthePunUsher.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): OPDC 2018/E66_RogerSGSorolla_BeneaththeNamelessTowersoftheKremlin.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 268, 'rejected': 6, 'skipped': 1, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 268,
+  "rejected": 6,
+  "skipped": 1,
+  "archives": 0,
+  "failed": 1
+}

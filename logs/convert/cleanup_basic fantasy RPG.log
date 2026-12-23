@@ -1,0 +1,24 @@
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Checkboxes-r1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): GM Aids/Checkboxes-r1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): GM Aids/Five-Eighths-Hex-by-Michael-Sutherland-r1.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Five-Eighths-Hex-by-Michael-Sutherland-r1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Five-Eighths-Hex-by-Michael-Sutherland-r1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): GM Aids/Five-Eighths-Hex-by-Michael-Sutherland-r1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): GM Aids/Five-Eighths-Hex-by-Michael-Sutherland-r1.png
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Hex-Paper-by-Harry-Schurr.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): GM Aids/Hex-Paper-by-Harry-Schurr.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Quarter-Inch-Mapping-Paper-r1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Quarter-Inch-Mapping-Paper-r1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): GM Aids/Quarter-Inch-Mapping-Paper-r1.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Character-Sheet-by-James-V-West-r1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Character-Sheet-by-James-V-West-r1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): character sheets/Character-Sheet-by-James-V-West-r1.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 105, 'rejected': 7, 'skipped': 69, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 105,
+  "rejected": 7,
+  "skipped": 69,
+  "archives": 0,
+  "failed": 0
+}

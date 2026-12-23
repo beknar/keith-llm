@@ -1,0 +1,25 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of counters-F.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): counters-F.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of hexmat.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): hexmat.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of markers.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): markers.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of counters-E.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of counters-F.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): mjg0160.zip/counters-F.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of hexmat.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): mjg0160.zip/hexmat.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of markers.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): mjg0160.zip/markers.pdf
+INFO keith_llm.data.pdf_layout: OCR: 4/98 pages of mjg0160.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): mjg0160.zip/sample_ships.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): sample_ships.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 7, 'cached': 7, 'rejected': 8, 'skipped': 0, 'archives': 1, 'failed': 0}
+{
+  "converted": 7,
+  "cached": 7,
+  "rejected": 8,
+  "skipped": 0,
+  "archives": 1,
+  "failed": 0
+}

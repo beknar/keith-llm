@@ -1,0 +1,11 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of The Otherlands.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Lords Of Gossamer And Shadow/Gossamer Worlds/The Otherlands.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 58, 'rejected': 1, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 58,
+  "rejected": 1,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,1101 @@
+=== parallel convert start: Thu Jul 16 12:57:25 AM UTC 2026 ===
+folders: 135
+[00:57:25] START  cypher
+[00:57:25] START  red tide
+[00:57:25] START  Kult
+[00:57:25] START  heavy gear
+[00:57:25] START  castle zagyg
+[00:57:25] START  one dice system
+[00:57:25] START  starfire
+[00:57:25] START  Northwinter Press - Mystical Kingdom of Monsters
+[00:57:25] START  Tenra Bansho Zero
+[00:57:25] START  gamma zine
+[00:57:25] START  cyberpunk
+[00:57:25] START  star wars weg d6
+[00:57:25] START  demigods
+[00:57:25] START  ICONS RPG
+[00:57:25] START  capes cowls and villains foul
+[00:57:25] START  continuum
+[00:57:25] DONE   capes cowls and villains foul (exit 0)
+[00:57:25] START  nightmare underneath
+[00:57:25] DONE   Northwinter Press - Mystical Kingdom of Monsters (exit 0)
+[00:57:25] DONE   Tenra Bansho Zero (exit 0)
+[00:57:25] START  forge engine
+[00:57:25] START  eaba
+[00:57:28] DONE   ICONS RPG (exit 0)
+[00:57:28] START  d&d Homebrew Design
+[00:57:39] DONE   gamma zine (exit 0)
+[00:57:39] START  city of mist
+[00:57:45] DONE   Kult (exit 0)
+[00:57:45] START  index card RPG
+[00:57:53] DONE   forge engine (exit 0)
+[00:57:53] START  Odyssey of the Dragonlords Kickstarter
+[00:58:35] DONE   city of mist (exit 0)
+[00:58:35] START  sword of cepheus 2e
+[00:58:39] DONE   demigods (exit 0)
+[00:58:39] START  space scoundrels RPG
+[00:59:01] DONE   space scoundrels RPG (exit 0)
+[00:59:01] START  bio-syndrome
+[00:59:07] DONE   bio-syndrome (exit 0)
+[00:59:07] START  Fate
+[00:59:09] DONE   continuum (exit 0)
+[00:59:09] START  dc20
+[00:59:23] DONE   eaba (exit 0)
+[00:59:23] START  dagger - kids RPG
+[00:59:32] DONE   sword of cepheus 2e (exit 0)
+[00:59:32] START  star trek adventures - modiphius
+[00:59:35] DONE   dagger - kids RPG (exit 0)
+[00:59:35] START  Peach Pants Press - Starlit Kingdom
+[00:59:35] DONE   Peach Pants Press - Starlit Kingdom (exit 0)
+[00:59:35] START  open adventure
+[00:59:45] DONE   dc20 (exit 0)
+[00:59:45] START  Amber
+[00:59:50] DONE   Amber (exit 0)
+[00:59:50] START  vs M engine
+[00:59:53] DONE   vs M engine (exit 0)
+[00:59:53] START  lamentations of the flame princess
+[01:00:07] DONE   red tide (exit 0)
+[01:00:07] START  Blade Bind
+[01:00:07] DONE   Blade Bind (exit 0)
+[01:00:07] START  dime adventures
+[01:00:29] DONE   open adventure (exit 0)
+[01:00:29] START  Sparks of Light - Magical Girls and their Allies
+[01:00:29] DONE   Sparks of Light - Magical Girls and their Allies (exit 0)
+[01:00:29] START  d&d 1st ed BECMI
+[01:00:35] DONE   lamentations of the flame princess (exit 0)
+[01:00:35] START  iron kingdoms - warmachine - hordes
+[01:00:39] DONE   one dice system (exit 0)
+[01:00:39] START  basic action super heroes - bash
+[01:00:39] DONE   basic action super heroes - bash (exit 0)
+[01:00:39] START  apocalypse engine 2.0
+[01:01:08] DONE   nightmare underneath (exit 0)
+[01:01:08] START  d&d 1st ed advanced
+[01:01:12] DONE   d&d Homebrew Design (exit 0)
+[01:01:12] START  cyberspace
+[01:02:12] DONE   apocalypse engine 2.0 (exit 0)
+[01:02:12] START  BTRC
+[01:03:48] DONE   BTRC (exit 0)
+[01:03:48] START  true 20
+[01:04:06] DONE   Fate (exit 0)
+[01:04:06] START  eclipse phase
+[01:04:29] DONE   Odyssey of the Dragonlords Kickstarter (exit 0)
+[01:04:29] START  basic fantasy RPG
+[01:04:42] DONE   basic fantasy RPG (exit 0)
+[01:04:42] START  fragged cyberpunk
+[01:04:58] DONE   dime adventures (exit 0)
+[01:04:58] START  Astonishing Swordsmen and Sorcerers of Hyperborea
+[01:04:58] DONE   Astonishing Swordsmen and Sorcerers of Hyperborea (exit 0)
+[01:04:58] START  daredevils
+[01:06:16] DONE   fragged cyberpunk (exit 0)
+[01:06:16] START  d&d Misc
+[01:06:55] DONE   daredevils (exit 0)
+[01:06:55] START  swordfish islands books
+[01:07:40] DONE   true 20 (exit 0)
+[01:07:40] START  humble bundle - solo games
+[01:10:58] DONE   humble bundle - solo games (exit 0)
+[01:10:58] START  legend of the five rings
+[01:11:33] DONE   heavy gear (exit 0)
+[01:11:33] START  star frontiers
+[01:14:01] DONE   star trek adventures - modiphius (exit 0)
+[01:14:01] START  burning wheel
+[01:14:02] DONE   burning wheel (exit 0)
+[01:14:02] START  ironsworn kickstarter - starforged
+[01:16:17] DONE   eclipse phase (exit 0)
+[01:16:17] START  dungeon world
+[01:17:32] DONE   swordfish islands books (exit 0)
+[01:17:32] START  Peach Pants Press - Ruined Empire
+[01:17:32] DONE   Peach Pants Press - Ruined Empire (exit 0)
+[01:17:32] START  d&d 3.5
+[01:18:32] DONE   ironsworn kickstarter - starforged (exit 0)
+[01:18:32] START  RIFTS
+[01:18:38] DONE   RIFTS (exit 0)
+[01:18:38] START  world of darkness
+[01:20:40] DONE   index card RPG (exit 0)
+[01:20:40] START  Feng Shui
+[01:20:40] DONE   Feng Shui (exit 0)
+[01:20:40] START  Exalted
+[01:20:45] DONE   Exalted (exit 0)
+[01:20:45] START  white star
+[01:21:34] DONE   white star (exit 0)
+[01:21:34] START  d20 modern
+[01:27:14] DONE   iron kingdoms - warmachine - hordes (exit 0)
+[01:27:14] START  Shadowrun
+[01:27:14] DONE   Shadowrun (exit 0)
+[01:27:14] START  free league
+[01:27:34] DONE   dungeon world (exit 0)
+[01:27:34] START  battletech
+[01:39:49] DONE   star frontiers (exit 0)
+[01:39:49] START  stars without number
+[01:40:36] DONE   battletech (exit 0)
+[01:40:36] START  dcc rpg
+[01:40:42] DONE   cyberspace (exit 0)
+[01:40:42] START  star wars rpg - ff
+[01:46:52] DONE   d&d Misc (exit 0)
+[01:46:52] START  shadowdark
+[01:48:56] DONE   free league (exit 0)
+[01:48:56] START  cepheus system - traveller clone
+[01:54:16] DONE   stars without number (exit 0)
+[01:54:16] START  d&d rpg-rem
+[01:54:17] DONE   d&d rpg-rem (exit 0)
+[01:54:17] START  d20pfsrd entire collection
+[01:56:14] DONE   cepheus system - traveller clone (exit 0)
+[01:56:14] START  happiest place on earth
+[01:56:46] DONE   happiest place on earth (exit 0)
+[01:56:46] START  torg - eternity
+[01:58:41] DONE   torg - eternity (exit 0)
+[01:58:41] START  old school essentials
+[02:00:10] DONE   castle zagyg (exit 0)
+[02:00:10] START  blood & bronze
+[02:00:15] DONE   blood & bronze (exit 0)
+[02:00:15] START  R Talsorian - Teenagers from Outerspace
+[02:00:15] DONE   R Talsorian - Teenagers from Outerspace (exit 0)
+[02:00:15] START  starfinder
+[02:02:07] DONE   shadowdark (exit 0)
+[02:02:07] START  d&d 3e
+_: line 4: 2385468 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[02:05:46] DONE   starfire (exit 0)
+[02:05:46] START  diceless
+[02:06:02] DONE   diceless (exit 0)
+[02:06:02] START  mad manticore of prismatic peak - mortzengersturm
+[02:06:33] DONE   mad manticore of prismatic peak - mortzengersturm (exit 0)
+[02:06:33] START  ova
+[02:08:41] DONE   ova (exit 0)
+[02:08:41] START  tiny d6
+[02:09:00] DONE   old school essentials (exit 0)
+[02:09:00] START  Black Hack
+[02:09:14] DONE   starfinder (exit 0)
+[02:09:14] START  traveller
+[02:09:32] DONE   Black Hack (exit 0)
+[02:09:32] START  monarchies of mau
+[02:09:45] DONE   monarchies of mau (exit 0)
+[02:09:45] START  bladestorm
+[02:10:21] DONE   bladestorm (exit 0)
+[02:10:21] START  cepheus deluxe kickstarter
+[02:14:25] DONE   world of darkness (exit 0)
+[02:14:25] START  deadlands
+[02:17:08] DONE   cepheus deluxe kickstarter (exit 0)
+[02:17:08] START  daggerheart
+=== parallel convert start: Thu Jul 16 06:25:41 PM UTC 2026 ===
+folders: 135
+[18:25:41] START  cypher
+[18:25:41] START  red tide
+[18:25:41] START  Kult
+[18:25:41] START  one dice system
+[18:25:41] START  heavy gear
+[18:25:41] START  castle zagyg
+[18:25:41] START  starfire
+[18:25:41] START  Tenra Bansho Zero
+[18:25:41] DONE   red tide (exit 0)
+[18:25:41] DONE   Tenra Bansho Zero (exit 0)
+[18:25:41] DONE   heavy gear (exit 0)
+[18:25:41] START  Northwinter Press - Mystical Kingdom of Monsters
+[18:25:41] START  gamma zine
+[18:25:41] START  cyberpunk
+[18:25:41] DONE   Northwinter Press - Mystical Kingdom of Monsters (exit 0)
+[18:25:41] START  demigods
+[18:25:41] DONE   gamma zine (exit 0)
+[18:25:41] START  star wars weg d6
+[18:25:41] DONE   demigods (exit 0)
+[18:25:41] START  capes cowls and villains foul
+[18:25:41] DONE   capes cowls and villains foul (exit 0)
+[18:25:41] START  ICONS RPG
+[18:25:43] DONE   one dice system (exit 0)
+[18:25:43] START  continuum
+[18:25:43] DONE   ICONS RPG (exit 0)
+[18:25:43] START  nightmare underneath
+[18:25:43] DONE   continuum (exit 0)
+[18:25:43] START  forge engine
+[18:25:43] DONE   nightmare underneath (exit 0)
+[18:25:43] START  eaba
+[18:25:44] DONE   eaba (exit 0)
+[18:25:44] START  d&d Homebrew Design
+[18:25:46] DONE   forge engine (exit 0)
+[18:25:46] START  city of mist
+[18:25:46] DONE   city of mist (exit 0)
+[18:25:46] START  index card RPG
+[18:25:55] DONE   Kult (exit 0)
+[18:25:55] START  Odyssey of the Dragonlords Kickstarter
+[18:25:57] DONE   d&d Homebrew Design (exit 0)
+[18:25:57] START  sword of cepheus 2e
+[18:26:02] DONE   sword of cepheus 2e (exit 0)
+[18:26:02] START  space scoundrels RPG
+[18:26:02] DONE   space scoundrels RPG (exit 0)
+[18:26:02] START  bio-syndrome
+[18:26:07] DONE   bio-syndrome (exit 0)
+[18:26:07] START  Fate
+[18:28:34] DONE   castle zagyg (exit 0)
+[18:28:34] START  dc20
+[18:28:34] DONE   dc20 (exit 0)
+[18:28:34] START  dagger - kids RPG
+[18:28:34] DONE   dagger - kids RPG (exit 0)
+[18:28:34] START  star trek adventures - modiphius
+[18:29:27] DONE   Fate (exit 0)
+[18:29:27] START  Peach Pants Press - Starlit Kingdom
+[18:29:27] DONE   Peach Pants Press - Starlit Kingdom (exit 0)
+[18:29:27] START  open adventure
+[18:29:27] DONE   open adventure (exit 0)
+[18:29:27] START  Amber
+[18:29:30] DONE   Amber (exit 0)
+[18:29:30] START  vs M engine
+[18:29:30] DONE   vs M engine (exit 0)
+[18:29:30] START  lamentations of the flame princess
+[18:29:31] DONE   lamentations of the flame princess (exit 0)
+[18:29:31] START  Blade Bind
+[18:29:31] DONE   Blade Bind (exit 0)
+[18:29:31] START  dime adventures
+[18:29:38] DONE   dime adventures (exit 0)
+[18:29:38] START  Sparks of Light - Magical Girls and their Allies
+[18:29:38] DONE   Sparks of Light - Magical Girls and their Allies (exit 0)
+[18:29:38] START  d&d 1st ed BECMI
+/genai/keith-llm/convert_parallel.sh: line 19: 2548641 Done                    find messy-text -mindepth 1 -maxdepth 1 -type d -print0
+     2548642 Killed                  | xargs -0 -P 8 -I{} bash -c '
+    d="$1"; f=$(basename "$d")
+    echo "[$(date +%H:%M:%S)] START  $f"
+    keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+    echo "[$(date +%H:%M:%S)] DONE   $f (exit $?)"
+  ' _ {}
+=== fan-out done; cleanup pass (root loose file + stragglers): Thu Jul 16 06:30:13 PM UTC 2026 ===
+=== parallel convert start: Thu Jul 16 06:30:15 PM UTC 2026 ===
+folders: 135
+[18:30:15] START  cypher
+[18:30:15] START  red tide
+[18:30:15] START  Kult
+[18:30:15] START  one dice system
+[18:30:15] START  heavy gear
+[18:30:15] START  castle zagyg
+[18:30:15] START  starfire
+[18:30:15] START  Tenra Bansho Zero
+[18:30:15] START  gamma zine
+[18:30:15] START  Northwinter Press - Mystical Kingdom of Monsters
+[18:30:15] START  cyberpunk
+[18:30:15] START  demigods
+[18:30:15] DONE   Northwinter Press - Mystical Kingdom of Monsters (exit 0)
+[18:30:15] START  star wars weg d6
+[18:30:15] DONE   Tenra Bansho Zero (exit 0)
+[18:30:15] START  capes cowls and villains foul
+[18:30:15] DONE   gamma zine (exit 0)
+[18:30:15] DONE   red tide (exit 0)
+[18:30:15] DONE   heavy gear (exit 0)
+[18:30:15] START  ICONS RPG
+[18:30:15] DONE   demigods (exit 0)
+[18:30:15] START  continuum
+[18:30:15] START  nightmare underneath
+[18:30:15] START  forge engine
+[18:30:16] DONE   capes cowls and villains foul (exit 0)
+[18:30:16] START  eaba
+[18:30:16] DONE   nightmare underneath (exit 0)
+[18:30:16] DONE   continuum (exit 0)
+[18:30:16] START  d&d Homebrew Design
+[18:30:16] START  city of mist
+[18:30:16] DONE   eaba (exit 0)
+[18:30:16] START  index card RPG
+[18:30:16] DONE   city of mist (exit 0)
+[18:30:16] START  Odyssey of the Dragonlords Kickstarter
+[18:30:18] DONE   one dice system (exit 0)
+[18:30:18] START  sword of cepheus 2e
+[18:30:18] DONE   ICONS RPG (exit 0)
+[18:30:18] START  space scoundrels RPG
+[18:30:18] DONE   space scoundrels RPG (exit 0)
+[18:30:18] START  bio-syndrome
+[18:30:20] DONE   forge engine (exit 0)
+[18:30:20] START  Fate
+[18:30:23] DONE   bio-syndrome (exit 0)
+[18:30:23] START  dc20
+[18:30:23] DONE   dc20 (exit 0)
+[18:30:23] START  dagger - kids RPG
+[18:30:23] DONE   dagger - kids RPG (exit 0)
+[18:30:23] START  star trek adventures - modiphius
+[18:30:23] DONE   sword of cepheus 2e (exit 0)
+[18:30:23] START  Peach Pants Press - Starlit Kingdom
+[18:30:23] DONE   Peach Pants Press - Starlit Kingdom (exit 0)
+[18:30:23] START  open adventure
+[18:30:23] DONE   open adventure (exit 0)
+[18:30:23] START  Amber
+[18:30:28] DONE   Amber (exit 0)
+[18:30:28] START  vs M engine
+[18:30:28] DONE   vs M engine (exit 0)
+[18:30:28] START  lamentations of the flame princess
+[18:30:28] DONE   lamentations of the flame princess (exit 0)
+[18:30:28] START  Blade Bind
+[18:30:28] DONE   Blade Bind (exit 0)
+[18:30:28] START  dime adventures
+[18:30:32] DONE   Kult (exit 0)
+[18:30:32] START  Sparks of Light - Magical Girls and their Allies
+[18:30:32] DONE   Sparks of Light - Magical Girls and their Allies (exit 0)
+[18:30:32] START  d&d 1st ed BECMI
+[18:30:33] DONE   d&d Homebrew Design (exit 0)
+[18:30:33] START  iron kingdoms - warmachine - hordes
+[18:30:38] DONE   dime adventures (exit 0)
+[18:30:38] START  basic action super heroes - bash
+[18:30:38] DONE   basic action super heroes - bash (exit 0)
+[18:30:38] START  apocalypse engine 2.0
+[18:31:59] DONE   apocalypse engine 2.0 (exit 0)
+[18:31:59] START  d&d 1st ed advanced
+[18:32:13] DONE   iron kingdoms - warmachine - hordes (exit 0)
+[18:32:13] START  cyberspace
+[18:32:13] DONE   cyberspace (exit 0)
+[18:32:13] START  BTRC
+[18:33:34] DONE   star trek adventures - modiphius (exit 0)
+[18:33:34] START  true 20
+[18:33:34] DONE   true 20 (exit 0)
+[18:33:34] START  eclipse phase
+[18:33:45] DONE   BTRC (exit 0)
+[18:33:45] START  basic fantasy RPG
+[18:33:45] DONE   eclipse phase (exit 0)
+[18:33:45] START  fragged cyberpunk
+[18:33:46] DONE   fragged cyberpunk (exit 0)
+[18:33:46] START  Astonishing Swordsmen and Sorcerers of Hyperborea
+[18:33:46] DONE   Astonishing Swordsmen and Sorcerers of Hyperborea (exit 0)
+[18:33:46] START  daredevils
+[18:33:46] DONE   daredevils (exit 0)
+[18:33:46] START  d&d Misc
+[18:33:47] DONE   d&d Misc (exit 0)
+[18:33:47] START  swordfish islands books
+[18:33:47] DONE   castle zagyg (exit 0)
+[18:33:47] START  humble bundle - solo games
+[18:33:49] DONE   humble bundle - solo games (exit 0)
+[18:33:49] START  legend of the five rings
+[18:33:56] DONE   basic fantasy RPG (exit 0)
+[18:33:56] START  star frontiers
+[18:34:06] DONE   Fate (exit 0)
+[18:34:06] START  burning wheel
+[18:34:06] DONE   burning wheel (exit 0)
+[18:34:06] START  ironsworn kickstarter - starforged
+[18:34:06] DONE   ironsworn kickstarter - starforged (exit 0)
+[18:34:06] START  dungeon world
+[18:34:16] DONE   dungeon world (exit 0)
+[18:34:16] START  Peach Pants Press - Ruined Empire
+[18:34:16] DONE   Peach Pants Press - Ruined Empire (exit 0)
+[18:34:16] START  d&d 3.5
+[18:34:48] DONE   star frontiers (exit 0)
+[18:34:48] START  RIFTS
+[18:34:53] DONE   RIFTS (exit 0)
+[18:34:53] START  world of darkness
+[18:34:53] DONE   world of darkness (exit 0)
+[18:34:53] START  Feng Shui
+[18:34:53] DONE   Feng Shui (exit 0)
+[18:34:53] START  Exalted
+[18:34:57] DONE   Exalted (exit 0)
+[18:34:57] START  white star
+[18:34:58] DONE   white star (exit 0)
+[18:34:58] START  d20 modern
+[18:36:02] DONE   Odyssey of the Dragonlords Kickstarter (exit 0)
+[18:36:02] START  Shadowrun
+[18:36:02] DONE   Shadowrun (exit 0)
+[18:36:02] START  free league
+[18:37:25] DONE   index card RPG (exit 0)
+[18:37:25] START  battletech
+[18:37:45] DONE   free league (exit 0)
+[18:37:45] START  stars without number
+[18:37:45] DONE   stars without number (exit 0)
+[18:37:45] START  dcc rpg
+[18:39:20] DONE   swordfish islands books (exit 0)
+[18:39:20] START  star wars rpg - ff
+[18:49:57] DONE   battletech (exit 0)
+[18:49:57] START  shadowdark
+[18:50:57] DONE   shadowdark (exit 0)
+[18:50:57] START  cepheus system - traveller clone
+[18:53:02] DONE   cepheus system - traveller clone (exit 0)
+[18:53:02] START  d&d rpg-rem
+[18:53:03] DONE   d&d rpg-rem (exit 0)
+[18:53:03] START  d20pfsrd entire collection
+_: line 4: 2554782 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[19:01:12] DONE   d&d 1st ed advanced (exit 0)
+[19:01:13] START  happiest place on earth
+[19:01:13] DONE   happiest place on earth (exit 0)
+[19:01:13] START  torg - eternity
+[19:01:14] DONE   torg - eternity (exit 0)
+[19:01:14] START  old school essentials
+[19:01:14] DONE   old school essentials (exit 0)
+[19:01:14] START  blood & bronze
+[19:01:21] DONE   blood & bronze (exit 0)
+[19:01:21] START  R Talsorian - Teenagers from Outerspace
+[19:01:21] DONE   R Talsorian - Teenagers from Outerspace (exit 0)
+[19:01:21] START  starfinder
+[19:02:31] DONE   starfinder (exit 0)
+[19:02:31] START  d&d 3e
+[19:13:42] DONE   d20pfsrd entire collection (exit 0)
+[19:13:42] START  diceless
+[19:13:42] DONE   diceless (exit 0)
+[19:13:42] START  mad manticore of prismatic peak - mortzengersturm
+[19:13:42] DONE   mad manticore of prismatic peak - mortzengersturm (exit 0)
+[19:13:42] START  ova
+[19:13:42] DONE   ova (exit 0)
+[19:13:42] START  tiny d6
+[19:28:22] DONE   tiny d6 (exit 0)
+[19:28:22] START  Black Hack
+[19:28:53] DONE   Black Hack (exit 0)
+[19:28:53] START  traveller
+[19:30:10] DONE   star wars rpg - ff (exit 0)
+[19:30:10] START  monarchies of mau
+[19:30:10] DONE   monarchies of mau (exit 0)
+[19:30:10] START  bladestorm
+[19:30:51] DONE   bladestorm (exit 0)
+[19:30:51] START  cepheus deluxe kickstarter
+[19:31:57] DONE   cepheus deluxe kickstarter (exit 0)
+[19:31:57] START  deadlands
+[19:36:59] DONE   traveller (exit 0)
+[19:36:59] START  daggerheart
+[19:44:09] DONE   daggerheart (exit 0)
+[19:44:09] START  13th Age
+[19:45:35] DONE   13th Age (exit 0)
+[19:45:35] START  d&d 2nd ed
+[19:46:33] DONE   dcc rpg (exit 0)
+[19:46:33] START  zinequest 3 - explore dungeons zine #2
+[19:46:52] DONE   zinequest 3 - explore dungeons zine #2 (exit 0)
+[19:46:52] START  bastards_of_foreven
+[19:46:52] DONE   bastards_of_foreven (exit 0)
+[19:46:52] START  gurps
+[19:47:58] DONE   starfire (exit 0)
+[19:47:58] START  free RPGs
+_: line 4: 2582788 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[21:03:54] DONE   d&d 2nd ed (exit 0)
+[21:03:55] START  Kagegami High
+[21:03:56] DONE   Kagegami High (exit 0)
+[21:03:56] START  BESM 4th ed
+[21:03:57] DONE   BESM 4th ed (exit 0)
+[21:03:57] START  d&d Magazines
+[21:08:23] DONE   free RPGs (exit 0)
+[21:08:23] START  dragon kings
+[21:11:16] DONE   dragon kings (exit 0)
+[21:11:16] START  Ashen Stars
+[21:11:17] DONE   Ashen Stars (exit 0)
+[21:11:17] START  lowlife 2090
+[21:14:11] DONE   lowlife 2090 (exit 0)
+[21:14:11] START  john wick presents
+[21:19:58] DONE   john wick presents (exit 0)
+[21:19:58] START  2d6 rpg
+[21:19:58] DONE   2d6 rpg (exit 0)
+[21:19:58] START  Aftermath!
+[21:19:58] DONE   Aftermath! (exit 0)
+[21:19:58] START  warhammer fantasy role playing
+[21:42:12] DONE   warhammer fantasy role playing (exit 0)
+[21:42:12] START  Cartoon Action Hour Season 3
+[21:42:12] DONE   Cartoon Action Hour Season 3 (exit 0)
+[21:42:12] START  pixie punks kickstarter
+[21:42:15] DONE   pixie punks kickstarter (exit 0)
+[21:42:15] START  d&d Boardgames
+[22:12:04] DONE   cypher (exit 0)
+[22:12:04] START  dreamland
+[22:14:09] DONE   dreamland (exit 0)
+[22:14:09] START  d6 games
+[22:20:26] DONE   d6 games (exit 0)
+[22:20:26] START  vertical slum
+[22:21:00] DONE   vertical slum (exit 0)
+[22:21:00] START  d&d 4e
+[22:45:02] DONE   d&d Boardgames (exit 0)
+[22:45:02] START  starmada
+[22:47:17] DONE   starmada (exit 0)
+[22:47:17] START  warhammer 40k
+[22:50:35] DONE   d20 modern (exit 0)
+[22:50:35] START  adventurer conqueror king system
+[22:50:42] DONE   adventurer conqueror king system (exit 0)
+[22:50:42] START  battletech rpg classic
+[22:50:42] DONE   battletech rpg classic (exit 0)
+[22:50:42] START  d20 variants
+_: line 4: 2608235 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[23:04:42] DONE   d&d 4e (exit 0)
+[23:04:43] START  TIER
+[23:05:58] DONE   TIER (exit 0)
+[23:05:58] START  hero kids
+[23:17:11] DONE   gurps (exit 0)
+[23:17:11] START  savage worlds
+[23:30:03] DONE   hero kids (exit 0)
+[23:30:03] START  chuubo's marvelous wish granting engine
+_: line 4: 2629496 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[23:40:09] DONE   chuubo's marvelous wish granting engine (exit 0)
+[23:40:10] START  labyrinth lord
+[23:40:35] DONE   labyrinth lord (exit 0)
+[23:40:35] START  Divine Madness Press - Fight!
+[23:40:35] DONE   Divine Madness Press - Fight! (exit 0)
+[23:40:35] START  Atarashi Games - Classroom Deathmatch
+[23:40:35] DONE   Atarashi Games - Classroom Deathmatch (exit 0)
+[23:40:35] START  swords and wizardry
+[23:41:13] DONE   swords and wizardry (exit 0)
+[23:41:13] START  bushido
+[23:41:13] DONE   bushido (exit 0)
+[23:41:13] START  crawling under a broken moon
+[23:46:55] DONE   crawling under a broken moon (exit 0)
+[23:46:55] START  call of cthulhu
+_: line 4: 2616418 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[23:59:25] DONE   warhammer 40k (exit 0)
+[23:59:25] START  one page dungeons
+[00:09:25] DONE   one page dungeons (exit 0)
+[00:23:27] DONE   call of cthulhu (exit 0)
+=== parallel convert start: Fri Jul 17 12:50:43 AM UTC 2026 ===
+folders: 135
+[00:50:43] START  cypher
+[00:50:43] START  Kult
+[00:50:43] START  one dice system
+[00:50:43] START  red tide
+[00:50:43] START  heavy gear
+[00:50:43] START  castle zagyg
+[00:50:43] START  starfire
+[00:50:43] START  Tenra Bansho Zero
+[00:50:43] DONE   red tide (exit 0)
+[00:50:43] DONE   Tenra Bansho Zero (exit 0)
+[00:50:43] DONE   heavy gear (exit 0)
+[00:50:43] START  Northwinter Press - Mystical Kingdom of Monsters
+[00:50:43] START  gamma zine
+[00:50:43] START  cyberpunk
+[00:50:43] DONE   gamma zine (exit 0)
+[00:50:43] DONE   Northwinter Press - Mystical Kingdom of Monsters (exit 0)
+[00:50:43] START  demigods
+[00:50:43] START  star wars weg d6
+[00:50:43] DONE   demigods (exit 0)
+[00:50:43] START  capes cowls and villains foul
+[00:50:44] DONE   capes cowls and villains foul (exit 0)
+[00:50:44] START  ICONS RPG
+[00:50:46] DONE   one dice system (exit 0)
+[00:50:46] START  continuum
+[00:50:46] DONE   ICONS RPG (exit 0)
+[00:50:46] START  nightmare underneath
+[00:50:46] DONE   nightmare underneath (exit 0)
+[00:50:46] START  forge engine
+[00:50:46] DONE   continuum (exit 0)
+[00:50:46] START  eaba
+[00:50:46] DONE   eaba (exit 0)
+[00:50:46] START  d&d Homebrew Design
+[00:50:49] DONE   forge engine (exit 0)
+[00:50:49] START  city of mist
+[00:50:49] DONE   city of mist (exit 0)
+[00:50:49] START  index card RPG
+[00:50:59] DONE   Kult (exit 0)
+[00:50:59] START  Odyssey of the Dragonlords Kickstarter
+[00:51:02] DONE   d&d Homebrew Design (exit 0)
+[00:51:02] START  sword of cepheus 2e
+[00:51:07] DONE   sword of cepheus 2e (exit 0)
+[00:51:07] START  space scoundrels RPG
+[00:51:07] DONE   space scoundrels RPG (exit 0)
+[00:51:07] START  bio-syndrome
+[00:51:12] DONE   bio-syndrome (exit 0)
+[00:51:12] START  Fate
+[00:53:20] DONE   castle zagyg (exit 0)
+[00:53:20] START  dc20
+[00:53:20] DONE   dc20 (exit 0)
+[00:53:20] START  dagger - kids RPG
+[00:53:20] DONE   dagger - kids RPG (exit 0)
+[00:53:20] START  star trek adventures - modiphius
+[00:54:29] DONE   Fate (exit 0)
+[00:54:29] START  Peach Pants Press - Starlit Kingdom
+[00:54:29] DONE   Peach Pants Press - Starlit Kingdom (exit 0)
+[00:54:29] START  open adventure
+[00:54:29] DONE   open adventure (exit 0)
+[00:54:29] START  Amber
+[00:54:33] DONE   Amber (exit 0)
+[00:54:33] START  vs M engine
+[00:54:33] DONE   vs M engine (exit 0)
+[00:54:33] START  lamentations of the flame princess
+[00:54:33] DONE   lamentations of the flame princess (exit 0)
+[00:54:33] START  Blade Bind
+[00:54:33] DONE   Blade Bind (exit 0)
+[00:54:33] START  dime adventures
+[00:54:41] DONE   dime adventures (exit 0)
+[00:54:41] START  Sparks of Light - Magical Girls and their Allies
+[00:54:41] DONE   Sparks of Light - Magical Girls and their Allies (exit 0)
+[00:54:41] START  d&d 1st ed BECMI
+[00:55:56] DONE   star trek adventures - modiphius (exit 0)
+[00:55:56] START  iron kingdoms - warmachine - hordes
+[00:56:01] DONE   Odyssey of the Dragonlords Kickstarter (exit 0)
+[00:56:01] START  basic action super heroes - bash
+[00:56:01] DONE   basic action super heroes - bash (exit 0)
+[00:56:01] START  apocalypse engine 2.0
+[00:57:00] DONE   index card RPG (exit 0)
+[00:57:00] START  d&d 1st ed advanced
+[00:57:11] DONE   apocalypse engine 2.0 (exit 0)
+[00:57:11] START  cyberspace
+[00:57:11] DONE   cyberspace (exit 0)
+[00:57:11] START  BTRC
+[00:57:23] DONE   iron kingdoms - warmachine - hordes (exit 0)
+[00:57:23] START  true 20
+[00:57:23] DONE   true 20 (exit 0)
+[00:57:23] START  eclipse phase
+[00:57:31] DONE   eclipse phase (exit 0)
+[00:57:31] START  basic fantasy RPG
+[00:57:41] DONE   basic fantasy RPG (exit 0)
+[00:57:41] START  fragged cyberpunk
+[00:57:41] DONE   fragged cyberpunk (exit 0)
+[00:57:41] START  Astonishing Swordsmen and Sorcerers of Hyperborea
+[00:57:41] DONE   Astonishing Swordsmen and Sorcerers of Hyperborea (exit 0)
+[00:57:41] START  daredevils
+[00:57:41] DONE   daredevils (exit 0)
+[00:57:41] START  d&d Misc
+[00:57:42] DONE   d&d Misc (exit 0)
+[00:57:42] START  swordfish islands books
+[00:58:28] DONE   BTRC (exit 0)
+[00:58:28] START  humble bundle - solo games
+[00:58:30] DONE   humble bundle - solo games (exit 0)
+[00:58:30] START  legend of the five rings
+[01:02:36] DONE   swordfish islands books (exit 0)
+[01:02:36] START  star frontiers
+[01:03:22] DONE   star frontiers (exit 0)
+[01:03:22] START  burning wheel
+[01:03:22] DONE   burning wheel (exit 0)
+[01:03:22] START  ironsworn kickstarter - starforged
+[01:03:22] DONE   ironsworn kickstarter - starforged (exit 0)
+[01:03:22] START  dungeon world
+[01:03:32] DONE   dungeon world (exit 0)
+[01:03:32] START  Peach Pants Press - Ruined Empire
+[01:03:32] DONE   Peach Pants Press - Ruined Empire (exit 0)
+[01:03:32] START  d&d 3.5
+[01:18:01] DONE   cypher (exit 0)
+[01:18:01] START  RIFTS
+[01:18:06] DONE   RIFTS (exit 0)
+[01:18:06] START  world of darkness
+[01:18:06] DONE   world of darkness (exit 0)
+[01:18:06] START  Feng Shui
+[01:18:06] DONE   Feng Shui (exit 0)
+[01:18:06] START  Exalted
+[01:18:10] DONE   Exalted (exit 0)
+[01:18:10] START  white star
+[01:18:11] DONE   white star (exit 0)
+[01:18:11] START  d20 modern
+[01:18:32] DONE   d20 modern (exit 0)
+[01:18:32] START  Shadowrun
+[01:18:32] DONE   Shadowrun (exit 0)
+[01:18:32] START  free league
+[01:20:09] DONE   free league (exit 0)
+[01:20:09] START  battletech
+[01:30:02] DONE   battletech (exit 0)
+[01:30:02] START  stars without number
+[01:30:02] DONE   stars without number (exit 0)
+[01:30:02] START  dcc rpg
+[01:32:28] DONE   dcc rpg (exit 0)
+[01:32:28] START  star wars rpg - ff
+[01:33:24] DONE   star wars rpg - ff (exit 0)
+[01:33:24] START  shadowdark
+[01:34:25] DONE   shadowdark (exit 0)
+[01:34:25] START  cepheus system - traveller clone
+[01:36:06] DONE   cepheus system - traveller clone (exit 0)
+[01:36:06] START  d&d rpg-rem
+[01:36:06] DONE   d&d rpg-rem (exit 0)
+[01:36:06] START  d20pfsrd entire collection
+[01:38:04] DONE   cyberpunk (exit 0)
+[01:38:04] START  happiest place on earth
+[01:38:04] DONE   happiest place on earth (exit 0)
+[01:38:04] START  torg - eternity
+[01:38:05] DONE   torg - eternity (exit 0)
+[01:38:05] START  old school essentials
+[01:38:05] DONE   old school essentials (exit 0)
+[01:38:05] START  blood & bronze
+[01:38:10] DONE   blood & bronze (exit 0)
+[01:38:10] START  R Talsorian - Teenagers from Outerspace
+[01:38:10] DONE   R Talsorian - Teenagers from Outerspace (exit 0)
+[01:38:10] START  starfinder
+[01:39:15] DONE   starfinder (exit 0)
+[01:39:15] START  d&d 3e
+[01:51:01] DONE   d20pfsrd entire collection (exit 0)
+[01:51:01] START  diceless
+[01:51:02] DONE   diceless (exit 0)
+[01:51:02] START  mad manticore of prismatic peak - mortzengersturm
+[01:51:02] DONE   mad manticore of prismatic peak - mortzengersturm (exit 0)
+[01:51:02] START  ova
+[01:51:02] DONE   ova (exit 0)
+[01:51:02] START  tiny d6
+[01:51:43] DONE   starfire (exit 0)
+[01:51:43] START  Black Hack
+[01:52:08] DONE   Black Hack (exit 0)
+[01:52:08] START  traveller
+[01:52:18] DONE   tiny d6 (exit 0)
+[01:52:18] START  monarchies of mau
+[01:52:18] DONE   monarchies of mau (exit 0)
+[01:52:18] START  bladestorm
+[01:52:31] DONE   traveller (exit 0)
+[01:52:31] START  cepheus deluxe kickstarter
+[01:52:51] DONE   bladestorm (exit 0)
+[01:52:51] START  deadlands
+[01:53:25] DONE   cepheus deluxe kickstarter (exit 0)
+[01:53:25] START  daggerheart
+[01:53:25] DONE   daggerheart (exit 0)
+[01:53:25] START  13th Age
+[01:54:38] DONE   13th Age (exit 0)
+[01:54:38] START  d&d 2nd ed
+_: line 4: 2680526 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[02:00:49] DONE   d&d 2nd ed (exit 0)
+[02:00:49] START  zinequest 3 - explore dungeons zine #2
+[02:00:50] DONE   zinequest 3 - explore dungeons zine #2 (exit 0)
+[02:00:50] START  bastards_of_foreven
+[02:00:50] DONE   bastards_of_foreven (exit 0)
+[02:00:50] START  gurps
+[02:54:17] DONE   d&d 1st ed BECMI (exit 0)
+[02:54:17] START  free RPGs
+[02:54:20] DONE   free RPGs (exit 0)
+[02:54:20] START  Kagegami High
+[02:54:21] DONE   Kagegami High (exit 0)
+[02:54:21] START  BESM 4th ed
+[02:54:21] DONE   BESM 4th ed (exit 0)
+[02:54:21] START  d&d Magazines
+[03:07:26] DONE   gurps (exit 0)
+[03:07:26] START  dragon kings
+[03:07:26] DONE   dragon kings (exit 0)
+[03:07:26] START  Ashen Stars
+[03:07:27] DONE   Ashen Stars (exit 0)
+[03:07:27] START  lowlife 2090
+[03:07:27] DONE   lowlife 2090 (exit 0)
+[03:07:27] START  john wick presents
+[03:07:28] DONE   john wick presents (exit 0)
+[03:07:28] START  2d6 rpg
+[03:07:28] DONE   2d6 rpg (exit 0)
+[03:07:28] START  Aftermath!
+[03:07:28] DONE   Aftermath! (exit 0)
+[03:07:28] START  warhammer fantasy role playing
+[03:07:28] DONE   warhammer fantasy role playing (exit 0)
+[03:07:28] START  Cartoon Action Hour Season 3
+[03:07:29] DONE   Cartoon Action Hour Season 3 (exit 0)
+[03:07:29] START  pixie punks kickstarter
+[03:07:29] DONE   pixie punks kickstarter (exit 0)
+[03:07:29] START  d&d Boardgames
+[03:07:38] DONE   d&d Boardgames (exit 0)
+[03:07:38] START  dreamland
+[03:08:35] DONE   dreamland (exit 0)
+[03:08:35] START  d6 games
+[03:08:36] DONE   d6 games (exit 0)
+[03:08:36] START  vertical slum
+[03:08:36] DONE   vertical slum (exit 0)
+[03:08:36] START  d&d 4e
+[03:40:57] DONE   deadlands (exit 0)
+[03:40:57] START  starmada
+[03:42:25] DONE   starmada (exit 0)
+[03:42:25] START  warhammer 40k
+[03:42:34] DONE   d&d 3.5 (exit 0)
+[03:42:34] START  adventurer conqueror king system
+[03:42:39] DONE   adventurer conqueror king system (exit 0)
+[03:42:39] START  battletech rpg classic
+[03:42:39] DONE   battletech rpg classic (exit 0)
+[03:42:39] START  d20 variants
+/genai/keith-llm/convert_parallel.sh: line 19: 2655746 Done                    find messy-text -mindepth 1 -maxdepth 1 -type d -print0
+     2655747 Killed                  | xargs -0 -P 8 -I{} bash -c '
+    d="$1"; f=$(basename "$d")
+    echo "[$(date +%H:%M:%S)] START  $f"
+    keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+    echo "[$(date +%H:%M:%S)] DONE   $f (exit $?)"
+  ' _ {}
+=== parallel convert start: Fri Jul 17 03:48:14 AM UTC 2026 ===
+folders: 135
+[03:48:14] START  cypher
+[03:48:14] START  red tide
+[03:48:14] START  Kult
+[03:48:14] START  one dice system
+[03:48:14] START  heavy gear
+[03:48:14] START  castle zagyg
+[03:48:14] DONE   red tide (exit 0)
+[03:48:14] DONE   heavy gear (exit 0)
+[03:48:14] START  starfire
+[03:48:14] START  Tenra Bansho Zero
+[03:48:15] DONE   Tenra Bansho Zero (exit 0)
+[03:48:15] START  Northwinter Press - Mystical Kingdom of Monsters
+[03:48:15] DONE   Northwinter Press - Mystical Kingdom of Monsters (exit 0)
+[03:48:15] START  gamma zine
+[03:48:15] DONE   gamma zine (exit 0)
+[03:48:15] START  cyberpunk
+[03:48:16] DONE   one dice system (exit 0)
+[03:48:16] START  demigods
+[03:48:17] DONE   demigods (exit 0)
+[03:48:17] START  star wars weg d6
+[03:48:28] DONE   Kult (exit 0)
+[03:48:28] START  capes cowls and villains foul
+[03:48:28] DONE   capes cowls and villains foul (exit 0)
+[03:48:28] START  ICONS RPG
+[03:48:30] DONE   ICONS RPG (exit 0)
+[03:48:30] START  continuum
+[03:48:30] DONE   continuum (exit 0)
+[03:48:30] START  nightmare underneath
+[03:48:31] DONE   nightmare underneath (exit 0)
+[03:48:31] START  forge engine
+[03:48:34] DONE   forge engine (exit 0)
+[03:48:34] START  eaba
+[03:48:34] DONE   eaba (exit 0)
+[03:48:34] START  d&d Homebrew Design
+[03:48:49] DONE   d&d Homebrew Design (exit 0)
+[03:48:49] START  city of mist
+[03:48:50] DONE   city of mist (exit 0)
+[03:48:50] START  index card RPG
+[03:50:34] DONE   castle zagyg (exit 0)
+[03:50:34] START  Odyssey of the Dragonlords Kickstarter
+[03:52:59] DONE   cyberpunk (exit 0)
+[03:52:59] START  sword of cepheus 2e
+[03:53:04] DONE   sword of cepheus 2e (exit 0)
+[03:53:04] START  space scoundrels RPG
+[03:53:04] DONE   space scoundrels RPG (exit 0)
+[03:53:04] START  bio-syndrome
+[03:53:08] DONE   bio-syndrome (exit 0)
+[03:53:08] START  Fate
+[03:55:16] DONE   Odyssey of the Dragonlords Kickstarter (exit 0)
+[03:55:16] START  dc20
+[03:55:16] DONE   dc20 (exit 0)
+[03:55:16] START  dagger - kids RPG
+[03:55:16] DONE   dagger - kids RPG (exit 0)
+[03:55:16] START  star trek adventures - modiphius
+[03:55:18] DONE   index card RPG (exit 0)
+[03:55:18] START  Peach Pants Press - Starlit Kingdom
+[03:55:18] DONE   Peach Pants Press - Starlit Kingdom (exit 0)
+[03:55:18] START  open adventure
+[03:55:18] DONE   open adventure (exit 0)
+[03:55:18] START  Amber
+[03:55:21] DONE   Amber (exit 0)
+[03:55:21] START  vs M engine
+[03:55:21] DONE   vs M engine (exit 0)
+[03:55:21] START  lamentations of the flame princess
+[03:55:21] DONE   lamentations of the flame princess (exit 0)
+[03:55:21] START  Blade Bind
+[03:55:21] DONE   Blade Bind (exit 0)
+[03:55:21] START  dime adventures
+[03:55:29] DONE   dime adventures (exit 0)
+[03:55:29] START  Sparks of Light - Magical Girls and their Allies
+[03:55:29] DONE   Sparks of Light - Magical Girls and their Allies (exit 0)
+[03:55:29] START  d&d 1st ed BECMI
+[03:56:14] DONE   Fate (exit 0)
+[03:56:14] START  iron kingdoms - warmachine - hordes
+[03:56:21] DONE   d&d 1st ed BECMI (exit 0)
+[03:56:21] START  basic action super heroes - bash
+[03:56:21] DONE   basic action super heroes - bash (exit 0)
+[03:56:21] START  apocalypse engine 2.0
+[03:57:21] DONE   apocalypse engine 2.0 (exit 0)
+[03:57:21] START  d&d 1st ed advanced
+[03:57:29] DONE   iron kingdoms - warmachine - hordes (exit 0)
+[03:57:29] START  cyberspace
+[03:57:29] DONE   cyberspace (exit 0)
+[03:57:29] START  BTRC
+[03:57:33] DONE   star trek adventures - modiphius (exit 0)
+[03:57:33] START  true 20
+[03:57:33] DONE   true 20 (exit 0)
+[03:57:33] START  eclipse phase
+[03:57:40] DONE   eclipse phase (exit 0)
+[03:57:40] START  basic fantasy RPG
+[03:57:48] DONE   basic fantasy RPG (exit 0)
+[03:57:48] START  fragged cyberpunk
+[03:57:48] DONE   fragged cyberpunk (exit 0)
+[03:57:48] START  Astonishing Swordsmen and Sorcerers of Hyperborea
+[03:57:48] DONE   Astonishing Swordsmen and Sorcerers of Hyperborea (exit 0)
+[03:57:48] START  daredevils
+[03:57:49] DONE   daredevils (exit 0)
+[03:57:49] START  d&d Misc
+[03:57:49] DONE   d&d Misc (exit 0)
+[03:57:49] START  swordfish islands books
+[03:58:31] DONE   BTRC (exit 0)
+[03:58:31] START  humble bundle - solo games
+[03:58:33] DONE   humble bundle - solo games (exit 0)
+[03:58:33] START  legend of the five rings
+[04:02:06] DONE   swordfish islands books (exit 0)
+[04:02:06] START  star frontiers
+[04:02:43] DONE   star frontiers (exit 0)
+[04:02:43] START  burning wheel
+[04:02:43] DONE   burning wheel (exit 0)
+[04:02:43] START  ironsworn kickstarter - starforged
+[04:02:43] DONE   ironsworn kickstarter - starforged (exit 0)
+[04:02:43] START  dungeon world
+[04:02:51] DONE   dungeon world (exit 0)
+[04:02:51] START  Peach Pants Press - Ruined Empire
+[04:02:51] DONE   Peach Pants Press - Ruined Empire (exit 0)
+[04:02:51] START  d&d 3.5
+[04:02:51] DONE   d&d 3.5 (exit 0)
+[04:02:51] START  RIFTS
+[04:02:56] DONE   RIFTS (exit 0)
+[04:02:56] START  world of darkness
+[04:02:56] DONE   world of darkness (exit 0)
+[04:02:56] START  Feng Shui
+[04:02:56] DONE   Feng Shui (exit 0)
+[04:02:56] START  Exalted
+[04:03:00] DONE   Exalted (exit 0)
+[04:03:00] START  white star
+[04:03:00] DONE   white star (exit 0)
+[04:03:00] START  d20 modern
+[04:03:19] DONE   d20 modern (exit 0)
+[04:03:19] START  Shadowrun
+[04:03:19] DONE   Shadowrun (exit 0)
+[04:03:19] START  free league
+[04:04:44] DONE   free league (exit 0)
+[04:04:44] START  battletech
+[04:13:00] DONE   cypher (exit 0)
+[04:13:00] START  stars without number
+[04:13:00] DONE   stars without number (exit 0)
+[04:13:00] START  dcc rpg
+[04:13:22] DONE   battletech (exit 0)
+[04:13:22] START  star wars rpg - ff
+[04:14:10] DONE   star wars rpg - ff (exit 0)
+[04:14:10] START  shadowdark
+[04:14:49] DONE   shadowdark (exit 0)
+[04:14:49] START  cepheus system - traveller clone
+[04:15:10] DONE   dcc rpg (exit 0)
+[04:15:10] START  d&d rpg-rem
+[04:15:11] DONE   d&d rpg-rem (exit 0)
+[04:15:11] START  d20pfsrd entire collection
+[04:16:20] DONE   cepheus system - traveller clone (exit 0)
+[04:16:20] START  happiest place on earth
+[04:16:20] DONE   happiest place on earth (exit 0)
+[04:16:20] START  torg - eternity
+[04:16:20] DONE   torg - eternity (exit 0)
+[04:16:20] START  old school essentials
+[04:16:21] DONE   old school essentials (exit 0)
+[04:16:21] START  blood & bronze
+[04:16:25] DONE   blood & bronze (exit 0)
+[04:16:25] START  R Talsorian - Teenagers from Outerspace
+[04:16:25] DONE   R Talsorian - Teenagers from Outerspace (exit 0)
+[04:16:25] START  starfinder
+[04:17:24] DONE   starfinder (exit 0)
+[04:17:24] START  d&d 3e
+[04:28:11] DONE   d20pfsrd entire collection (exit 0)
+[04:28:11] START  diceless
+[04:28:11] DONE   diceless (exit 0)
+[04:28:11] START  mad manticore of prismatic peak - mortzengersturm
+[04:28:11] DONE   mad manticore of prismatic peak - mortzengersturm (exit 0)
+[04:28:11] START  ova
+[04:28:11] DONE   ova (exit 0)
+[04:28:11] START  tiny d6
+[04:29:13] DONE   tiny d6 (exit 0)
+[04:29:13] START  Black Hack
+[04:29:34] DONE   Black Hack (exit 0)
+[04:29:34] START  traveller
+[04:29:54] DONE   traveller (exit 0)
+[04:29:54] START  monarchies of mau
+[04:29:54] DONE   monarchies of mau (exit 0)
+[04:29:54] START  bladestorm
+[04:30:20] DONE   bladestorm (exit 0)
+[04:30:20] START  cepheus deluxe kickstarter
+[04:31:07] DONE   cepheus deluxe kickstarter (exit 0)
+[04:31:07] START  deadlands
+[04:31:23] DONE   deadlands (exit 0)
+[04:31:23] START  daggerheart
+[04:31:23] DONE   daggerheart (exit 0)
+[04:31:23] START  13th Age
+[04:32:31] DONE   13th Age (exit 0)
+[04:32:31] START  d&d 2nd ed
+_: line 4: 2729294 Killed                  keith-llm convert --src "$d" --out "other/$f" > "$LOGDIR/$f.log" 2>&1
+[04:47:01] DONE   d&d 2nd ed (exit 0)
+[04:47:01] START  zinequest 3 - explore dungeons zine #2
+[04:47:02] DONE   zinequest 3 - explore dungeons zine #2 (exit 0)
+[04:47:02] START  bastards_of_foreven
+[04:47:03] DONE   bastards_of_foreven (exit 0)
+[04:47:03] START  gurps
+[04:49:53] DONE   starfire (exit 0)
+[04:49:53] START  free RPGs
+[04:49:56] DONE   free RPGs (exit 0)
+[04:49:56] START  Kagegami High
+[04:49:56] DONE   Kagegami High (exit 0)
+[04:49:56] START  BESM 4th ed
+[04:49:56] DONE   BESM 4th ed (exit 0)
+[04:49:56] START  d&d Magazines
+[04:57:09] DONE   star wars weg d6 (exit 0)
+[04:57:09] START  dragon kings
+[04:57:10] DONE   dragon kings (exit 0)
+[04:57:10] START  Ashen Stars
+[04:57:10] DONE   Ashen Stars (exit 0)
+[04:57:10] START  lowlife 2090
+[04:57:11] DONE   lowlife 2090 (exit 0)
+[04:57:11] START  john wick presents
+[04:57:14] DONE   john wick presents (exit 0)
+[04:57:14] START  2d6 rpg
+[04:57:15] DONE   2d6 rpg (exit 0)
+[04:57:15] START  Aftermath!
+[04:57:15] DONE   Aftermath! (exit 0)
+[04:57:15] START  warhammer fantasy role playing
+[04:57:15] DONE   warhammer fantasy role playing (exit 0)
+[04:57:15] START  Cartoon Action Hour Season 3
+[04:57:15] DONE   Cartoon Action Hour Season 3 (exit 0)
+[04:57:15] START  pixie punks kickstarter
+[04:57:16] DONE   pixie punks kickstarter (exit 0)
+[04:57:16] START  d&d Boardgames
+[04:57:27] DONE   d&d Boardgames (exit 0)
+[04:57:27] START  dreamland
+[04:58:18] DONE   dreamland (exit 0)
+[04:58:18] START  d6 games
+[04:58:19] DONE   d6 games (exit 0)
+[04:58:19] START  vertical slum
+[04:58:19] DONE   vertical slum (exit 0)
+[04:58:19] START  d&d 4e
+[05:48:32] DONE   gurps (exit 0)
+[05:48:32] START  starmada
+[05:49:47] DONE   starmada (exit 0)
+[05:49:47] START  warhammer 40k
+[06:16:58] DONE   d&d 1st ed advanced (exit 0)
+[06:16:58] START  adventurer conqueror king system
+[06:16:59] DONE   warhammer 40k (exit 0)
+[06:16:59] START  battletech rpg classic
+[06:16:59] DONE   battletech rpg classic (exit 0)
+[06:16:59] START  d20 variants
+[06:17:03] DONE   adventurer conqueror king system (exit 0)
+[06:17:03] START  TIER
+[06:18:06] DONE   TIER (exit 0)
+[06:18:06] START  hero kids
+[06:20:05] DONE   hero kids (exit 0)
+[06:20:05] START  savage worlds
+[07:17:48] DONE   d&d 4e (exit 0)
+[07:17:48] START  chuubo's marvelous wish granting engine
+[07:34:30] DONE   chuubo's marvelous wish granting engine (exit 0)
+[07:34:30] START  labyrinth lord
+[07:34:30] DONE   labyrinth lord (exit 0)
+[07:34:30] START  Divine Madness Press - Fight!
+[07:34:30] DONE   Divine Madness Press - Fight! (exit 0)
+[07:34:30] START  Atarashi Games - Classroom Deathmatch
+[07:34:30] DONE   Atarashi Games - Classroom Deathmatch (exit 0)
+[07:34:30] START  swords and wizardry
+[07:34:30] DONE   swords and wizardry (exit 0)
+[07:34:30] START  bushido
+[07:34:30] DONE   bushido (exit 0)
+[07:34:30] START  crawling under a broken moon
+[07:34:33] DONE   crawling under a broken moon (exit 0)
+[07:34:33] START  call of cthulhu
+[07:39:04] DONE   legend of the five rings (exit 0)
+[07:39:04] START  one page dungeons
+[07:39:16] DONE   one page dungeons (exit 0)
+[07:59:39] DONE   call of cthulhu (exit 0)
+[09:36:37] DONE   savage worlds (exit 0)
+[09:43:49] DONE   d&d 3e (exit 0)
+[12:20:38] DONE   d20 variants (exit 0)
+=== tail parallel start: Sat Jul 18 02:01:30 AM UTC 2026 ===
+[02:01:30] START  d&d 2nd ed/Greyhawk
+[02:01:30] START  d&d 2nd ed/Spelljammer - purchased
+[02:01:30] START  d&d 2nd ed/Dark Sun
+[02:01:30] START  d&d 2nd ed/Misc
+[02:01:30] START  d&d 2nd ed/Planes of Chaos
+[02:01:30] START  d&d 2nd ed/Forgotten Realms
+[02:04:45] DONE   d&d 2nd ed/Planes of Chaos (exit 0)
+[02:04:45] START  d&d 2nd ed/Planes of Conflict
+[02:05:19] DONE   d&d 2nd ed/Spelljammer - purchased (exit 0)
+[02:05:19] START  d&d 2nd ed/3rd Party
+[02:09:59] DONE   d&d 2nd ed/Misc (exit 0)
+[02:09:59] START  d&d 2nd ed/Modules
+[02:10:31] DONE   d&d 2nd ed/Planes of Conflict (exit 0)
+[02:10:31] START  d&d 2nd ed/Dragonlance
+[02:15:40] DONE   d&d 2nd ed/Dark Sun (exit 0)
+[02:15:40] START  d&d 2nd ed/Planes of Law
+[02:18:56] DONE   d&d 2nd ed/3rd Party (exit 0)
+[02:18:56] START  d&d 2nd ed/Lankhmar
+[02:19:17] DONE   d&d 2nd ed/Planes of Law (exit 0)
+[02:19:17] START  d&d 2nd ed/Planescape Campaign Setting
+[02:23:42] DONE   d&d 2nd ed/Planescape Campaign Setting (exit 0)
+[02:23:42] START  d&d 2nd ed/Core
+[02:51:04] DONE   d&d 2nd ed/Greyhawk (exit 0)
+[02:51:04] START  d&d 2nd ed/Al-Qadim
+[02:52:40] DONE   d&d 2nd ed/Lankhmar (exit 0)
+[02:52:40] START  d&d 2nd ed/Accessories
+[03:00:44] DONE   d&d 2nd ed/Al-Qadim (exit 0)
+[03:00:44] START  d&d 2nd ed/Planescape
+[03:41:36] DONE   d&d 2nd ed/Dragonlance (exit 0)
+[03:41:36] START  d&d 2nd ed/Ravenloft
+[03:47:13] DONE   d&d 2nd ed/Core (exit 0)
+[03:47:13] START  d&d 2nd ed/Spelljammer
+=== cleanup watcher armed; waiting for tail run to finish: Sat Jul 18 03:56:55 AM UTC 2026 ===
+[04:34:22] DONE   d&d 2nd ed/Forgotten Realms (exit 0)
+[04:34:22] START  d&d 2nd ed/Diablo II
+[04:40:03] DONE   d&d 2nd ed/Diablo II (exit 0)
+[04:40:03] START  d&d 2nd ed/Birthright
+[04:49:05] DONE   d&d 2nd ed/Spelljammer (exit 0)
+[04:49:05] START  d&d Magazines/Dragon
+[04:49:06] DONE   d&d Magazines/Dragon (exit 0)
+[04:49:06] START  d&d Magazines/Polyhedron
+[05:17:33] DONE   d&d 2nd ed/Modules (exit 0)
+[05:17:33] START  d&d Magazines/Dungeon
+[05:25:04] DONE   d&d Magazines/Dungeon (exit 0)
+[05:25:04] START  d&d Magazines/Game Master
+[05:37:31] DONE   d&d Magazines/Game Master (exit 0)
+[05:41:56] DONE   d&d 2nd ed/Birthright (exit 0)
+[05:55:19] DONE   d&d 2nd ed/Accessories (exit 0)
+[06:03:00] DONE   d&d 2nd ed/Planescape (exit 0)
+[06:38:45] DONE   d&d 2nd ed/Ravenloft (exit 0)
+[09:01:46] DONE   d&d Magazines/Polyhedron (exit 0)
+=== fan-out done; catching loose root files: Sat Jul 18 09:01:47 AM UTC 2026 ===
+=== tail ALL DONE: Sat Jul 18 09:10:03 AM UTC 2026 ===
+=== tail finished; full-tree cleanup sweep (all folders, -P 6): Sat Jul 18 09:10:27 AM UTC 2026 ===
+=== catching loose root files: Sat Jul 18 10:14:59 AM UTC 2026 ===
+=== FULL CLEANUP DONE - corpus conversion complete: Sat Jul 18 01:28:48 PM UTC 2026 ===

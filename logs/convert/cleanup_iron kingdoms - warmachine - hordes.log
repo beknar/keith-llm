@@ -1,0 +1,16 @@
+INFO keith_llm.data.pdf_layout: OCR: 2/32 pages of IKUAK Guide digital.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/34 pages of IKE-S2Vol5.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of IKE-S2Vol6.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/39 pages of IKExcursions-S2Vol1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/40 pages of IKExcursions-S2Vol2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/38 pages of IKExcursions-S2Vol3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of IKExcursions-S2Vol4.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 8, 'cached': 40, 'rejected': 0, 'skipped': 64, 'archives': 4, 'failed': 0}
+{
+  "converted": 8,
+  "cached": 40,
+  "rejected": 0,
+  "skipped": 64,
+  "archives": 4,
+  "failed": 0
+}

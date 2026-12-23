@@ -1,0 +1,23 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/battletech/BattleTech .PDFs/BattleTech 10977 - Field Manual - Mercenaries Rev.pdf (No /Root object! - Is this really a PDF?); falling back to pypdf
+WARNING pypdf._reader: invalid pdf header: b'\x00\x00\x00\x00\x00'
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for BattleTech .PDFs/BattleTech 10977 - Field Manual - Mercenaries Rev.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of BattleTech 1612b - Succession Wars - Counter Sheet 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing BattleTech 1612b - Succession Wars - Counter Sheet 1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): BattleTech .PDFs/BattleTech 1612b - Succession Wars - Counter Sheet 1.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of BattleTech 1612c - Succession Wars - Counter Sheet 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing BattleTech 1612c - Succession Wars - Counter Sheet 2.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): BattleTech .PDFs/BattleTech 1612c - Succession Wars - Counter Sheet 2.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): BattleTech .PDFs/BattleTech Battle Armour Record Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/172 pages of bmr.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing bmr.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): BattleTech .PDFs/bmr.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 147, 'rejected': 4, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 147,
+  "rejected": 4,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

@@ -1,0 +1,36 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): tiny dungeon 2e/Zone-Sheet-Print-Friendly.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/Dwarf.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/DwarfGray.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/ElfColor.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/ElfGray.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/Goblin.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/Human.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/HumanGray.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/Karhu.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/KarhuGray.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/Lizardman.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/LizardmanGray.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/Salimar.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/SalimarGray.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/TreeFolk.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/TreeFolkGray.tif
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Character_Stock_for_Tiny_Trove/goblinGray.tif
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of TD2e_GM_Screen-Print-Page01.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing TD2e_GM_Screen-Print-Page01.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/TD2e_GM_Screen-Print-Page01.pdf
+INFO keith_llm.data.pdf_layout: OCR: 31/62 pages of Tiny_Dungeon_2e_NPC_Cards.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Tiny_Dungeon_2e_NPC_Cards.pdf
+INFO keith_llm.data.pdf_layout: OCR: 104/104 pages of Tiny_Gunslingers_Poker_Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Tiny_Gunslingers_Poker_Deck.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Zone-Sheet-Print-Friendly(01).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Zone-Sheet-Print-Friendly.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): tinyd6 yearly sale/Zone-Sheet-Print-Friendly_1.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 162, 'rejected': 23, 'skipped': 5, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 162,
+  "rejected": 23,
+  "skipped": 5,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,18 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Party/Dark Spire/Friar's Almanac #8 - Under Royal Seal Since Tower's Rising.pdf
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d&d 4e/3rd Party/Open Design/Kobold Quarterly 8.pdf (No /Root object! - Is this really a PDF?); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 3rd Party/Open Design/Kobold Quarterly 8.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dark Sun/Dark Sun City of Tyr Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Dark Sun World Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dark Sun/Dark Sun World Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of DM Rewards - Ship Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Tiles/DM Rewards - Ship Tiles.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 601, 'rejected': 4, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 601,
+  "rejected": 4,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

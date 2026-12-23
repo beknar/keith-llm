@@ -1,0 +1,11 @@
+INFO keith_llm.data.pdf_layout: OCR: 18/149 pages of Cepheus-ClementSector-SubsectorSoucebook-01Cascadia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/148 pages of Cepheus-ClementSector-SubsectorSoucebook-02Franklin.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 2, 'cached': 7, 'rejected': 0, 'skipped': 0, 'archives': 1, 'failed': 0}
+{
+  "converted": 2,
+  "cached": 7,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 1,
+  "failed": 0
+}

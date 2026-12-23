@@ -1,0 +1,15 @@
+INFO keith_llm.data.pdf_layout: OCR: 19/20 pages of Silent Titans - Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/16 pages of Silent Titans - Paper Minis.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/114 pages of Silent Titans.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/26 pages of SUPER BLOOD HARVEST 1-PDF.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/40 pages of SUPER BLOOD HARVEST 2-PDF.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/68 pages of SUPER BLOOD HARVEST 3-PDF.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 7, 'cached': 7, 'rejected': 0, 'skipped': 0, 'archives': 2, 'failed': 0}
+{
+  "converted": 7,
+  "cached": 7,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 2,
+  "failed": 0
+}

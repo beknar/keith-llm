@@ -1,0 +1,30 @@
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of AD&D 2E Free Preview.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/166 pages of Book of Artifacts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Combat Computer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 258/258 pages of Dungeon Master Guide Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/194 pages of Dungeon Master Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 41/103 pages of Dungeons & Dragons Adventure Game (Silver Anniversary).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/194 pages of Legends and Lore.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 154/154 pages of MC1 - Monstrous Compendium Volume 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 70/70 pages of MC14 - Monstrous Compendium - Fiend Folio Appendix.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 152/152 pages of MC2 - Monstrous Compendium Volume 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 102/102 pages of MC8 - Monstrous Compendium - Outer Planes Appendix.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of Monstrous Compendium - Annual Volume 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/130 pages of Monstrous Compendium - Annual Volume 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/130 pages of Monstrous Compendium - Annual Volume 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Monstrous Compendium - Annual Volume 4.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/130 pages of Monstrous Compendium - Mystara Appendix.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/126 pages of Monstrous Compendium - Savage Coast Appendix.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/391 pages of Monstrous Manual.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 322/322 pages of Player's Handbook Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/258 pages of Player's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/161 pages of Tome of Magic.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 21, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 21,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

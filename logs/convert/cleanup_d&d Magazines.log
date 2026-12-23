@@ -1,0 +1,23 @@
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Object 307 0 not defined.
+WARNING keith_llm.data.convert: conversion failed for Dragon/301-350/Dragon Magazine - 323.pdf: Invalid object in /Pages
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dungeon/101-150/Dungeon Magazine - 118 Web Enhancement.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Dungeon Magazine - 118-121 Greyhawk Map.pdf look image-only; running Tesseract
+WARNING keith_llm.data.ocr: OCR failed on page 1 of /genai/keith-llm/data/raw/messy-text/d&d Magazines/Dungeon/101-150/Dungeon Magazine - 118-121 Greyhawk Map.pdf: (1, 'Error in pixCreateHeader: requested w = 28235, h = 19515, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dungeon/101-150/Dungeon Magazine - 118-121 Greyhawk Map.pdf
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d&d Magazines/Dungeon/201-221/Dungeon Magazine - 210.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Cannot find "/Root" key in trailer
+WARNING pypdf._reader: Searching object with "/Catalog" key
+WARNING keith_llm.data.convert: conversion failed for Dungeon/201-221/Dungeon Magazine - 210.pdf: Cannot find Root object in pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 893, 'rejected': 2, 'skipped': 0, 'archives': 0, 'failed': 2}
+{
+  "converted": 0,
+  "cached": 893,
+  "rejected": 2,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 2
+}

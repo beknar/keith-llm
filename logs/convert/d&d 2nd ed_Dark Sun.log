@@ -1,0 +1,42 @@
+INFO keith_llm.data.pdf_layout: OCR: 2/34 pages of Beyond The Prism Pentad.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/130 pages of CGR2 - The Complete Gladiator's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 31/226 pages of City by the Silt Sea.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/120 pages of DS1 - Freedom.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 70/346 pages of DSE1 - Dragon's Crown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 67/314 pages of DSE2 - Black Spine.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 40/122 pages of DSM1 - Black Flames.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/120 pages of DSM2 - Merchant House of Amketch.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/120 pages of DSM3 - Marauders of Nibenay.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 35/122 pages of DSQ1 - Road to Urik.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/120 pages of DSQ2 - Arcane Shadows.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 39/121 pages of DSQ3 - Asticlian Gambit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/98 pages of DSR1 - Slave Tribes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of DSR2 - Dune Trader.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/98 pages of DSR3 - Veiled Alliance.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/106 pages of DSR4 - Valley of Dust and Fire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/106 pages of DSS1 - City-State of Tyr.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/98 pages of DSS2 - Earth, Air, Fire and Water.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of DSS3 - Elves of Athas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 47/332 pages of Dark Sun Campaign Setting (Revised).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 58/290 pages of Dark Sun Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Dark Sun Conspectus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/98 pages of Defilers and Preservers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/162 pages of Dragon Kings Hardcover.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/88 pages of Forest Maker.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/103 pages of MC12 - Monstrous Compendium - Dark Sun Appendix I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 19/144 pages of Mind Lords of the Last Sea.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/130 pages of Monstrous Compendium - Dark Sun Appendix II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/130 pages of Psionic Artifacts of Athas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/213 pages of The Ivory Triangle Boxed Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of The Will and the Way.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/138 pages of Thri-Kreen of Athas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/138 pages of Windriders of the Jagged Cliffs.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 33, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 33,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

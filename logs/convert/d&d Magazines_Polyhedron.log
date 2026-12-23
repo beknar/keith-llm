@@ -1,0 +1,182 @@
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Polyhedron 001.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Polyhedron 002.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 003.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Polyhedron 004.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Polyhedron 005.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Polyhedron 006.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Polyhedron 007.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Polyhedron 008.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 009.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 010.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 011.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/32 pages of Polyhedron 012.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of Polyhedron 013.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 014.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of Polyhedron 015.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Polyhedron 016 (pages 13-20, RPGA Module 5 - The Riddle Of Dolmen Moor).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/24 pages of Polyhedron 016.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Polyhedron 017 (Pages 13-20, RPGA Module 6 - The Incants of Ishcable).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/24 pages of Polyhedron 017.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Polyhedron 018 (pages 13-20, RPGA Module 7 - Llywelyn's Tomb).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/24 pages of Polyhedron 018.pdf look image-only; running Tesseract
+WARNING pypdf._reader: Ignoring wrong pointing object 0 0 (offset 0)
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of Polyhedron 019 (pages 11-22, RPGA Module 8 - And the Gods Will Have Their Way).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/20 pages of Polyhedron 019.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 020.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 021.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 022.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 023.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 024.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 025.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Polyhedron 026.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 027.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 028.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 029.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/31 pages of Polyhedron 030.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 031.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 032.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 033.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 44/44 pages of Polyhedron 034.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 31/31 pages of Polyhedron 035.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 036.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 037.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 038.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 039.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 040.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 041.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 042.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 043.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Polyhedron 044.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 045.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 046.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 047.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 048.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 049.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 44/44 pages of Polyhedron 050.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/35 pages of Polyhedron 051.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 052.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/32 pages of Polyhedron 054.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/35 pages of Polyhedron 055.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 056.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/35 pages of Polyhedron 057.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 058.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 059.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 060.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/37 pages of Polyhedron 061.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/35 pages of Polyhedron 062.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/35 pages of Polyhedron 063.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/36 pages of Polyhedron 064.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/37 pages of Polyhedron 065.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/35 pages of Polyhedron 066.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/38 pages of Polyhedron 067.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/30 pages of Polyhedron 068.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 070.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of Polyhedron 071.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 072.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of Polyhedron 073.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Polyhedron 074.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 075.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/38 pages of Polyhedron 076.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of Polyhedron 077.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/33 pages of Polyhedron 078.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 079.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 080.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 081.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/27 pages of Polyhedron 082.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 083.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 084.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 085.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 086.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 087.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 088.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/30 pages of Polyhedron 089.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/30 pages of Polyhedron 090.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 091.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of Polyhedron 092 - Pages 12-19 - Greyhawk - River Rats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 093.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 094.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/27 pages of Polyhedron 095 (missing pages 15-18).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/27 pages of Polyhedron 096.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 097.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 098.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 099.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/33 pages of Polyhedron 100.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 101.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 102.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 103.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 104.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/36 pages of Polyhedron 105.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 106.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 107.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/36 pages of Polyhedron 109.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of Polyhedron 110.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Polyhedron 111.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 112.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 113.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/27 pages of Polyhedron 114.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 115.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 116.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 117.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 118.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 120.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 121.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 122.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 123.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Polyhedron 124.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/32 pages of Polyhedron 125.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Polyhedron 126.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 127.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 128.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/53 pages of Polyhedron 129.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/48 pages of Polyhedron 130.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 48/48 pages of Polyhedron 131.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 48/48 pages of Polyhedron 132.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/35 pages of Polyhedron 133.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/35 pages of Polyhedron 134.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/35 pages of Polyhedron 135.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 136.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 137.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 138.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 139.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 140.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 141.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 142.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 143.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 68/68 pages of Polyhedron 144.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 68/68 pages of Polyhedron 145.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 56/56 pages of Polyhedron 146.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 47/47 pages of Polyhedron 147.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 47/47 pages of Polyhedron 148.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 63/63 pages of Polyhedron 149.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 63/63 pages of Polyhedron 150.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 65/65 pages of Polyhedron 151.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 54/54 pages of Polyhedron 152.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/44 pages of Polyhedron 154.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 60/60 pages of Polyhedron 155.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 58/58 pages of Polyhedron 156.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 37/37 pages of Polyhedron 157.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 44/44 pages of Polyhedron 158.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 40/40 pages of Polyhedron 159.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 37/37 pages of Polyhedron 160.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/33 pages of Polyhedron 161.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/30 pages of Polyhedron 162.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/28 pages of Polyhedron 163.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 41/41 pages of Polyhedron 164.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/30 pages of Polyhedron 165.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Polyhedron 166.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 40/40 pages of Polyhedron 167.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 32/32 pages of Polyhedron 168.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 42/42 pages of Polyhedron 169.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/21 pages of Polyhedron 170.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/10 pages of Polyhedron 171.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Polyhedron GC1 (GenCon Special).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of Polyhedron Magazine - Caves of Confection.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 177, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 177,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

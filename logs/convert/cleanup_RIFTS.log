@@ -1,0 +1,12 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/RIFTS/rpg.rem.uz/Rifts/Rifts - Chaos Earth.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for rpg.rem.uz/Rifts/Rifts - Chaos Earth.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 5, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 5,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

@@ -1,0 +1,21 @@
+INFO keith_llm.data.pdf_layout: OCR: 67/578 pages of Chuubos Marvelous Wish-Granting Engine.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 63/142 pages of Create Your Own Quests.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/206 pages of Fable Of The Swan - A Novel.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Flipcards.pdf
+INFO keith_llm.data.pdf_layout: OCR: 18/564 pages of The Glass-Maker's Dragon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/72 pages of The Legendary 139.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/376 pages of By The Docks Of Big Lake.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/97 pages of Quest Cards.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/52 pages of Halloween Special - Cards.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/138 pages of Halloween Special.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/168 pages of Magical Bears In The Context Of Contemporary Political Theory.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/70 pages of Techno Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 15, 'cached': 4, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 15,
+  "cached": 4,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

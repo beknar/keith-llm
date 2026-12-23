@@ -1,0 +1,747 @@
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing DLWW_Archetypes_FormFillable.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): 20th celebration kickstarter/DLWW_Archetypes_FormFillable.pdf
+INFO keith_llm.data.pdf_layout: OCR: 9/9 pages of SWADE_Action_Cards_Poker_Size.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 20th celebration kickstarter/SWADE_Action_Cards_Poker_Size.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Esteren_Loch_Varn_Clues_Magientist_Ruins.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Esteren_Loch_Varn_Clues/Esteren_Loch_Varn_Clues_Magientist_Ruins.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Esteren_Loch_Varn_Clues_Savelli_Passion.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Esteren_Loch_Varn_Clues_Savelli_Passion.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Esteren_Loch_Varn_Clues/Esteren_Loch_Varn_Clues_Savelli_Passion.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Esteren_Loch_Varn_Clues_Vale_Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Esteren_Loch_Varn_Clues/Esteren_Loch_Varn_Clues_Vale_Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of MapOfMorden.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing MapOfMorden.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): MapOfMorden.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/flying mutant spider 1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/flying mutant spider 2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/mutant rat 1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/mutant rat 2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/mutant roach swarm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/scarlet dragon.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - Death Certificate.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - ID Cards.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Throne_Room_Cover.tif
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - 50 Fathoms - Maps - CaptainsQuarters.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Maps - CaptainsQuarters.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - 50 Fathoms - Maps - Caribdus Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - 50 Fathoms - Maps - Caribdus Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Maps - Caribdus Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - 50 Fathoms - Maps - El Marione.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Maps - El Marione.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Travel Distances.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/4 pages of Savage Worlds - Accursed - Absolution.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Accursed/Savage Worlds - Accursed - Absolution.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Savage Worlds - Accursed - Sand And Stone - Hebron and Hyphrates.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Accursed/Savage Worlds - Accursed - Sand And Stone - Hebron and Hyphrates.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Beasts & Barbarians - Dread Sea Dominions Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Beasts & Barbarians/Savage Worlds - Beasts & Barbarians - Dread Sea Dominions Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Deadlands Reloaded - Grim Prairie Trails - Parker Town Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Deadlands Reloaded/Deadlands Reloaded - Grim Prairie Trails - Parker Town Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of Hell on Earth Reloaded - Adv - The Worms' Turn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/209 pages of Hell on Earth Reloaded.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of HoE Reloaded - Adv - Love the Bomb.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/24 pages of The Folio #7 - Module F1 - The Perils of the Co-Kan Run.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/6 pages of DLR - Adv - Barn Burner.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/13 pages of DLR - Adv - Engines & Dragons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/33 pages of DLR - Adv - Lock, LeSchtock and Two Smoking Barrels.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/24 pages of DLR - Adv - Meanwhile, Back at Ranch.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/5 pages of DLR - Adv - No Thanks, I'm Stuffed.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of DLR - Character Sheet 1 (Editable).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of DLR - Character Sheet 2 (Editable).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of DLR - Character Sheet 3 (Editable).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of DLR - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/60 pages of DLR - Spell Lists.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of DLR - The Tombstone Epitaph - August 31, 1880 - Return to Manitou Bluff.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of DLR - Train Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Deadlands Reloaded/Misc/DLR - Train Tiles.pdf
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of Deadlands (Comics) - The Cackler (FREE PREVIEW).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/25 pages of Deadlands Reloaded - Fan - Visionary Comics Marshal's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/7 pages of Deadlands Reloaded - The Hellstromme Express - Combat Map Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of Dragon Kings - Savage Worlds Rules Supplement.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/175 pages of Dragon Kings - World Book (Updated).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/258 pages of Savage Worlds - Earthdawn - GM Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/289 pages of Savage Worlds - Earthdawn - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Savage Worlds - East Texas University - A Body Was Found.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/16 pages of Savage Worlds - East Texas University - Archetypes.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - East Texas University - Charsheet Text-O-Tronic.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - East Texas University - Charsheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/98 pages of Savage Worlds - East Texas University - Degrees of Horror.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - East Texas University - Map - Campus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/3 pages of Savage Worlds - East Texas University - Map - Classrooms.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/3 pages of Savage Worlds - East Texas University - Map - Library.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/3 pages of Savage Worlds - East Texas University - Map - Off Campus Housing.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/3 pages of Savage Worlds - East Texas University - Map - Pinebox Businesses.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - East Texas University - Map - Pinebox.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/38 pages of Savage Worlds - East Texas University - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of Savage Worlds - East Texas University.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Savage Worlds - Evernight - Figure Flats.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Evernight - Figure Flats.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/8 pages of Savage Worlds - Evernight - GM Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/42 pages of Savage Worlds - Evernight - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Evernight/Savage Worlds - Evernight - Special Combat Rules.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Evernight - Valusia Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/146 pages of Savage Worlds - Evernight.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/129 pages of Fantasy D20 - Adv - The Depths of Despair.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/72 pages of Savage Worlds - Dark Hold - Goblin Adventures.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/24 pages of Savage Worlds - Fantasy - Against the Orcs.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/62 pages of Savage Worlds - Fantasy - Bestiary Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/85 pages of Savage Worlds - Fantasy - Character Generator Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/85 pages of Savage Worlds - Fantasy - Character Generator.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Savage Worlds - Fantasy - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Fantasy/Savage Worlds - Fantasy - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/5 pages of Savage Worlds - Fantasy - Da Vinci Machines Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/80 pages of Savage Worlds - Fantasy - Gear (Easy print).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/81 pages of Savage Worlds - Fantasy - Gear Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/36 pages of Savage Worlds - Fantasy - Noble Deceit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Savage Worlds - Fantasy - One Sheet - The Tomb of Terrors - Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Fantasy - One Sheet - The Tomb of Terrors - Tiles.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Fantasy/Savage Worlds - Fantasy - One Sheet - The Tomb of Terrors - Tiles.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/39 pages of Savage Worlds - Fantasy - The Highwater War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/18 pages of Savage Worlds - Fantasy - The Hunt.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/70 pages of Savage Worlds - Fantasy - World Builder Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/15 pages of Savage Worlds - Fantasy Adv - Against the Storm.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/157 pages of Savage Worlds - Fantasy Adv - Castle Farkinwald.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Savage Worlds - Fantasy Adv - Prisoner of Pain.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/70 pages of Savage Worlds - Legends of Steel.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/208 pages of Savage Worlds - Winterweir.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Savage Worlds - Wizards & Warriors - The Red Swamp.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/10 pages of Savage Worlds - Wizards & Warriors.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/6 pages of Savage Worlds - Fear Agent - Archetypes.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Fear Agent - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/32 pages of Savage Worlds - Fear Agent - Feeding Time.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/17 pages of Savage Worlds - Fear Agent - GM Screen Inserts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/194 pages of Savage Worlds - Fear Agent.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/87 pages of Savage Worlds - Freeport - Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/257 pages of Savage Worlds - Freeport - The Pirate's Guide to Freeport.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/213 pages of Fringeworthy - Savage Worlds Playtest Rules (12-08-17).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Ghostbusters - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Ghostbusters - Figure Flats 01.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/18 pages of Savage Worlds - Ghostbusters - Pregen Char Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/26 pages of Savage Worlds - HERALD - Lovecraft & Tesla - A Fistful of Dholes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/182 pages of Savage Worlds - HERALD - Lovecraft & Tesla.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/35 pages of Savage Worlds - Hellfrost - (H2) The Blood of Godhammer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/41 pages of Savage Worlds - Hellfrost - (H3) The Blood Tide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/28 pages of Savage Worlds - Hellfrost - (H4) Tales of Darkness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/42 pages of Savage Worlds - Hellfrost - (L1) Saga of the Frost Giants 4 - The Frost Giants Hold.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Savage Worlds - Hellfrost - (N1) Lair of the Vermin Lord.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/24 pages of Savage Worlds - Hellfrost - (N2) The Dark Seed.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/27 pages of Savage Worlds - Hellfrost - (S1) Saga of the Frost Giants 2 - The Siege of Watchgap Fort.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/26 pages of Savage Worlds - Hellfrost - (S3) Descent into Madness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/25 pages of Savage Worlds - Hellfrost - (S4) The Ice Fiend & Other Tales.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/28 pages of Savage Worlds - Hellfrost - (S5) The Fey Tower and The Deadly Glade.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/28 pages of Savage Worlds - Hellfrost - (V2) Against the Elements.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/32 pages of Savage Worlds - Hellfrost - (V3) Web of Deceit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/36 pages of Savage Worlds - Hellfrost - Arcane Lore.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 52/55 pages of Savage Worlds - Hellfrost - Atlas of the Frozen North - Appendix II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Savage Worlds - Hellfrost - Calendar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Savage Worlds - Hellfrost - Lair of the Vermin Lord.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/126 pages of Savage Worlds - Hellfrost - Rassilon Expansion II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/500 pages of Savage Worlds - Hellfrost - Region Guides #00-52 Compiled.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/25 pages of Savage Worlds - Horror - Animal Day.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/64 pages of Savage Worlds - Horror - Bestiary Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/145 pages of Savage Worlds - Horror - Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/64 pages of Savage Worlds - Horror - GM's Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of Savage Worlds - Horror - Pine Ridge Horror.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/32 pages of Savage Worlds - Horror - Red Blizzard.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/15 pages of Savage Worlds - Horror - Rise, Alabama!.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/15 pages of Savage Worlds - Horror - Shades of Terror.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/68 pages of Savage Worlds - Horror - Skinwalker.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/73 pages of Savage Worlds - Horror - The Beast Within.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Imago Mortis - CharSheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/144 pages of Savage Worlds - Imago Mortis.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Savage Worlds - Interface Zero - 2.0 - Adv - Drip By Bloody Drip.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/21 pages of Savage Worlds - Interface Zero - 2.0 - Adv - Extraction With Extreme Prejudice.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Savage Worlds - Interface Zero - 2.0 - Adv - From Gaza With Love.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - Interface Zero - 2.0 - Adv - Jericho Rose.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Savage Worlds - Interface Zero - 2.0 - Adv - Seeds of Discontent.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/67 pages of Savage Worlds - Interface Zero - 2.0 - Japan - Empire of the Setting Sun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/21 pages of Savage Worlds - Interface Zero - 2.0 - Phoenix - The Terrible Valley of Static.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/57 pages of Savage Worlds - Interface Zero - 2.0 - The New York Reclamation Zone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/55 pages of Savage Worlds - Interface Zero - 2.0 - The Republic of Texas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/323 pages of Savage Worlds - Interface Zero - 2.0.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/60 pages of Savage Worlds - Interface Zero - Boston - The Broken Cradle of Liberty.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/23 pages of Savage Worlds - Interface Zero - Character Folio.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/10 pages of Savage Worlds - Interface Zero - GM Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/14 pages of Savage Worlds - Interface Zero - Hacking 2.0.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/43 pages of Savage Worlds - Interface Zero - Hostile Takeover - The Corporate World of 2088.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/7 pages of Savage Worlds - Interface Zero - Road Rage - Figure Flats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Savage Worlds - Interface Zero - Road Rage - Life in the Fast Lane.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/67 pages of Savage Worlds - Interface Zero - San Francisco - The Ruins by the Bay.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Interface Zero - World Map (2090).pdf
+INFO keith_llm.data.pdf_layout: OCR: 7/48 pages of Savage Worlds - Interface Zero - Zeeks - Psionics in 2088.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/301 pages of Savage Worlds - Interface Zero.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/32 pages of Savage Worlds - Iron Dynasty - Journey to Red Temple.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Iron Dynasty/Savage Worlds - Iron Dynasty - Journey to Red Temple.pdf
+INFO keith_llm.data.pdf_layout: OCR: 31/284 pages of Savage Worlds - Iron Dynasty - Way of the Ronin.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Savage Worlds - Lankhmar - Archetypes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Lankhmar - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - Lankhmar - Map of Lankhmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - Lankhmar - Map of Nehwon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/98 pages of Savage Worlds - Lankhmar - Savage Foes of Nehwon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/98 pages of Savage Worlds - Lankhmar - Savage Tales of the Thieves Guild.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/24 pages of Savage Worlds - Lankhmar - Test Drive.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/98 pages of Savage Worlds - Lankhmar, City of Thieves.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Savage Worlds - Low Life - Big Book of Props.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/6 pages of Savage Worlds - Low Life - Boss Blocker.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Low Life - Boss Blocker.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Low Life - Char Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - Low Life - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/17 pages of Savage Worlds - Low Life - Figure Flats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Low Life - Map of Oith.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/37 pages of Savage Worlds - Mercenary Breed - Drake Mining and Manufacturing.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/138 pages of Savage Worlds - Mercenary Breed - Expanded Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/19 pages of Savage Worlds - Mythos - Battle of Thermopylae.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/265 pages of Savage Worlds - Mythos - Core Setting Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/157 pages of Savage Worlds - Mythos - Hero’s Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/45 pages of Savage Worlds - Mythos - Queen of the Labyrinth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/67 pages of Savage Worlds - Mythos - Quick Start Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/43 pages of Savage Worlds - Mythos - Wine and Blood.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Savage Worlds - Necessary Evil - Adv - Nullifiers Demands.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Necessary Evil - Adv - Nullifiers Demands.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of Savage Worlds - Necessary Evil - Breakout.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - Character Sheet 1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - Character Sheet 2.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Necessary Evil - Character Sheet 3.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necessary Evil - Colonel Clone's Base.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Necessary Evil - Colonel Clone's Base.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - Colonel Clone's Base.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/84 pages of Savage Worlds - Necessary Evil - Explorer's Edition - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/193 pages of Savage Worlds - Necessary Evil - Explorer's Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necessary Evil - M'Buna Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - M'Buna Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/27 pages of Savage Worlds - Necessary Evil - Shark Bytes Compendium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necessary Evil - V'Sori Prison Camp Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Necessary Evil - V'Sori Prison Camp Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 7/146 pages of Savage Worlds - Necessary Evil.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/7 pages of Savage Worlds - Necropolis 2350 - Figure Flats - Pack #1 - Vehicles & Heavy Weapons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/12 pages of Savage Worlds - Necropolis 2350 - Figure Flats - Pack #2 - Rephaim Set 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/7 pages of Savage Worlds - Necropolis 2350 - Figure Flats - Pack #3 - Rephaim Set 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/3 pages of Savage Worlds - Necropolis 2350 - Figure Flats - Pack #4 - Corporation.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/5 pages of Savage Worlds - Necropolis 2350 - Figure Flats - Pack #5 - Church Set 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/6 pages of Savage Worlds - Necropolis 2350 - Figure Flats - Pack #6 - Church Set 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necropolis 2350 - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necropolis 2350 - Squad Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necropolis 2350 - Vehicle Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Savage Worlds - Necropolis 2350 - Incinerator Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necropolis 2350 - Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necropolis/Necropolis 2350/Savage Worlds - Necropolis 2350 - Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/70 pages of Savage Worlds - Necropolis 2350 - Players Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Savage Worlds - Necropolis 2350 - Preacher Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Savage Worlds - Necropolis 2350 - Templar Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/150 pages of Savage Worlds - Necropolis.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/4 pages of Savage Worlds - Nemezis - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/104 pages of Savage Worlds - Nemezis - Galaxy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/174 pages of Savage Worlds - Nemezis.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/8 pages of Savage Worlds - Nova Praxis - GM Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/311 pages of Savage Worlds - Nova Praxis.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/37 pages of Savage Worlds - Buckshots - For Whom the Bugle Blows.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 31/84 pages of Savage Worlds - Buckshots - Hidden Canyon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/57 pages of Savage Worlds - Buckshots - Johnny Comes Marching Home.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pirates of the Spanish Main/Savage Worlds - Pirates of the Spanish Main - Character Sheet (fillable).pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/7 pages of Savage Worlds - Pirates of the Spanish Main - Fan - Mediterranean Travel Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/4 pages of Savage Worlds - Pirates of the Spanish Main - Fan - NW Europe Travel Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/4 pages of Savage Worlds - Pirates of the Spanish Main - Fan - North Atlantic Travel Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Pirates of the Spanish Main - Figure Flats - Sloops.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of Savage Worlds - Pirates of the Spanish Main - GM Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Pirates of the Spanish Main - Maps.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/6 pages of Savage Worlds - Pirates of the Spanish Main - Plunder Cards - Cargo Cards #01.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pirates of the Spanish Main/Savage Worlds - Pirates of the Spanish Main - Record Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Savage Worlds - Pirates of the Spanish Main - Ship Deck Map Tiles #01.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/10 pages of Savage Worlds - Pirates of the Spanish Main - Ship Deck Map Tiles #02.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pirates of the Spanish Main/Savage Worlds - Pirates of the Spanish Main - Ship Deck Map Tiles #02.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Pirates of the Spanish Main - Ship Models - Sloops.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/264 pages of Savage Worlds - Pirates of the Spanish Main.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/14 pages of Savage Worlds - Tabletop Heroes - Age of Piracy - British.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/13 pages of Savage Worlds - Tabletop Heroes - Age of Piracy - Pirates.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/5 pages of Savage Worlds - Daring Tales of Adventure - 00 - Pulp Rules.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Daring Tales of Adventure/Savage Worlds - Daring Tales of Adventure - 00 - Pulp Rules.pdf
+INFO keith_llm.data.pdf_layout: OCR: 77/404 pages of Savage Worlds - Daring Tales of Adventure - 01-16 (+X08-X09).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Daring Tales of Adventure - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Daring Tales of Adventure - Figure Flats 2.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Daring Tales of Adventure/Savage Worlds - Daring Tales of Adventure - Figure Flats 2.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Daring Tales of Adventure - Figure Flats.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Savage Worlds - Daring Tales of Adventure - Pregens.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Daring Tales of Adventure - Pregens.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Daring Tales of Adventure/Savage Worlds - Daring Tales of Adventure - Pregens.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/6 pages of Savage Worlds - Daring Tales of the Space Lanes - Figure Flats 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Daring Tales of the Space Lanes - Figure Flats 1.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Daring Tales of the Space Lanes - Figure Flats 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Savage Worlds - Daring Tales of the Space Lanes - MapTiles BlazingStar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/16 pages of Savage Worlds - Daring Tales of the Space Lanes - MapTiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Daring Tales of the Space Lanes - Pregen - Captain Ani Blaze.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Daring Tales of the Space Lanes - Pregen - Dagda Mor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Daring Tales of the Space Lanes - Pregen - Fal Takaki.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Daring Tales of the Space Lanes - Pregen - Veigur An.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/38 pages of Savage Worlds - Pulp - Agents of Oblivion - Starfall Jungle.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Savage Worlds - Pulp - Agents of Oblivion - Starfall Jungle.pdf
+INFO keith_llm.data.pdf_layout: OCR: 10/218 pages of Savage Worlds - Pulp - Agents of Oblivion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/42 pages of Savage Worlds - Pulp - Dama.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/70 pages of Savage Worlds - Pulp - GM's Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/66 pages of Savage Worlds - Pulp - Gear Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Pulp - Gear Toolkit.pdf
+INFO keith_llm.data.pdf_layout: OCR: 41/48 pages of Savage Worlds - Pulp - Out of Sight.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Pulp - The Eye of Kilquato - Figure Flats (1st Ed.).pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Pulp - The Eye of Kilquato - Figure Flats (1st Ed.).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Savage Worlds - Pulp - The Eye of Kilquato - Figure Flats (1st Ed.).pdf
+INFO keith_llm.data.pdf_layout: OCR: 25/25 pages of Savage Worlds - Pulp - The Eye of Kilquato - Map Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/42 pages of Savage Worlds - Pulp - The Last Round.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Savage Worlds - Pulp Adv - The Secret of Smuggler's Cove.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/22 pages of Savage Worlds - Thrilling Tales - Adv - Curse of the Jade Monkey.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/32 pages of Savage Worlds - Thrilling Tales - Adv - Lights, Camera, Murder!.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of Savage Worlds - Thrilling Tales - Adv - Terror in Tinseltown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Savage Worlds - Thrilling Tales - Adv - The Malay Coins.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Savage Worlds - Thrilling Tales - Adv - The Radio Marauders.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/27 pages of Savage Worlds - Thrilling Tales - Adv - The Valley of Mystery.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/41 pages of Savage Worlds - Thrilling Tales - Adv - They Kill By Proxy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/27 pages of Savage Worlds - Thrilling Tales - Adv - Tomb of the Dead.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/256 pages of Savage Worlds - Thrilling Tales - Core Rulebook 2E.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of Savage Worlds - Thrilling Tales - Pulp Villains - Baron Korga - Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/32 pages of Savage Worlds - Thrilling Tales - Pulp Villains - Baron Korga.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/17 pages of Savage Worlds - Thrilling Tales - Pulp Villains - The Red Menace.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/23 pages of Savage Worlds - Thrilling Tales - Pulp Villains - The Subterranean Monarch.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/20 pages of Savage Worlds - Thrilling Tales - Pulp Villains - The Yellow King.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/36 pages of Savage Worlds - Thrilling Tales - Pulp Villains - Tor-Ak.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/10 pages of Savage Worlds - Thrilling Tales - Pulp Villains - Violet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Savage Worlds - Thrilling Tales - Pulp Villains - Von Keiner - Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/22 pages of Savage Worlds - Thrilling Tales - Pulp Villains - Von Keiner.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/6 pages of Savage Worlds - Thrilling Tales - Retro Rockets Action Cards 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/5 pages of Savage Worlds - Thrilling Tales - Retro Rockets Action Cards 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/44 pages of Savage Worlds - Thrilling Tales - Thrilling Tales of the Seven Seas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Thrilling Tales D20 - Adv - The Steel Legion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - RIFTS - Castle Refuge Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - RIFTS - Combat Map - Forest Glade.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - RIFTS - Combat Map - Forest Glade.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - RIFTS - Combat Map - Ley Line.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - RIFTS - Combat Map - Nexus Point.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - RIFTS - Combat Map - Wasteland.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/RIFTS/Maps/Savage Worlds - RIFTS - Combat Map - Wasteland.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - RIFTS - North America Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/33 pages of Savage Worlds - RIFTS - Adv - The Garnet Town Gambit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - RIFTS - Archetypes Set 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Savage Worlds - RIFTS - Coalition Field Manual.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/17 pages of Savage Worlds - RIFTS - GM Screen Inserts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/98 pages of Savage Worlds - RIFTS - Game Master's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of Savage Worlds - RIFTS - Savage Foes of North America.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/17 pages of Savage Worlds - RIFTS - Savaging your favorite RIFTS Ideas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/146 pages of Savage Worlds - RIFTS - The Tomorrow Legion Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/10 pages of Savage Worlds - RIFTS - Character Folio.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/RIFTS/Sheets/Savage Worlds - RIFTS - Powered Armor Sheet Form.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/RIFTS/Sheets/Savage Worlds - RIFTS - Powered Armor Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/15 pages of Savage Worlds - Ravaged Earth - Adv - The Haunted Manor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of Savage Worlds - Ravaged Earth - GM Screen Inserts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/145 pages of Savage Worlds - Ravaged Earth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/82 pages of Savage Worlds - Realms of Cthulhu - Mythos Tales #2 - Unstill Waters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/162 pages of Savage Worlds - Realms of Cthulhu.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/20 pages of Savage Worlds - Rippers - Map Tiles - Insane Asylum.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Rippers/Netbooks & Addons/Savage Worlds - Rippers - Map Tiles - Insane Asylum.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/5 pages of Savage Worlds - Rippers - The Collector of Tomes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Savage Worlds - Rippers - The Legacy of Nemo.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Savage Worlds - Rippers Resurrected - Archetypes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/8 pages of Savage Worlds - Rippers Resurrected - Deluxe Character and Campaign Journal.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/98 pages of Savage Worlds - Rippers Resurrected - Frightful Expeditions.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/98 pages of Savage Worlds - Rippers Resurrected - Game Master's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/33 pages of Savage Worlds - Rippers Resurrected - Lord of the Underworld.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/98 pages of Savage Worlds - Rippers Resurrected - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/25 pages of Savage Worlds - Rippers Resurrected - The Soul Changers - Part 1 - The Budapest Express.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/69 pages of Savage Worlds - Rippers - Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/22 pages of Savage Worlds - Rippers - Death on Dartmoor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/26 pages of Savage Worlds - Rippers - Night of Thoth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/4 pages of Savage Worlds - Rippers - One Sheet - Harvest Home.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of Savage Worlds - Rippers - The Black Ankh.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/23 pages of Savage Worlds - Rippers - The Templar Legacy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Savage Worlds - Rippers - Third Hand.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/146 pages of Savage Worlds - Rippers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/97 pages of Savage Worlds - Rippers - The Horror Wars (Miniatures Game).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/105 pages of Savage Worlds - Savage SLA Industries - Corebook 1.13.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/98 pages of Savage Worlds - Savage SLA Industries - Corebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/32 pages of Savage Worlds - Savage Mars - Blood Legacy of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/53 pages of Savage Worlds - Savage Mars - City-States of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of Savage Worlds - Savage Mars - Face of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Savage Worlds - Savage Mars - Rebels of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/40 pages of Savage Worlds - Savage Mars - Sellswords of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Savage Worlds - Savage Mars - Sky Tyrant of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/17 pages of Savage Worlds - Savage Mars - Soul-Thieves of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/21 pages of Savage Worlds - Savage Mars - Warriors of Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/180 pages of Savage Worlds - Savage Mars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/54 pages of Savage Worlds - Savage Thunderscape - The Lost Lexicon, Part 1 - Heart of the Machine.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/119 pages of Savage Worlds - Savage Thunderscape.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/351 pages of Savage Worlds - Karthador - Swashbuckling Science Fiction.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/62 pages of Savage Worlds - Science Fiction - Bestiary Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/98 pages of Savage Worlds - Science Fiction - Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/68 pages of Savage Worlds - Science Fiction - Gear Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/19 pages of Savage Worlds - Science Fiction - Tales of Forlorn Hope.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/66 pages of Savage Worlds - Science Fiction - World Builder Toolkit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/216 pages of Savage Worlds - Seven Worlds - Setting Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Seven Worlds - Starmap Poster.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/17 pages of Savage Worlds - Shaintar - Black Lantern Report - Adept Orders & Citadels.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/15 pages of Savage Worlds - Shaintar - Black Lantern Report - Camden.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of Savage Worlds - Shaintar - Black Lantern Report - Dragon Cult.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/20 pages of Savage Worlds - Shaintar - Black Lantern Report - Mage Guilds & Schools.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of Savage Worlds - Shaintar - Black Lantern Report - Mercenary Companies.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/30 pages of Savage Worlds - Shaintar - Black Lantern Report - Origins of the Society.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/20 pages of Savage Worlds - Shaintar - Black Lantern Report - The Red Store.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Shaintar - Calendar.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Shaintar - Character Sheets Lite BW.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Shaintar - Character Sheets Lite Color.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Shaintar - Character Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - Shaintar - Guidebook - Aeries of the Aevakar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/23 pages of Savage Worlds - Shaintar - Guidebook - Brinchie.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/31 pages of Savage Worlds - Shaintar - Guidebook - Desert Princes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/21 pages of Savage Worlds - Shaintar - Guidebook - Dregordia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of Savage Worlds - Shaintar - Guidebook - Elvish Nation.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/21 pages of Savage Worlds - Shaintar - Guidebook - Galea.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - Shaintar - Guidebook - Goblinesh Gathers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/27 pages of Savage Worlds - Shaintar - Guidebook - Kal-A-Nar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/20 pages of Savage Worlds - Shaintar - Guidebook - Korindia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/29 pages of Savage Worlds - Shaintar - Guidebook - Magic & Cosmology Vol. I - Light and Fire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/27 pages of Savage Worlds - Shaintar - Guidebook - Malakar Dominion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/24 pages of Savage Worlds - Shaintar - Guidebook - Nazatir.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/33 pages of Savage Worlds - Shaintar - Guidebook - Olara.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/29 pages of Savage Worlds - Shaintar - Guidebook - Prelacy of Camon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/25 pages of Savage Worlds - Shaintar - Guidebook - Shaya'Nor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/23 pages of Savage Worlds - Shaintar - Guidebook - The Free City of Eastport.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/21 pages of Savage Worlds - Shaintar - Guidebook - Wildlands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/28 pages of Savage Worlds - Shaintar - Immortal Legends - Atlas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Savage Worlds - Shaintar - Immortal Legends - Heroic Archetypes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 35/258 pages of Savage Worlds - Shaintar - Immortal Legends 1e.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Shaintar/Savage Worlds - Shaintar - Legends Arise - Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 14/122 pages of Savage Worlds - Shaintar - Legends Arise - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/186 pages of Savage Worlds - Shaintar - Legends Arise.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/79 pages of Savage Worlds - Shaintar - Legends Unleashed - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/162 pages of Savage Worlds - Shaintar - Legends Unleashed.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Shaintar - Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Slipstream - Achilles Map Tiles Assembly Guide.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/6 pages of Savage Worlds - Slipstream - Figure Flats Sample.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/13 pages of Savage Worlds - Slipstream - GM Screen Inserts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of Savage Worlds - Slipstream - Heart of Steel.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/55 pages of Savage Worlds - Slipstream - Players' Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/13 pages of Savage Worlds - Slipstream - Rocket Map Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - Slipstream - Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Slipstream/Savage Worlds - Slipstream - Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Savage Worlds - Slipstream - Ship Markers.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Slipstream - Slipstream Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Slipstream/Savage Worlds - Slipstream - Slipstream Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Savage Worlds - Slipstream - The Achilles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/161 pages of Savage Worlds - Slipstream.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Solomon Kane - Characters - Oliver Pride.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Solomon Kane - Characters - Piotr Witowski.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Solomon Kane - Adventure Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Solomon Kane - Ally Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Solomon Kane/Savage Worlds - Solomon Kane - Ally Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Solomon Kane - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/8 pages of Savage Worlds - Solomon Kane - GM Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/138 pages of Savage Worlds - Solomon Kane - Players Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Solomon Kane - Templates.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Solomon Kane/Savage Worlds - Solomon Kane - Templates.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/225 pages of Savage Worlds - Solomon Kane - The Path of Kane.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Savage Worlds - Solomon Kane - Travelers' Tales.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/355 pages of Savage Worlds - Solomon Kane.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/29 pages of Savage Worlds - Space 1889 - London Bridge Has Fallen Down.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/30 pages of Savage Worlds - Space 1889 - Nocturne in the City of Lights.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/61 pages of Savage Worlds - Space 1889 - Red Sands - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/193 pages of Savage Worlds - Space 1889 - Red Sands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - Sundered Skies - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Sundered Skies - Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Sundered Skies/Savage Worlds - Sundered Skies - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/116 pages of Savage Worlds - Sundered Skies - Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/138 pages of Savage Worlds - Sundered Skies - Compendium 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/176 pages of Savage Worlds - Sundered Skies - Compendium 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of Savage Worlds - Sundered Skies - Fate of the Summoner.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/19 pages of Savage Worlds - Sundered Skies - Figure Flats 0.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Sundered Skies - Figure Flats 0.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/5 pages of Savage Worlds - Sundered Skies - Figure Flats Free Set 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Sundered Skies - Figure Flats Free Set 2.pdf
+INFO keith_llm.data.pdf_layout: OCR: 9/10 pages of Savage Worlds - Sundered Skies - Figure Flats Free Set 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Sundered Skies - Map of the Sundered Skies.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Sundered Skies/Savage Worlds - Sundered Skies - Map of the Sundered Skies.pdf
+INFO keith_llm.data.pdf_layout: OCR: 66/68 pages of Savage Worlds - Sundered Skies - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/7 pages of Savage Worlds - Sundered Skies - Spell Listings & Trappings.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/180 pages of Savage Worlds - Sundered Skies.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/3 pages of Savage Worlds - Dawn of Legends - Adventure Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Savage Worlds - Dawn of Legends - Character Folio.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/74 pages of Savage Worlds - Dawn of Legends - NCB Files.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Savage Worlds - Dawn of Legends - Rules Expansion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 23/284 pages of Savage Worlds - Dawn of Legends.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/136 pages of Savage Worlds - Extreme Earth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Super Powers - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/98 pages of Savage Worlds - Super Powers Companion (2nd Ed).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/145 pages of Savage Worlds - Super Powers Companion (Explorer's Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/105 pages of Savage Worlds - Super Powers Unleashed.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/21 pages of Savage Worlds - Super Villain Update.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Savage Worlds - Supers - Headquarters Construction Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 23/148 pages of Savage Worlds - Suzerain - Caladon Falls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/158 pages of Savage Worlds - Suzerain - Clockwork Dreams.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/158 pages of Savage Worlds - Suzerain - Dogs of Hades.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/155 pages of Savage Worlds - Suzerain - Millennium Knights Special Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/148 pages of Savage Worlds - Suzerain - Noir Knights.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/160 pages of Savage Worlds - Suzerain - Set Rising.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/148 pages of Savage Worlds - Suzerain - Shanghai Vampocalypse.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/198 pages of Savage Worlds - Suzerain.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/30 pages of Savage Worlds - Temporal Probability Agency - Agent's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Temporal Probability Agency - Pamphlet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Temporal Probability Agency - Pamphlet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Temporal Probability Agency/Savage Worlds - Temporal Probability Agency - Pamphlet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/60 pages of Savage Worlds - Temporal Probability Agency - To Predict and Serve - Act 1 - A Function of Probability.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/130 pages of Savage Worlds - The Day after Ragnarok.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/10 pages of Savage Worlds - The Goon - Archetypes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/17 pages of Savage Worlds - The Goon - GM Screen Inserts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/32 pages of Savage Worlds - The Goon - The Great Bollaire Street Block Party.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/194 pages of Savage Worlds - The Goon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/20 pages of Savage Worlds - The Last Parsec - Adv - Omariss Death Worm.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/23 pages of Savage Worlds - The Last Parsec - Adv - Pranac Pursuit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/32 pages of Savage Worlds - The Last Parsec - Adv - The Enigma Equation.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/17 pages of Savage Worlds - The Last Parsec - Archetypes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - The Last Parsec - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - The Last Parsec - Deckplans - Dropship.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - The Last Parsec - Deckplans - Freighter.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - The Last Parsec - Deckplans - Pirate.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - The Last Parsec - Deckplans - Research.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/98 pages of Savage Worlds - The Last Parsec - Eris Beta-V.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/9 pages of Savage Worlds - The Last Parsec - Figure Flats - Explorers of the Last Parsec.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - The Last Parsec - Figure Flats - Explorers of the Last Parsec.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of Savage Worlds - The Last Parsec - Figure Flats - Terrors of Deep Space.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - The Last Parsec - Figure Flats - Terrors of Deep Space.pdf
+INFO keith_llm.data.pdf_layout: OCR: 10/15 pages of Savage Worlds - The Last Parsec - GM Screen Inserts.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - Death Certificate.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - ID Cards.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - The Last Parsec - Jumpcorp - Incident Report.pdf
+INFO keith_llm.data.pdf_layout: OCR: 10/98 pages of Savage Worlds - The Last Parsec - Leviathan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Savage Worlds - The Last Parsec - Primer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/98 pages of Savage Worlds - The Last Parsec - Scientorium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/98 pages of Savage Worlds - The Last Parsec.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/6 pages of Savage Worlds - The Sixth Gun - Adv - Circle the Wagons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/6 pages of Savage Worlds - The Sixth Gun - Adv - The One-Hand Gang.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/32 pages of Savage Worlds - The Sixth Gun - Adv - The Winding Way.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/98 pages of Savage Worlds - The Sixth Gun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/145 pages of Savage Worlds - The Thin Blue Line - A Detroit Police Story.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/3 pages of Savage Worlds - The Thin Blue Line - A Night at the Museum.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/85 pages of Savage Worlds - The Thin Blue Line - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/60 pages of Savage Worlds - TimeZero - The Mirrors of Carthage.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/55 pages of Savage Worlds - TimeZero - Tomorrow Bomb.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/208 pages of Savage Worlds - TimeZero.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/141 pages of Savage Worlds - Totems of the Dead - GM Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/161 pages of Savage Worlds - Totems of the Dead - Players Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/23 pages of Savage Worlds - Totems of the Dead - The Yuarcoan Empire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/33 pages of Savage Worlds - Ultima Forsan - A Taste of Macabre (Quickstart).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/6 pages of Savage Worlds - Ultima Forsan - Cardstock Characters - Set One.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 42/210 pages of Savage Worlds - Ultima Forsan - Core Rulebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/9 pages of Savage Worlds - Ultima Forsan - Dead in Venice.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/110 pages of Savage Worlds - Ultima Forsan - Macabre Ruthenia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/5 pages of Savage Worlds - Ultima Forsan - Modena Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/69 pages of Savage Worlds - Ultima Forsan - Once upon a time in Lucca.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - Ultima Forsan - The Iron Crown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of Savage Worlds - Ultima Forsan - The Monk.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/41 pages of Savage Worlds - Ultima Forsan - Wayland's Secret! - Part 1 - An Unexpected Meeting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/46 pages of Savage Worlds - Ultima Forsan - Wayland's Secret! - Part 2 - Forbidden Alchemy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/81 pages of Savage Worlds - Victorian Era - Gaslight.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/298 pages of Savage Worlds - Victorian Era - The Kerberos Club.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Savage Worlds - Victorian Era - The Legacy of Nemo.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/155 pages of Savage Worlds - War of the Dead - Chapter 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/159 pages of Savage Worlds - War of the Dead - Chapter 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/141 pages of Savage Worlds - War of the dead - Chapter 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - War of the dead - Figure Flats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/42 pages of Savage Worlds - War of the dead - Zombie Run!.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/23 pages of Savage Worlds - Weird Wars - Rome - Half Set Sun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/32 pages of Savage Worlds - Weird Wars - Rome - Nox Germanica.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of Savage Worlds - Weird Wars - Rome - Wellspring.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/99 pages of Savage Worlds - Weird Wars - Rome.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/10 pages of Savage Worlds - Weird Wars - Tour of Darkness - Children of the Bush.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/37 pages of Savage Worlds - Weird Wars - Tour of Darkness - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Savage Worlds - Weird Wars - Tour of Darkness - Templates.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/4 pages of Savage Worlds - Weird Wars - Tour of Darkness - Vehicles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Weird Wars/Tour of Darkness/Savage Worlds - Weird Wars - Tour of Darkness - Vehicles.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/146 pages of Savage Worlds - Weird Wars - Tour of Darkness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/98 pages of Savage Worlds - Weird Wars - Weird War I - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of Savage Worlds - Weird Wars - Weird War I - War Master's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/23 pages of Savage Worlds - Weird Wars - Weird War II - Adv - Bridge Across Time.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - Weird Wars - Weird War II - Adv - Dead Vengeance.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/31 pages of Savage Worlds - Weird Wars - Weird War II - Adv - Demonic Artillery.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/41 pages of Savage Worlds - Weird Wars - Weird War II - Adv - Ice Fang.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/48 pages of Savage Worlds - Weird Wars - Weird War II - Adv - Last Rites of the Black Guard.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/41 pages of Savage Worlds - Weird Wars - Weird War II - Adv - Warsaw God of Destruction.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Weird Wars - Weird War II - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/37 pages of Savage Worlds - Weird Wars - Weird War II - Island of Dreams.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/177 pages of Savage Worlds - Weird Wars - Weird War II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/81 pages of Weird Wars D20 - Weird War II - Adv - Hell in the Hedgerows.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/208 pages of Weird Wars D20 - Weird War II - Blood on the Rhine.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 66/66 pages of Weird Wars D20 - Weird War II - Dead From Above.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/145 pages of Weird Wars D20 - Weird War II - Land of the Rising Dead.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Savage Worlds - Wonderland No More - Adventure Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Wonderland No More/Savage Worlds - Wonderland No More - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/50 pages of Savage Worlds - Wonderland No More - Egg of Seven Parts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/3 pages of Savage Worlds - Wonderland No More - Figure Flats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Wonderland No More - Humpty Dumpty Pieces.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/13 pages of Savage Worlds - Wonderland No More - Map Pack.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Savage Worlds - Wonderland No More - The Crown of Alice - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/3 pages of Savage Worlds - Wonderland No More - The Crown of Alice Figure Flats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Wonderland No More - The Crown of Alice Map Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/37 pages of Savage Worlds - Wonderland No More - The Crown of Alice.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/196 pages of Savage Worlds - Wonderland No More.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/67 pages of Savage Worlds - World of the Dead - Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/227 pages of Savage Worlds - World of the Dead.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/6 pages of Savage Worlds - Deluxe Map Pack.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/67 pages of Savage Worlds - Fanmade Rules Compendium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Figure Flat Bases - Urban Combat.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Savage Worlds - Paranormal Templates.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Ally Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Core/Character Sheets/Savage Worlds - Ally Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Character Sheet (black and white).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Character Sheet 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Character Sheet 4.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Player Mat.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Player Mat.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Core/Character Sheets/Savage Worlds - Player Mat.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Explorers Society - Chase Rules Summary.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Explorers Society - Combat Cards v2.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Explorers Society - Combat Cards.pdf
+INFO keith_llm.data.pdf_layout: OCR: 146/146 pages of Savage Worlds - Core Rulebook 1E.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/146 pages of Savage Worlds - Core Rulebook Revised .pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/194 pages of Savage Worlds - Deluxe (Explorer's Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/161 pages of Savage Worlds - Deluxe.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/163 pages of Savage Worlds - Explorer's Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Savage Worlds - GM Screen 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - GM Screen 3.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/14 pages of Savage Worlds - GM's Screen 1E.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/11 pages of Savage Worlds - GM's Screen 2E.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/24 pages of Savage Worlds - Perilous Places & Serious Situations.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/16 pages of Savage Worlds - Test Drive V6!.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Core/Savage Worlds - Wheel of Raises.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of Savage Worlds - Fallout.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/28 pages of Savage Worlds - Savage Fallout - Area 5.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Savage Worlds - Savage Fallout - Biosphere - 08.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Savage Fallout - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/7 pages of Savage Worlds - Savage Fallout - Landfill.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Savage Fallout - Mat.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/38 pages of Savage Worlds - Savage Fallout - Overseer's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/14 pages of Savage Worlds - Savage Fallout - Redwood Towers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/25 pages of Savage Worlds - Savage Fallout - San Diego.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Savage Worlds - Savage Fallout - Wasteland Survival Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Savage Worlds - Savage Fallout - Weapons Cache.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/102 pages of Savage Worlds - Savage Star Wars 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Savaged Warcraft - The Enemy of My Enemy - Maps.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - A Magical Medley.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - A Malevolent Medley.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/76 pages of Savage Worlds - Age of Heroes.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Aliens vs Predators.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/94 pages of Savage Worlds - Apocalypse.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - Beyond the Veil.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Savage Worlds - Comancheria v2.5.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/30 pages of Savage Worlds - Comancheria v2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/48 pages of Savage Worlds - Degenesis Rough.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - Erth 3000.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - Justifiers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/39 pages of Savage Worlds - Omega World.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/20 pages of Savage Worlds - Privateers Bounty.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/127 pages of Savage Worlds - Raiders and Ruins.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/195 pages of Savage Worlds - RunePunk.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/32 pages of Savage Worlds - Savage Abilities.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Savage Worlds - Savage Arcanum.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/21 pages of Savage Worlds - Savage Armoury.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/96 pages of Savage Worlds - Savage Avatar - The Last Airbender.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/61 pages of Savage Worlds - Savage Battlestar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/89 pages of Savage Worlds - Savage Beasts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/38 pages of Savage Worlds - Savage Bond - Operative's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of Savage Worlds - Savage Bond 007.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/147 pages of Savage Worlds - Savage Free Bestiary 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/75 pages of Savage Worlds - Savage Gamma World Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Savage Gamma World.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/47 pages of Savage Worlds - Savage Space.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/20 pages of Savage Worlds - Savage Spellbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/20 pages of Savage Worlds - Savage Torg (v3).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/160 pages of Savage Worlds - Savage Vancian Magic.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Savaged Quirks.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/10 pages of Savage Worlds - Warhammer Fantasy Roleplay.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Sword of Conan/Savage Worlds - Sword of Conan - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/59 pages of Savage Worlds - Sword of Conan - Corebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/8 pages of Savage Worlds - Minis - Modern Ops - Figure Flats.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Minis - Modern Ops - Figure Flats.pdf
+INFO keith_llm.data.pdf_layout: OCR: 4/82 pages of Savage Worlds - Minis - Modern Ops.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/20 pages of Savage Worlds - Minis - Showdown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/19 pages of SWADE -  Deadlands Dark Ages - Sins of the Father (Preview].pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/53 pages of Savage Insider #01 - Building the Savage Worlds Community.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/56 pages of Savage Insider #02 - How the Dice roll.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/60 pages of Savage Insider #03 - What Lurks in the Shadows.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/56 pages of Savage Insider #04 - Shaking Things Up.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/60 pages of Savage Insider #05 - CONventional Gaming.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/58 pages of Savage Insider #06 - Holidays and Havoc.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/42 pages of Savage Insider #07 - End of Days.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/50 pages of Savage Insider #08 - Technology at the Table.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/70 pages of Savage Insider #09 - Tales of the Weird.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/168 pages of Savage Worlds - All for One - Régime Diabolique.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/117 pages of Savage Worlds - Apocalypse Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/160 pages of Savage Worlds - Codex Infernus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/173 pages of Savage Worlds - Contagion (Savage Edition, Updated).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/330 pages of Savage Worlds - Enascentia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Figure Flats - Critters #01.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Savage Worlds - Gothic Adventures Sampler.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/52 pages of Savage Worlds - Green's Guide to Ghosts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/94 pages of Savage Worlds - Judgment Day (2nd ed).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/172 pages of Savage Worlds - Marchland.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/316 pages of Savage Worlds - Mutant Chronicles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/93 pages of Savage Worlds - Mythic (Revised).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/22 pages of Savage Worlds - Night of the Living Dolls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/128 pages of Savage Worlds - Olympus Inc.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/81 pages of Savage Worlds - Orwell Industries - Powers & Perils Number One.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/74 pages of Savage Worlds - Rhune - Dawn of Twilight - Savage Primer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/71 pages of Savage Worlds - Strike Force 7.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/208 pages of Savage Worlds - The Widening Gyre.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/37 pages of Savage Worlds - They Came from Beyond Space.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/48 pages of Savage Worlds - Ultimate Celts Guide - The Lands of Albion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/59 pages of Savage Worlds - Ultimate Characters Guide - Psionics.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/79 pages of Savage Worlds - Ultimate Dark Ages Guide - Vikings.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/67 pages of Savage Worlds - Ultimate Game Mechanics Guide - Ground Warfare.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/67 pages of Savage Worlds - Ultimate Iron Age Guide - Three Kingdoms China.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/69 pages of Savage Worlds - Ultimate Knights Templar Guide - Reclaiming the Holy Land.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/42 pages of Savage Worlds - Ultimate Mass Battle Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/78 pages of Savage Worlds - Ultimate Medieval Guide - Feudal Japan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/49 pages of Savage Worlds - Ultimate Mongol Empire Guide - Thunder on the Steppe.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/66 pages of Savage Worlds - Ultimate Pirates, Privateers and Plunder Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/62 pages of Savage Worlds - Ultimate Three Kingdoms Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/202 pages of Savage Worlds - Vampire Earth Sourcebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/122 pages of Savage Worlds - Winter Eternal.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/101 pages of Savage Worlds - Zombacalypse.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Savage Worlds - Jumpstart - Adv - Dragon vs Lich Showdown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/26 pages of Savage Worlds - Jumpstart - Adv - Trailer Park Shark Attack.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/31 pages of Savage Worlds - Jumpstart - Archons of Nikud.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Savage Worlds - Jumpstart - Contagion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/42 pages of Savage Worlds - Jumpstart - Darwin's World - Feeding Grounds.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Savage Worlds - Jumpstart - Dead End.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Savage Worlds - Jumpstart - Heroes of Terra.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Savage Worlds - Jumpstart - Legion of Liberty.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/35 pages of Savage Worlds - Jumpstart - Sagas & Six-Guns.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/22 pages of Savage Worlds - Jumpstart - Steam Lords of Venus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/12 pages of Savage Worlds - Jumpstart - Steamscapes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/22 pages of Savage Worlds - Jumpstart - The City of the Steam Sun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/19 pages of Savage Worlds - Jumpstart - Titan Effect.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/27 pages of Savage Worlds - Jumpstart - Winter Eternal.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/14 pages of Savage Worlds - Jumpstart - Wiseguys.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/85 pages of Shark Bytes - Vol 1-2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/112 pages of Shark Bytes - Vol 1-3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/49 pages of Shark Bytes - Vol 2-2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/33 pages of Shark Bytes - Vol 3-2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/37 pages of Shark Bytes - Vol 4-1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Shark Bytes - Vol 4-2-GM.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/37 pages of Shark Bytes - Vol 4-2-Players.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/20 pages of Shark Bytes - Vol 4-3-Players.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/26 pages of Shark Bytes - Vol 4-3.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 2.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 4.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Shark Nibbles - 5-Character Journal.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 5-Character Journal.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 5.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/178 pages of Secret Agents of CROSS-public-draft-1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/178 pages of Secret Agents of CROSS-public-draft-3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/178 pages of Secret_Agents_of_CROSS_(Savage_Worlds).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/98 pages of SWADE_Savage_Tales_of_Science_Fiction.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/306 pages of SWADE_Science_Fiction_Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of SWSFC_Archetype_Cards_Set1_4Up.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 1063, 'cached': 277, 'rejected': 69, 'skipped': 10, 'archives': 0, 'failed': 0}
+{
+  "converted": 1063,
+  "cached": 277,
+  "rejected": 69,
+  "skipped": 10,
+  "archives": 0,
+  "failed": 0
+}

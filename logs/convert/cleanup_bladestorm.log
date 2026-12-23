@@ -1,0 +1,21 @@
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Combatant Template (4) Print EN.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Unit Template (4) Print EN.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Vehicle Template (4) Print EN.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Combatant Template (4) Print EN Blue.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Unit Template (4) Print EN Blue.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Vehicle Template (4) Print EN Blue.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Combatant Template (4) Print EN Green.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Unit Template (4) Print EN Green.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Vehicle Template (4) Print EN Green.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Combatant Template (4) Print EN Red.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Unit Template (4) Print EN Red.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Bladestorm Vehicle Template (4) Print EN Red.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 67, 'cached': 4, 'rejected': 0, 'skipped': 1, 'archives': 8, 'failed': 0}
+{
+  "converted": 67,
+  "cached": 4,
+  "rejected": 0,
+  "skipped": 1,
+  "archives": 8,
+  "failed": 0
+}

@@ -1,0 +1,15 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/32 pages of DDPS_PlanesofConflict_I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/34 pages of DDPS_PlanesofConflict_II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/66 pages of DDPS_PlanesofConflict_III.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/66 pages of DDPS_PlanesofConflict_IV.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/35 pages of DDPS_PlanesofConflict_V.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of Pages_from_DDPS_PlanesofConflict_VI.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 6, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 6,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,13 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/32 pages of DD2_PS_PlanesofChaos_I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/50 pages of DD2_PS_PlanesofChaos_III.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/130 pages of DD2_PS_PlanesofChaos_IV.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of DD2_PS_PlanesofChaos_V.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 5, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 5,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

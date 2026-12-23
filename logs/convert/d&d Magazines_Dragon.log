@@ -1,0 +1,13 @@
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Object 307 0 not defined.
+WARNING keith_llm.data.convert: conversion failed for 301-350/Dragon Magazine - 323.pdf: Invalid object in /Pages
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 450, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 450,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

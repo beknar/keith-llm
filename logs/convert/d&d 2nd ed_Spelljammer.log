@@ -1,0 +1,30 @@
+INFO keith_llm.data.pdf_layout: OCR: 232/232 pages of Adventures in Space Boxset.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/130 pages of CGR1 - The Complete Spacefarer's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 63/240 pages of Legend of Spelljammer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 70/70 pages of MC7 - Monstrous Compendium - Spelljammer Appendix I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 66/66 pages of MC9 - Monstrous Compendium - Spelljammer Appendix II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/85 pages of SJA1 - Wildspace.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/78 pages of SJA2 - Skull & Crossbows.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/78 pages of SJA3 - Crystal Spheres.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/78 pages of SJA4 - Under the Dark Fist.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 99/99 pages of SJQ1 - Heart of the Emeny.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of SJR1 - Lost Ships.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 99/99 pages of SJR2 - Realmspace.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of SJR3 - Dungeonmasters Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/67 pages of SJR4 - Practical Planetology.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/106 pages of SJR5 - Rock of Bral.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of SJR6 - Greyspace.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/106 pages of SJR7 - Krynnspace.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 68/68 pages of SJR8 - Space Lairs.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 70/70 pages of SJS1 - Goblins Return.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 251/251 pages of The Astromundi Cluster Boxset.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 231/231 pages of War Captain's Companion Boxset.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 21, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 21,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,16 @@
+INFO keith_llm.data.pdf_layout: OCR: 2/34 pages of DDPS_PlanesofLaw_I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of DDPS_PlanesofLaw_II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/34 pages of DDPS_PlanesofLaw_IV.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/34 pages of DDPS_PlanesofLaw_V.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of DDPS_PlanesofLaw_VI.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/32 pages of DDPS_PlanesofLaw_VII.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 60/80 pages of DDPS_PlanesofLaw_VIII.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 8, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 8,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

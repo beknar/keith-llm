@@ -1,0 +1,46 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/ClericSheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/ElfSheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/Form Fillable/ClericSheet-Fill.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/Form Fillable/ElfSheet-Fill.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/Form Fillable/WizardSheet-Fill.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of DCC - 0 Level Drawn.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing DCC - 0 Level Drawn.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/Third Party/DCC - 0 Level Drawn.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of DCC - Character Sheet Drawn.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing DCC - Character Sheet Drawn.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/Third Party/DCC - Character Sheet Drawn.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of custom character sheet, Diogo Nogueira.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing custom character sheet, Diogo Nogueira.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/Third Party/custom character sheet, Diogo Nogueira.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/WizardSheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of world tour 2016 level0 sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing world tour 2016 level0 sheets.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Character Sheets/world tour 2016 level0 sheets.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): DCC - RPG Errata.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of CUBM - Char Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Magazine/Crawling Under a Broken Moon/CUBM - Char Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/DCC - 83 The Chained Coffin - Box Set/DCC83 - The Chained Coffin (Box Set) - The Shudder Mountains - Overland Mountain Map.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of DCC83 - The Chained Coffin (Box Set) - The Shudder Mountains - Overland Mountain Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/DCC - 83 The Chained Coffin - Box Set/DCC83 - The Chained Coffin (Box Set) - The Shudder Mountains - Overland Mountain Map.pdf
+WARNING pypdf._page: Impossible to decode XFormObject /Im0: Declared stream length of 88948989 exceeds maximum allowed length.
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of DCC84-Cover.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/DCC - 84 Peril on the Purple Planet - Box Set/DCC84-Cover.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/DCC - 84 Peril on the Purple Planet - Box Set/DCC84-InsideCover.pdf
+INFO keith_llm.data.pdf_layout: OCR: 4/28 pages of DCC 82.5 - Dragora's Dungeon.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/DCC 82.5 - Dragora's Dungeon.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/Third-Party/In the Wake of the Zorkul minimal map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/Third-Party/Purple Duck Games/CE01 The Falcate Idol/CE01 - The Falcate Idol Map 2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/Third-Party/Purple Duck Games/CE02 The Black Goat/CE02 - The Black Goat - Map 2.jpg
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Lair_of_the_Mist_Men_Battlemaps.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/Third-Party/Purple Sorcerer Games/Lair of the Mist Men/Lair_of_the_Mist_Men_Battlemaps.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Lair_of_the_Mist_Men_Miniatures.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Modules/Third-Party/Purple Sorcerer Games/Lair of the Mist Men/Lair_of_the_Mist_Men_Miniatures.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 291, 'rejected': 22, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 291,
+  "rejected": 22,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

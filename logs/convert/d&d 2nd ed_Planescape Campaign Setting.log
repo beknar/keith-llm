@@ -1,0 +1,14 @@
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of DDPS_PlanescapeSetting_I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/68 pages of DDPS_PlanescapeSetting_II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/40 pages of DDPS_PlanescapeSetting_III.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/100 pages of DDPS_PlanescapeSetting_IV.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of DDPS_PlanescapeSetting_V.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 5, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 5,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

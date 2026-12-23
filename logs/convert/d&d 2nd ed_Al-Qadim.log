@@ -1,0 +1,23 @@
+INFO keith_llm.data.pdf_layout: OCR: 31/139 pages of ALQ1 - Golden Voyages.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/133 pages of ALQ2 - Assassin Mountain.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/128 pages of ALQ3 - A Dozen & One Adv.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/131 pages of ALQ4 - Secrets of the Lamp.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/162 pages of Arabian Adventures.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/128 pages of Caravans.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/128 pages of Cities of Bone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 60/249 pages of City of Delights.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/128 pages of Corsairs of the Great Sea.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 67/265 pages of Land of Fate.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/74 pages of MC13 - Monstrous Compendium - Al-Qadim.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of RPGA - Reunion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/128 pages of Ruined Kingdoms.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/132 pages of The Complete Sha'ir's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 14, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 14,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

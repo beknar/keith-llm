@@ -1,0 +1,83 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d20 variants/d20 Modern/d20 - Modern - Critical Locations.pdf (No /Root object! - Is this really a PDF?); falling back to pypdf
+WARNING pypdf._reader: invalid pdf header: b'\xff\xd8\xff\xe0\x00'
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for d20 Modern/d20 - Modern - Critical Locations.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.pdf_layout: OCR: 322/331 pages of d20 - Modern - Urban Arcana.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/192 pages of d20 - Modern - Weapons Locker.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/188 pages of Star Trek - Prime Directive d20 Modern - Core Rulebook.pdf look image-only; running Tesseract
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d20 variants/d20 Star Trek/Star Trek - Prime Directive d20 Modern - Introduction to the Star Fleet Universe.pdf (Invalid IV size (0) for CBC.); falling back to pypdf
+INFO keith_llm.data.pdf_layout: OCR: 6/16 pages of Star Trek - Prime Directive d20 Modern - Introduction to the Star Fleet Universe.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 97/97 pages of D20 - Star Wars - Arms And Equipment Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 387/387 pages of D20 - Star Wars - Core Rulebook (Revised).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of D20 - Star Wars - Coruscant And The Core Worlds.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of D20 - Star Wars - Darkside Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of D20 - Star Wars - Galactic Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of D20 - Star Wars - Game Master Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of D20 - Star Wars - Geonosis And The Outer Rim Worlds.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 161/185 pages of D20 - Star Wars - Hero's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 66/66 pages of D20 - Star Wars - Living Force Campaign Guide.pdf look image-only; running Tesseract
+WARNING pypdf._reader: incorrect startxref pointer(1)
+WARNING pypdf._reader: parsing for Object Streams
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of D20 - Star Wars - Map - Royal Naboo Starship Technical Layout.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/65 pages of D20 - Star Wars - Netbook Of Prestige Classes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 163/163 pages of D20 - Star Wars - Power Of The Jedi Sourcebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 161/161 pages of D20 - Star Wars - Rebellion Era Sourcebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - Star Wars - Secrets Of Naboo.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 94/94 pages of D20 - Star Wars - Secrets Of Tatooine.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/14 pages of D20 - Star Wars - Silent Death.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 114/114 pages of D20 - Star Wars - Starships Of The Galaxy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 143/143 pages of D20 - Star Wars - Tales Of The Jedi Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/1895 pages of D20 - Star Wars - The Completely Unofficial Star Wars Encyclopedia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/161 pages of D20 - Star Wars - The Dark Side Sourcebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/118 pages of D20 - Star Wars - The Jedi Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of D20 - Star Wars - The New Jedi Order Sourcebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of D20 - Star Wars - Ultimate Adversaries.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 225/225 pages of D20 - Star Wars - Ultimate Alien Anthology.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 226/226 pages of Knights_of_the_Old_Republic.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of STAR WARS D20 - Starships of the Galaxy Saga Edition (High Quality).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/161 pages of Star Wars - D20 - Dark Side Sourcebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of Star Wars - D20 - Galactic Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 387/387 pages of Star Wars - D20 - Revised Core Rulebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 225/225 pages of Star Wars Saga Edition - Legacy Era Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 226/226 pages of Star_Wars_-_SAGA_-_Knights_of_the_Old_Republic_(300dpi).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of Star_Wars_Saga_Edition_-_Threats_of_the_Galaxy_300dpi.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 226/226 pages of The_Force_Unleashed.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 225/225 pages of d20 - Star Wars Saga Edition - Clone Wars Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 225/225 pages of d20 - Star Wars Saga Edition - Galaxy at War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 420/776 pages of d20 - Star Wars Saga Edition - Galaxy of Intrigue.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of d20 - Star Wars Saga Edition - Jedi Academy Training Manual Fixed.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): d20 Star Wars/d20 - Star Wars Saga Edition - Jedi Academy Training Manual Fixed.pdf
+INFO keith_llm.data.pdf_layout: OCR: 161/162 pages of d20 - Star Wars Saga Edition - Jedi Academy Training Manual.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 161/161 pages of d20 - Star Wars Saga Edition - Rebellion Era Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/162 pages of d20 - Star Wars Saga Edition - Scavenger's Guide to Droids.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 225/225 pages of d20 - Star Wars Saga Edition - Scum and Villainy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 19/226 pages of d20 - Star Wars Saga Edition - The Unknown Regions.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Stargate SG-1 - Bundle Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 488/490 pages of Stargate SG-1 - Core rule book.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 178/178 pages of Stargate SG-1 - Living Gods.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 178/178 pages of Stargate SG-1 - Season1 - Fantastic Frontiers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 178/178 pages of Stargate SG-1 - Season2 - Friends & Foes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/197 pages of D&D - World of Warcraft - Even More Magic & Mayhem.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/246 pages of D&D - World of Warcraft - Horde Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/210 pages of D&D - World of Warcraft - Lands of Mystery.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/4 pages of D&D - World of Warcraft - Web Enhancement - Lands of Mystery Dragonspawn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/5 pages of D&D - World of Warcraft - Web Enhancement - Lands of Mystery Extra.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 124/124 pages of D&D 3.5 - Warcraft - Alliance and Horde Compendium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 253/253 pages of D&D 3.5 - Warcraft - Core Rulebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/211 pages of D&D 3.5 - Warcraft - Magic Mayhem.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 45/208 pages of D&D 3.5 - Warcraft - Manual of Monsters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/178 pages of D&D 3.5 - Warcraft - Shadows Light.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of D&D 3.5 - Warcraft - Web Enhancement - Balloonist.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of D&D 3.5 - Warcraft - Web Enhancement - Spellbreaker.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of D&D 3.5 - Warcraft - Web Enhancement - Spellsniper.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/197 pages of EMM&M.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/402 pages of World of Warcraft 2nd Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 77, 'cached': 198, 'rejected': 1, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 77,
+  "cached": 198,
+  "rejected": 1,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

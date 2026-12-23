@@ -1,0 +1,96 @@
+INFO keith_llm.data.pdf_layout: OCR: 171/171 pages of 1991 TSR Trading Cards - 750 Card Factory Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 171/171 pages of 1992 TSR Trading Cards - 750 Card Factory Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 111/111 pages of 1993 TSR Trading Cards - 495 Card Factory Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 111/111 pages of 1993 TSR Trading Cards - 495 Card Ruby Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of 1993 TSR Trading Cards - 65 Card Rare Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/132 pages of Battlesystem - Miniatures Rules.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/133 pages of Battlesystem - Skirmishes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 854/854 pages of CR1 - Wizard Spell Cards.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/824 pages of CR2 - Priest Spell Cards.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 864/864 pages of CR3 - Deck of Magical Items.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 116/326 pages of CR4 - Deck of Encounters Set 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 95/290 pages of CR5 - Deck of Encounters Set 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/126 pages of CR6 - Deck of Psionic Powers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 49/210 pages of Campaign Option, Council of Wyrms .pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 400/445 pages of Cardmaster Adventure Design Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Castle Sites.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 233/233 pages of Castles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 74/98 pages of City Sites.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 228/228 pages of Council of Wyrms Boxed Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/98 pages of Country Sites.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/130 pages of DMGR1 - Campaign Sourcebook and Catacomb Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/130 pages of DMGR2 - Castle Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of DMGR3 - Arms and Equipment Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of DMGR4 - Monster Mythology.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of DMGR5 - Creative Campaigning.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/130 pages of DMGR6 - The Complete Book of Villains.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of DMGR7 - The Complete Book of Necromancers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/130 pages of DMGR8 - Sages and Specialists.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of DMGR9 - Of Ships And Sea.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Deck of Many Things.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/84 pages of Dungeon Builder's Guidebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/194 pages of Dungeon Master Option - High-Level Campaigns.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/46 pages of Dungeon Master Screen Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dungeon Master Screen Revised.pdf
+INFO keith_llm.data.pdf_layout: OCR: 19/417 pages of Encyclopedia Magica Volume 1.pdf look image-only; running Tesseract
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+INFO keith_llm.data.pdf_layout: OCR: 24/417 pages of Encyclopedia Magica Volume 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/417 pages of Encyclopedia Magica Volume 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/418 pages of Encyclopedia Magica Volume 4.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/12 pages of Fighter's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/106 pages of HR1 - Vikings Campaign.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/98 pages of HR2 - Charlemagne's Paladins.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 99/99 pages of HR3 - Celts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 99/99 pages of HR4 - A Mighty Fortress.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/106 pages of HR5 - Glory of Rome.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/106 pages of HR6 - Age of Heroes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/106 pages of HR7 - Crusades.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/128 pages of PHBR1 - The Complete Fighter's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of PHBR10 - The Complete Book of Humanoids.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/130 pages of PHBR11 - The Complete Ranger's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of PHBR12 - The Complete Paladin's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/130 pages of PHBR13 - The Complete Druid's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/130 pages of PHBR14 - The Complete Barbarian's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/130 pages of PHBR15 - The Complete Ninja's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/130 pages of PHBR2 - The Complete Thief's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/130 pages of PHBR3 - The Complete Priest's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/130 pages of PHBR4 - The Complete Wizard's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/132 pages of PHBR5 - The Complete Psionics Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/130 pages of PHBR6 - The Complete Book of Dwarves.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/130 pages of PHBR7 - The Complete Bard's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/130 pages of PHBR8 - The Complete Book of Elves.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/130 pages of PHBR9 - The Complete Book of Gnomes and Halflings.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/198 pages of Player's Option - Combat & Tactics.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/194 pages of Player's Option - Skills & Powers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/194 pages of Player's Option - Spells & Magic.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/22 pages of Player's Pack - Fighters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/22 pages of Player's Pack - Priests.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/22 pages of Player's Pack - Thiefs.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/22 pages of Player's Pack - Wizards.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/290 pages of Priest Spell Compendium Volume 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 290/290 pages of Priest Spell Compendium Volume 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 66/256 pages of Priest Spell Compendium Volume 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of Priest's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/22 pages of REF1 - Dungeon Masters Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/11 pages of REF2 - Character Record Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of REF6 - Rogues Gallery.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/65 pages of The Magic Encyclopedia Volume 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 99/99 pages of The Magic Encyclopedia Volume 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/12 pages of Thief's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/14 pages of Wizard's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 289/289 pages of Wizards Spell Compendium Volume 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 61/288 pages of Wizards Spell Compendium Volume 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/290 pages of Wizards Spell Compendium Volume 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/290 pages of Wizards Spell Compendium Volume 4.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/162 pages of World Builders Guidebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 82, 'cached': 0, 'rejected': 1, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 82,
+  "cached": 0,
+  "rejected": 1,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,127 @@
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing DLWW_Archetypes_FormFillable.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): 20th celebration kickstarter/DLWW_Archetypes_FormFillable.pdf
+INFO keith_llm.data.pdf_layout: OCR: 9/9 pages of SWADE_Action_Cards_Poker_Size.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 20th celebration kickstarter/SWADE_Action_Cards_Poker_Size.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Esteren_Loch_Varn_Clues_Magientist_Ruins.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Esteren_Loch_Varn_Clues/Esteren_Loch_Varn_Clues_Magientist_Ruins.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Esteren_Loch_Varn_Clues_Savelli_Passion.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Esteren_Loch_Varn_Clues_Savelli_Passion.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Esteren_Loch_Varn_Clues/Esteren_Loch_Varn_Clues_Savelli_Passion.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Esteren_Loch_Varn_Clues_Vale_Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Esteren_Loch_Varn_Clues/Esteren_Loch_Varn_Clues_Vale_Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of MapOfMorden.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing MapOfMorden.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): MapOfMorden.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/flying mutant spider 1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/flying mutant spider 2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/mutant rat 1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/mutant rat 2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/mutant roach swarm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Savage Worlds Adventure Edition/images/scarlet dragon.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - Death Certificate.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - ID Cards.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Throne_Room_Cover.tif
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - 50 Fathoms - Maps - CaptainsQuarters.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Maps - CaptainsQuarters.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - 50 Fathoms - Maps - Caribdus Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - 50 Fathoms - Maps - Caribdus Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Maps - Caribdus Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - 50 Fathoms - Maps - El Marione.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Maps - El Marione.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/50 Fathoms/Savage Worlds - 50 Fathoms - Travel Distances.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/4 pages of Savage Worlds - Accursed - Absolution.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Accursed/Savage Worlds - Accursed - Absolution.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Savage Worlds - Accursed - Sand And Stone - Hebron and Hyphrates.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Accursed/Savage Worlds - Accursed - Sand And Stone - Hebron and Hyphrates.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Beasts & Barbarians - Dread Sea Dominions Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Beasts & Barbarians/Savage Worlds - Beasts & Barbarians - Dread Sea Dominions Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Deadlands Reloaded - Grim Prairie Trails - Parker Town Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Deadlands Reloaded/Deadlands Reloaded - Grim Prairie Trails - Parker Town Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of DLR - Train Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Deadlands Reloaded/Misc/DLR - Train Tiles.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Evernight/Savage Worlds - Evernight - Special Combat Rules.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Savage Worlds - Fantasy - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Fantasy/Savage Worlds - Fantasy - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Savage Worlds - Fantasy - One Sheet - The Tomb of Terrors - Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Fantasy - One Sheet - The Tomb of Terrors - Tiles.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Fantasy/Savage Worlds - Fantasy - One Sheet - The Tomb of Terrors - Tiles.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/32 pages of Savage Worlds - Iron Dynasty - Journey to Red Temple.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Iron Dynasty/Savage Worlds - Iron Dynasty - Journey to Red Temple.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - Character Sheet 1.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - Character Sheet 2.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necessary Evil - Colonel Clone's Base.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Necessary Evil - Colonel Clone's Base.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - Colonel Clone's Base.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necessary Evil - M'Buna Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necessary Evil/Savage Worlds - Necessary Evil - M'Buna Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Necropolis 2350 - Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Necropolis/Necropolis 2350/Savage Worlds - Necropolis 2350 - Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pirates of the Spanish Main/Savage Worlds - Pirates of the Spanish Main - Character Sheet (fillable).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pirates of the Spanish Main/Savage Worlds - Pirates of the Spanish Main - Record Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 10/10 pages of Savage Worlds - Pirates of the Spanish Main - Ship Deck Map Tiles #02.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pirates of the Spanish Main/Savage Worlds - Pirates of the Spanish Main - Ship Deck Map Tiles #02.pdf
+INFO keith_llm.data.pdf_layout: OCR: 4/5 pages of Savage Worlds - Daring Tales of Adventure - 00 - Pulp Rules.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Daring Tales of Adventure/Savage Worlds - Daring Tales of Adventure - 00 - Pulp Rules.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Daring Tales of Adventure - Figure Flats 2.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Daring Tales of Adventure/Savage Worlds - Daring Tales of Adventure - Figure Flats 2.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Savage Worlds - Daring Tales of Adventure - Pregens.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Daring Tales of Adventure - Pregens.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Daring Tales of Adventure/Savage Worlds - Daring Tales of Adventure - Pregens.pdf
+INFO keith_llm.data.pdf_layout: OCR: 4/38 pages of Savage Worlds - Pulp - Agents of Oblivion - Starfall Jungle.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Savage Worlds - Pulp - Agents of Oblivion - Starfall Jungle.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Pulp - The Eye of Kilquato - Figure Flats (1st Ed.).pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Pulp - The Eye of Kilquato - Figure Flats (1st Ed.).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Pulp/Savage Worlds - Pulp - The Eye of Kilquato - Figure Flats (1st Ed.).pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - RIFTS - Combat Map - Wasteland.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/RIFTS/Maps/Savage Worlds - RIFTS - Combat Map - Wasteland.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/RIFTS/Sheets/Savage Worlds - RIFTS - Powered Armor Sheet Form.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/RIFTS/Sheets/Savage Worlds - RIFTS - Powered Armor Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 20/20 pages of Savage Worlds - Rippers - Map Tiles - Insane Asylum.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Rippers/Netbooks & Addons/Savage Worlds - Rippers - Map Tiles - Insane Asylum.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Shaintar/Savage Worlds - Shaintar - Legends Arise - Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - Slipstream - Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Slipstream/Savage Worlds - Slipstream - Sheets.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Slipstream - Slipstream Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Slipstream/Savage Worlds - Slipstream - Slipstream Map.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Solomon Kane - Ally Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Solomon Kane/Savage Worlds - Solomon Kane - Ally Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Savage Worlds - Solomon Kane - Templates.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Solomon Kane/Savage Worlds - Solomon Kane - Templates.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Savage Worlds - Sundered Skies - Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Sundered Skies - Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Sundered Skies/Savage Worlds - Sundered Skies - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Sundered Skies - Map of the Sundered Skies.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Sundered Skies/Savage Worlds - Sundered Skies - Map of the Sundered Skies.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Temporal Probability Agency - Pamphlet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Temporal Probability Agency - Pamphlet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Temporal Probability Agency/Savage Worlds - Temporal Probability Agency - Pamphlet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - Death Certificate.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/The Last Parsec/Savage Worlds - The Last Parsec - Jumpcorp - ID Cards.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/4 pages of Savage Worlds - Weird Wars - Tour of Darkness - Vehicles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Weird Wars/Tour of Darkness/Savage Worlds - Weird Wars - Tour of Darkness - Vehicles.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/Wonderland No More/Savage Worlds - Wonderland No More - Character Sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Ally Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Core/Character Sheets/Savage Worlds - Ally Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Savage Worlds - Player Mat.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Savage Worlds - Player Mat.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Core/Character Sheets/Savage Worlds - Player Mat.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Core/Savage Worlds - Wheel of Raises.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - A Magical Medley.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - A Malevolent Medley.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - Beyond the Veil.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Savage Worlds - Erth 3000.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Fan/Sword of Conan/Savage Worlds - Sword of Conan - Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 2.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 4.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Shark Nibbles - 5-Character Journal.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 5-Character Journal.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/Savage Worlds/_Misc/Shark Nibbles/Shark Nibbles - 5.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 1340, 'rejected': 69, 'skipped': 10, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 1340,
+  "rejected": 69,
+  "skipped": 10,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,161 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of AA29 Doom of Red Rauthim.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Party/OSRIC/Advanced Adventures/AA29 Doom of Red Rauthim.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of AA30 To End the Rising.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Party/OSRIC/Advanced Adventures/AA30 To End the Rising.pdf
+INFO keith_llm.data.pdf_layout: OCR: 7/7 pages of Old Maps - Expedition to the Barrier Peaks.pdf look image-only; running Tesseract
+WARNING keith_llm.data.ocr: OCR failed on page 1 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Expedition to the Barrier Peaks.pdf: (1, 'Error in pixCreateHeader: requested w = 35000, h = 35000, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+WARNING keith_llm.data.ocr: OCR failed on page 2 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Expedition to the Barrier Peaks.pdf: (1, 'Error in pixCreateHeader: requested w = 35000, h = 35000, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+WARNING keith_llm.data.ocr: OCR failed on page 3 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Expedition to the Barrier Peaks.pdf: (1, 'Error in pixCreateHeader: requested w = 35000, h = 35000, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+WARNING keith_llm.data.ocr: OCR failed on page 4 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Expedition to the Barrier Peaks.pdf: (1, 'Error in pixCreateHeader: requested w = 35000, h = 35000, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+WARNING keith_llm.data.ocr: OCR failed on page 5 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Expedition to the Barrier Peaks.pdf: (1, 'Error in pixCreateHeader: requested w = 35000, h = 35000, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+WARNING keith_llm.data.ocr: OCR failed on page 6 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Expedition to the Barrier Peaks.pdf: (1, 'Error in pixCreateHeader: requested w = 35000, h = 35000, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Party/Old Maps - Expedition to the Barrier Peaks.pdf
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Old Maps - Lost Caverns of Tsojcanth.pdf look image-only; running Tesseract
+WARNING keith_llm.data.ocr: OCR failed on page 1 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Lost Caverns of Tsojcanth.pdf: (1, 'Error in pixCreateHeader: requested w = 22500, h = 29376, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+WARNING keith_llm.data.ocr: OCR failed on page 2 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Lost Caverns of Tsojcanth.pdf: (1, 'Error in pixCreateHeader: requested w = 26251, h = 34375, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+WARNING keith_llm.data.ocr: OCR failed on page 3 of /genai/keith-llm/data/raw/messy-text/d&d 1st ed advanced/3rd Party/Old Maps - Lost Caverns of Tsojcanth.pdf: (1, 'Error in pixCreateHeader: requested w = 22500, h = 30001, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Party/Old Maps - Lost Caverns of Tsojcanth.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/11 pages of AD&D First Quest - The Music Album.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Accessories/AD&D First Quest - The Music Album.zip/AD&D First Quest - The Music Album/AD&D First Quest The Music Album - Cover.jpg
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of Manual of the Planes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/52 pages of A0 - Danger at Darkshelf Quarry.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/26 pages of A1 - Slave Pits of the Undercity.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/146 pages of A1-4 - Scourge of the Slave Lords.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/44 pages of A2 - Secret of the Slavers Stockade.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/36 pages of A3 - Assault on the Aerie of the Slave Lords.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of A4 - In The Dungeons of The Slave Lords.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 48/103 pages of BattleSystem Box Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/46 pages of C1 - The Hidden Shrine of Tamoachan (Brown Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/46 pages of C1 - The Hidden Shrine of Tamoachan (Mono Cover).pdf look image-only; running Tesseract
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+INFO keith_llm.data.pdf_layout: OCR: 7/36 pages of C2 - Ghost Tower of Inverness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of C3 - Lost Island of Castanamir.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/40 pages of C4 - To Find a King.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/38 pages of C5 - The Bane of Llywelyn.pdf look image-only; running Tesseract
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+INFO keith_llm.data.pdf_layout: OCR: 11/70 pages of C6 - The Official RPGA Tournament Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/20 pages of D1 - Descent into the Depths of the Earth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/40 pages of D1-2 -  Descent into the Depths of the Earth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/24 pages of D2 - Shrine of the Kuo-Toa.pdf look image-only; running Tesseract
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of D3 - Vault of the Drow (Blue Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/34 pages of D3 - Vault of the Drow (Mono Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 55/55 pages of DQ1 - The Shattered Statue.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/36 pages of EX1 - Dungeonland.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/36 pages of EX2 - The Land Beyond the Magic Mirror.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of G1 - Steading of the Hill Giant Chief.pdf look image-only; running Tesseract
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+WARNING pdfminer.pdffont: Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+INFO keith_llm.data.pdf_layout: OCR: 9/40 pages of G1-2-3 - Against the Giants.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/12 pages of G2 - The Glacial Rift of the Frost Giant.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/22 pages of G3 - Hall of the Fire Giant King.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/154 pages of GDQ1-7 - Queen of Spiders.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 23/74 pages of H1 - Bloodstone Pass.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/54 pages of H2 - The Mines of Bloodstone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/38 pages of H3 - The Bloodstone Wars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/106 pages of H4 - The Throne of Bloodstone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of I1 - Dwellers of the Forbidden City.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/70 pages of I10 - Ravenloft II, The House on Gryphon Hill.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 58/58 pages of I11 - Needle.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/106 pages of I12 - Egg of the Phoenix.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/98 pages of I13 - Adventure Pack 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/68 pages of I14 - Swords of the Iron Legion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of I2 - Tomb of the Lizard King.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/38 pages of I3 - Pharaoh.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 147/147 pages of I3-5 - Desert of Desolation.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/37 pages of I5 - Lost Tomb of Martek.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/40 pages of I6 - Ravenloft.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/38 pages of I7 - Baltron's Beacon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/38 pages of I8 - Ravager of Time.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 54/54 pages of I9 - Day of Al'Akbar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/36 pages of L1 - The Secret of Bone Hill.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/40 pages of L2 - The Assassin's Knot.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/26 pages of L3 - Deep Dwarven Delve.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/137 pages of L4 - Devilspawn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/27 pages of L4C - The Lendore Isle Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/38 pages of Lankhmar - CA1 - Swords of the Undercity.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/47 pages of Lankhmar - CA2 - Swords of Deceit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 137/137 pages of Lankhmar City of Adventure.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 19/19 pages of MV1 - Midnight on Dagger Alley.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of N1 - Agianst the Cult of Reptile God.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of N2 - The Forest Oracle.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/38 pages of N3 - Destiny of Kings.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/54 pages of N4 - Treasure Hunt.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/54 pages of N5 - Under Illefarn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/98 pages of OP1 - Tales of the Outer Planes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/29 pages of Origins 1984 - Quest for the Golden Orb.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/40 pages of Q1 - Queen of the Demonweb Pits.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/20 pages of R1 - To the Aid of Falx.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 35/35 pages of R2 - The Investigation of Hydell.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of R3 - Egg of the Phoenix.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/36 pages of R4 - Doc's Island.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of R5 - The Great Bugbear Hunt.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of R6 - The 384th Incarnation of Bigby's Tomb.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/20 pages of RPGA1 - Rahasia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/20 pages of RPGA2 - Black Opal Eye.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/20 pages of RPGA3 - The Forgotten King.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/20 pages of RPGA4 - The Elixir of Life.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of RPGA5 - Riddle of Dolmen Moor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of RPGA6 - Incants of Ishcabeble.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of RPGA7 - Llywelyn's Tomb.pdf look image-only; running Tesseract
+WARNING pypdf._reader: Ignoring wrong pointing object 0 0 (offset 0)
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of RPGA8 - And the Gods Will Have Their Way.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/36 pages of S1 - Tomb of Horrors (Green Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of S1 - Tomb of Horrors (Mono Color).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 62/145 pages of S1-4 - Realm of Horror.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/16 pages of S2 - White Plume Mountain (Mono Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/20 pages of S2 - White Plume Mountain (Orange Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 40/76 pages of S3 - Expedition to the Barrier Peaks.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/70 pages of S4 -  Lost Caverns of Tsojcanth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/25 pages of T1 - The Village of Hommlet - (Green Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/25 pages of T1 - The Village of Hommlet - (Mono Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/146 pages of T1-4 - The Temple of the Elemental Evil.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/11 pages of T5 - The Temple of the Elemental Evil - Errata.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of The Official AD&D Coloring Album.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/38 pages of U1 - Sinister Secret of Saltmarsh.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/36 pages of U2 - Danger at Dunwater.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/54 pages of U3 - The Final Enemy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of UK1 - Beyond the Crystal Cave.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/38 pages of UK2 - The Sentinel.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 40/40 pages of UK4 - When A Star Falls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/38 pages of UK5 - Eye of the Seprent (1).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/38 pages of UK5 - Eye of the Seprent.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/38 pages of UK6 - All that Glitters....pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/38 pages of UK7 - Dark Clouds Gather.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/114 pages of Monster Manual 1 (Multi-Monster Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/114 pages of Monster Manual 1 (Orange Spine).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/162 pages of Monster Manual 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/70 pages of OA1 - Swords of the Daimyo.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/54 pages of OA2 - Night of the Seven Swords.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/54 pages of OA3 - Ochimo, The Spirit Warrior.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/78 pages of OA4 - Blood of the Yakuza.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/68 pages of OA5 - Mad Monkey vs the Dragon Claws.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 39/134 pages of OA6 - Ronin Challenge.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/110 pages of OA7 - Test of the Samurai.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 146/146 pages of Oriental Adventures.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/130 pages of Player's Handbook (Idol Cover).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/130 pages of Player's Handbook (Orange Spine).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 23/178 pages of A0-A4 - Against the Slave Lords.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/242 pages of Dungeon Masters Guide (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/114 pages of Monster Manual (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/130 pages of Player's Handbook (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 71/194 pages of S1-4 - Dungeons of Dread.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/130 pages of Unearthed Arcana (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/132 pages of Unearthed Arcana.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/130 pages of Wilderness Survival Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 126, 'cached': 171, 'rejected': 5, 'skipped': 21, 'archives': 1, 'failed': 0}
+{
+  "converted": 126,
+  "cached": 171,
+  "rejected": 5,
+  "skipped": 21,
+  "archives": 1,
+  "failed": 0
+}

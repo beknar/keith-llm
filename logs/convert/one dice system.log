@@ -1,0 +1,13 @@
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing OneDice_Universal_Character_Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): OneDice_Universal_Character_Sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing ODU_Character_Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): campaigns/ODU_Character_Sheet.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 17, 'rejected': 2, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 17,
+  "rejected": 2,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

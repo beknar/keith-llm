@@ -1,0 +1,52 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of HoE - Aircraft Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Hell on Earth/Misc/HoE - Aircraft Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Hell on Earth/Misc/HoE - Scrapper CS.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing DL - Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/DL - Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/DL - Las Vegas Casinos - Old.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Cowgirl.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 10.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 11.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 12.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 13.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 14.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 15.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 4.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 5.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 6.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 7.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 8.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/DL - Devil's Tower (Wyoming) - 9.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/Female Bounty Hunter.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/Gizmo - Energy Sword.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/Professor Perry 1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/Professor Perry 2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Pics/Professor Perry 3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_001.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_004.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_005.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_009.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_012.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_013.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_014.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_017.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_018.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_019.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_020.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_021.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_025.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_026.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_027.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Misc/Zeke Deadwood - Zombie Lawman (2009)/ZekeDeadwood_028.jpg
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 247, 'rejected': 41, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 247,
+  "rejected": 41,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

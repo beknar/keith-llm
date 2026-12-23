@@ -1,0 +1,12 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Forge_Engine_-_Character_Sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Forge_Engine_-_Combat_Tracker.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Forge_Engine_-_Combat_Tracker.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 2, 'rejected': 2, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 2,
+  "rejected": 2,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,28 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/star wars weg d6/rpg.rem.uz/Star Wars WEG D6/WEG40080 - Star Wars D6 - Creatures of the Galaxy.pdf (Unknown filter: param={}); falling back to pypdf
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Object 476 0 not defined.
+WARNING keith_llm.data.convert: conversion failed for rpg.rem.uz/Star Wars WEG D6/WEG40080 - Star Wars D6 - Creatures of the Galaxy.pdf: 'NoneType' object is not subscriptable
+INFO keith_llm.data.pdf_layout: OCR: 114/114 pages of WEG40158 - Star Wars D6 - Gundarks Fantastic Technology.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 123/123 pages of WEG40165 - Star Wars D6 - Classic Adventures Volume Five.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 186/186 pages of WEG40166 - Star Wars D6 - Alien Encounters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 66/66 pages of WEG40201 - Star Warriors Starfighter Combat Boardgame.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of WEG40203 - Assault on Hoth Boardgame.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 47/47 pages of WEG40207 - Escape From the Death Star Boardgame.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 207/207 pages of WEG40209 - Star Wars D6 - Darkstryder Campaign.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 140/140 pages of WEG40212 - Star Wars D6 - Mos Eisley Adventure Box Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 74/74 pages of WEG40215 - Star Wars D6 - Lords of the Expanse - Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/22 pages of WEG40215 - Star Wars D6 - Lords of the Expanse - Game aids.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 82/82 pages of WEG40215 - Star Wars D6 - Lords of the Expanse - Gamemaster Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/50 pages of WEG40215 - Star Wars D6 - Lords of the Expanse - Sector Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/66 pages of WEG40601 - Star Wars D6 - Imperial Double-cross.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 222/222 pages of WEG40602 - Star Wars D6 - Introductory Adventure Game - Box Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 14, 'cached': 113, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 14,
+  "cached": 113,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

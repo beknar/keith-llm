@@ -1,0 +1,34 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0001.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0002.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0003.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0004.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0005.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0006.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0007.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0008.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0009.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0010.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0011.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0012.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0013.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0014.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0015.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0016.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0017.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0018.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/ART GALLERY/dd0019.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/DDICE.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/Reference/1a.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/1500 - Dragon Dice/banner cards.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/DDICE.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/Reference/1a.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Dice (tsr1500).zip/Dragon Dice (tsr1500)/banner cards.JPG
+INFO keith_llm.data.convert: conversion complete: {'converted': 8, 'cached': 22, 'rejected': 25, 'skipped': 69, 'archives': 2, 'failed': 0}
+{
+  "converted": 8,
+  "cached": 22,
+  "rejected": 25,
+  "skipped": 69,
+  "archives": 2,
+  "failed": 0
+}

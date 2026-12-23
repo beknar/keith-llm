@@ -1,0 +1,40 @@
+INFO keith_llm.data.pdf_layout: OCR: 20/20 pages of Deck_of_Fate_Add-On_Deck_of_Blanks.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Deck_of_Fate_Add-On_Deck_of_Blanks.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/1 Fate System Rules/Fate Cards/Deck_of_Fate_Add-On_Deck_of_Blanks.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing A!C - FATE Character Worksheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Achtung Cthuhlu/A!C - FATE Character Worksheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Aeon Wave/AW Character Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Map Of The Baroqueverse (Updated).pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Baroque Space Opera/Map Of The Baroqueverse (Updated).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Daring Comics/Sheets & Cheats/DC Super Team Sheet(1).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Fate Hacks & Homebrews/NPC Template.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of fate_apoc_sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing fate_apoc_sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Fate Hacks & Homebrews/fate_apoc_sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Fudge/Fudge on the Fly CS.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/10 pages of Battlescenes - Death From Below.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Icons/Icons - WWII/Battlescenes - Death From Below.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Battlescenes - Werewolves Of The Gestapo.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Icons/Icons - WWII/Battlescenes - Werewolves Of The Gestapo.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/22 pages of The Ice Palace.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Icons/Icons - WWII/The Ice Palace.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of Villains Of WW2 - The Peoples Revolution.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Icons/Icons - WWII/Villains Of WW2 - The Peoples Revolution.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/It's Not My Fault/It's Not My Fault I'm Fantastic/INMF_Fantastic_Web_Edition.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Mindjammer/Sheet & Cheats/MJ Blank Octant Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Mindjammer/Sheet & Cheats/MJ Blank Sector Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Mindjammer/Sheet & Cheats/MJ Blank Subsector Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Mindjammer/Sheet & Cheats/MJ Planetary Schematic Form.pdf
+INFO keith_llm.data.pdf_layout: OCR: 9/133 pages of Divine Instruments of Fate.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Part-time Gods of Fate/Divine Instruments of Fate.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/118 pages of Fated Minions of the Source.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): rpg.rem.uz/FUDGE & FATE/Part-time Gods of Fate/Fated Minions of the Source.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 668, 'rejected': 19, 'skipped': 10, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 668,
+  "rejected": 19,
+  "skipped": 10,
+  "archives": 0,
+  "failed": 0
+}

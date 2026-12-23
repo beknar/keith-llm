@@ -1,0 +1,12 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Ironsworn-Ironlands-map-blank.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Tomkin-Ironsworn-20200214/Ironsworn-Ironlands-map-blank.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Tomkin-Ironsworn-20200214/Ironsworn-Oracles-Worksheet.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 24, 'rejected': 2, 'skipped': 1, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 24,
+  "rejected": 2,
+  "skipped": 1,
+  "archives": 0,
+  "failed": 0
+}

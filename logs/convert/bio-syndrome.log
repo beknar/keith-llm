@@ -1,0 +1,27 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/Modern_Card_Template.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/README.txt
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/assault_rifle.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/automatic_shotgun.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/chainsaw.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/combat_knife.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/combat_shotgun.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/grenade_launcher.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/highcaliber.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/interceptor.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/lightmachine_gun.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/long_sword.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/minigun.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/nightstick.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/rifle.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/semi_automaticpistol.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/submachine_gun.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): BioSyndromeCards.zip/tactical-vest.jpg
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 4, 'rejected': 18, 'skipped': 0, 'archives': 1, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 4,
+  "rejected": 18,
+  "skipped": 0,
+  "archives": 1,
+  "failed": 0
+}

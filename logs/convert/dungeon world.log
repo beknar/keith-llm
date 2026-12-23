@@ -1,0 +1,26 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Banner-GreenScar-AirshipMap.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Banner-GreenScar-AirshipMap.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-AirshipMap.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Banner-GreenScar-BrinkMap.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Banner-GreenScar-BrinkMap.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-BrinkMap.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-RegionMap/Banner-GreenScar-RegionMap-labels-BW.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-RegionMap/Banner-GreenScar-RegionMap-labels-color.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-RegionMap/Banner-GreenScar-RegionMap-labels-lowres.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-RegionMap/Banner-GreenScar-RegionMap-nolabels-BW.JPG
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-RegionMap/Banner-GreenScar-RegionMap-nolabels-color.JPG
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Banner-GreenScar-StonegladeMap.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Banner-GreenScar-StonegladeMap.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Banner-GreenScar/Banner-GreenScar-StonegladeMap.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Vecchione-DangerousSpaceJail-CountdownTimer.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Vecchione-DangerousSpaceJail-CountdownTimer.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Vecchione-DangerousSpaceJail/Vecchione-DangerousSpaceJail-CountdownTimer.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 36, 'rejected': 9, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 36,
+  "rejected": 9,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

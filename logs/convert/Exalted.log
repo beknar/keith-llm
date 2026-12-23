@@ -1,0 +1,17 @@
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Object 328 0 not defined.
+WARNING keith_llm.data.convert: conversion failed for Exalted 1st Edition/Sourcebooks/Storytellers Companion.pdf: Invalid object in /Pages
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Object 881 0 not defined.
+WARNING keith_llm.data.convert: conversion failed for Exalted 1st Edition/Sourcebooks/Time Of Tumult.pdf: Invalid object in /Pages
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 76, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 2}
+{
+  "converted": 0,
+  "cached": 76,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 2
+}

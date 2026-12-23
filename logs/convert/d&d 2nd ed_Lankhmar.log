@@ -1,0 +1,20 @@
+INFO keith_llm.data.pdf_layout: OCR: 74/74 pages of Lanhkmar - Rogues in Lanhkmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 72/72 pages of Lankhmar - Avengers in Lankhmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/202 pages of Lankhmar - Campaign Setting Box Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 163/163 pages of Lankhmar - City of Adventure.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 67/67 pages of Lankhmar - Cutthroats of Lanhkmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Lankhmar - LNA1 - Thieves of Lankhmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 103/103 pages of Lankhmar - LNA2 - Newhon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/78 pages of Lankhmar - LNA3 - Prince of Lankhmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 67/67 pages of Lankhmar - LNQ1 - Slayers of Lankhmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Lankhmar - LNR1 - Wonders of Lankhmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 70/70 pages of Lankhmar - LNR2 - Tales of Lankhmar.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 11, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 11,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

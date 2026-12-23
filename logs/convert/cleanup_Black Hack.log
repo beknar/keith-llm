@@ -1,0 +1,37 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of TCH-core-book-WRAP-COVER-version-6-7.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing TCH-core-book-WRAP-COVER-version-6-7.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): cthulhu hack/TCH-core-book-WRAP-COVER-version-6-7.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): cthulhu hack/the-cthulhu-hack-henning-ffcvr-v1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): extinction/EXTINCTION_Back_cover.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mecha-Hack_Char-Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-Battlemaps/JPGs/Corridor-Firefight.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-Battlemaps/JPGs/Enemy-Airfield.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-Battlemaps/JPGs/Frontier-Battlefield.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-Battlemaps/JPGs/Ruined-City.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-Battlemaps/JPGs/Space-Derelict.jpg
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Mecha-Hack_Battlemaps.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Mecha-Hack_Battlemaps.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-Battlemaps/Mecha-Hack_Battlemaps.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Aegis-Gladius-Mecha.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Auxiliary.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Bomber.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Colossus.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Combiner-Mecha.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Heavy-Hover-Tank.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Hybrid.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Kaiju-Dismantler.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Kaiju-Flea.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Vanguard.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual-VTT-Tokens/Verilian-Goliath.png
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Mission-Manual_Standees.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Mission-Manual_Standees.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): mecha hack/Mission-Manual_Standees.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 21, 'rejected': 22, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 21,
+  "rejected": 22,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

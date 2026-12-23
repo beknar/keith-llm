@@ -1,0 +1,20 @@
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of GURPS-Traveller-DeckPlan-1Beowulf-hex-20170610.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of GURPS-Traveller-DeckPlan-1Beowulf-square-20170610.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 19/19 pages of GURPS-Traveller-DeckPlan-2ModularCutter-hex.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 19/19 pages of GURPS-Traveller-DeckPlan-2ModularCutter-square.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/11 pages of GURPS-Traveller-DeckPlan-5Scout-hex.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/11 pages of GURPS-Traveller-DeckPlan-5Scout-square.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/11 pages of GURPS-Traveller-DeckPlan-4Assault-hex.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/11 pages of GURPS-Traveller-DeckPlan-4Assault-square.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of GURPS-Traveller-DeckPlan-6Dragon-hex.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of GURPS-Traveller-DeckPlan-6Dragon-square.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of GURPS-Traveller-InterstellarWars-CombatCounters.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 13, 'cached': 119, 'rejected': 0, 'skipped': 0, 'archives': 6, 'failed': 0}
+{
+  "converted": 13,
+  "cached": 119,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 6,
+  "failed": 0
+}

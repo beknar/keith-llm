@@ -1,0 +1,98 @@
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Map 1.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 1st Edition/City of Lies/Map 1.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Map 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Map 3.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): 1st Edition/City of Lies/Map 3.pdf
+INFO keith_llm.data.pdf_layout: OCR: 300/326 pages of Legend of the Five Rings.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/177 pages of Masters of Court.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of Masters of Magic.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/177 pages of Masters of War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/53 pages of L5R_Musha-Shugyo_Fanzine-01.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/106 pages of L5R_Musha-Shugyo_Fanzine-02.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/122 pages of L5R_Musha-Shugyo_Fanzine-03.02.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Rokugan Campaign Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Edition/Misc/Rokuganicalendar2.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Roll&Keep_ProbabilityChart.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Edition/Misc/Roll&Keep_ProbabilityChart.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/113 pages of l5r_musha-shugyo_fanzine-04.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/53 pages of Musha Shugyo 1 - Imperials.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/106 pages of Musha Shugyo 2 - Minor Clans.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/122 pages of Musha Shugyo 3 - Nonhumans.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/113 pages of Musha Shugyo 4 - Shadowlands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/192 pages of Prayers and Treasures.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 194/194 pages of The Four Winds - The Toturi Dynasty from Gold to Lotus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 178/178 pages of The Vacant Throne.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/17 pages of Tournament of the Emperor's Favored.pdf look image-only; running Tesseract
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/legend of the five rings/4th Edition/Emerald Empire.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 4th Edition/Emerald Empire.pdf: Stream has ended unexpectedly
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/legend of the five rings/4th Edition/Enemies of the Empire.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 4th Edition/Enemies of the Empire.pdf: Stream has ended unexpectedly
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/legend of the five rings/4th Edition/Imperial Histories 2.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 4th Edition/Imperial Histories 2.pdf: Stream has ended unexpectedly
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/legend of the five rings/4th Edition/Imperial Histories.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 4th Edition/Imperial Histories.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Legend of the Burning Sands 4E Conversion.pdf look image-only; running Tesseract
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/legend of the five rings/4th Edition/Legend of the Five Rings.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 4th Edition/Legend of the Five Rings.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.pdf_layout: OCR: 1/46 pages of Musha Shugyo - Kyuden Soyokaze.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/46 pages of Musha Shugyo - Kyuden Soyokaze.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/96 pages of Naishou Province.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Second City - Map Printing.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Second City - Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/100 pages of Second City - The City.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/18 pages of Second City - The Journal of Yogo Tanaka.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/108 pages of Second City - The People.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/20 pages of Second City - The Pillow Book of Ide Arahime.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/258 pages of Secrets of the Empire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/172 pages of Strongholds of the Empire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/218 pages of Sword and Fan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/202 pages of The Book of Air.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/218 pages of The Book of Earth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/202 pages of The Book of Fire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/202 pages of The Book of Void.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/202 pages of The Book of Water.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/306 pages of The Great Clans.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/108 pages of The Imperial Archives.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/84 pages of Unexpected Allies 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - Bloodspeakers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - Complete Exotic Arms Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 116/116 pages of D20 - Creatures of Rokugan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 114/114 pages of D20 - Fortunes and Winds.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - Magic of Rokugan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 160/260 pages of D20 - Oriental Adventures.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 232/232 pages of D20 - Rokugan Companion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - The Hidden Emperor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - The Way of the Ninja.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - The Way of the Open Hand.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - The Way of the Samurai.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of D20 - The Way of the Shugenja.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/98 pages of D20 - The Way of the Thief.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/98 pages of D20 - Way of the Daimyo.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Secrets Of The Crab.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Secrets Of The Crane.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/96 pages of Secrets Of The Dragon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Secrets Of The Lion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Secrets Of The Mantis.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Secrets Of The Phoenix.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Secrets Of The Scorpion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 96/96 pages of Secrets Of The Shadowlands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 96/96 pages of Secrets Of The Unicorn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Rokugan Campaign Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/93 pages of A Guide to Rokugani Heraldry.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 194/194 pages of Live-Action Roleplaying.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): MISC/Rokugani Calendar.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): MISC/knowfinity-l5r Clanless Back.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 103, 'cached': 101, 'rejected': 6, 'skipped': 0, 'archives': 0, 'failed': 5}
+{
+  "converted": 103,
+  "cached": 101,
+  "rejected": 6,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 5
+}

@@ -1,0 +1,30 @@
+INFO keith_llm.data.pdf_layout: OCR: 13/13 pages of STA Starter Set Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/13 pages of STA Starter Set Maps P+P.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of STA Starter Set Rules Booklet P+P.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of STA Starter Set Tokens P+P.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): star trek adventures starterset.zip/STA Starter Set Print and Play/STA Starter Set Tokens P+P.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): star trek adventures starterset.zip/STA Starter Set Print and Play/cover.JPG
+INFO keith_llm.data.pdf_layout: OCR: 13/13 pages of STA Starter Set Maps P+P.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of STA Starter Set Rules Booklet P+P.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of STA Starter Set Tokens P+P.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): star trek adventures starterset.zip/STA Starter Set Print and Play.zip/STA Starter Set Print and Play/STA Starter Set Tokens P+P.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of STA Starter Set Rules Booklet PDF.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of STA Starter Set Tokens.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing STA Starter Set Tokens.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): star trek adventures starterset.zip/STA Starter Set Tokens.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of TNG Trouble on Omned III - black - 0731.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of TNG Trouble on Omned III - white - 0731.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of QUADRANT_MAP_550x870_AUG24.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/8 pages of STA_Gamemaster_Artscreen_printer_friendly_v1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of Star Trek Adventures GM Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/21 pages of TNG The Gravity of the Crime - black - 0819.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/21 pages of TNG The Gravity of the Crime - white - 0819.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 39, 'cached': 40, 'rejected': 4, 'skipped': 0, 'archives': 7, 'failed': 0}
+{
+  "converted": 39,
+  "cached": 40,
+  "rejected": 4,
+  "skipped": 0,
+  "archives": 7,
+  "failed": 0
+}

@@ -1,0 +1,10 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Sheet's & Lists/3rd edition/Character Sheets/Character Sheet v3.5.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 31, 'rejected': 1, 'skipped': 3, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 31,
+  "rejected": 1,
+  "skipped": 3,
+  "archives": 0,
+  "failed": 0
+}

@@ -1,0 +1,335 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Gods of the Fall/Five Deeps.jpg
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Numenera Character Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Game Aids/Numenera Character Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Blank World Hex Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Blank World Hex Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Maps/Blank World Hex Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Numenera Poster Unlabeled.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Maps/Numenera Poster Unlabeled.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Need to find.txt
+INFO keith_llm.data.pdf_layout: OCR: 60/60 pages of XP Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing XP Deck.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Supplements/XP Deck.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of KS_Door2.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Terrain PDFs/KS_Door2.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of KS_Ramp.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing KS_Ramp.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Terrain PDFs/KS_Ramp.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of KS_Wall_3i.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Numenera/Terrain PDFs/KS_Wall_3i.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/The Strange/Game Aids/Ardeyn Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/The Strange/Game Aids/Ruk Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/The Strange/Missing files.txt
+INFO keith_llm.data.convert: discarded (unreadable / no text): Campaign Settings/Unmasked/Need To Find.txt
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-1-John-Peterson.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-11-Robert-Pitturru.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-12-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-13-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-19-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-2-Danar-Worya.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-20-Grzegorz-Pedrycz.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-21-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-22-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-23-Jacob-Atienza.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-24-Jacob-Atienza.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-25-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-26-Marco Caradonna.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-3-Milivoj-Ceran.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-4-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-5-Guido-Kuip.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-7-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-8-Grzegorz-Pedrycz.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/CSC Art Pack 1/Cypher-System-Rulebook-9-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 01 Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 02-Roberto Pitturru.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 03-Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 04-Jacob Atienza.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 05-Mirco Paganessi.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 06-Kim Sokol.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 07-Matt Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 08-Aaron Riley.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 09-Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 10-Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 11-Roberto Pitturru.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 12-Matt Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 13-Grzegorz Pedrycz.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 14-Aaron Riley.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 15-Felipe Escobar.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall Map Afterworld-Jared Blando.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall Map Deeps-Jared Blando.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-1-John-Peterson.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-11-Robert-Pitturru.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-12-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-13-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-19-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-2-Danar-Worya.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-20-Grzegorz-Pedrycz.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-21-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-22-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-23-Jacob-Atienza.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-24-Jacob-Atienza.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-25-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-26-Marco Caradonna.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-3-Milivoj-Ceran.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-4-Matt-Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-5-Guido-Kuip.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-7-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-8-Grzegorz-Pedrycz.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator/Cypher_System_Creator_Resource_-_Art_Set_1.zip/CSC Art Pack 1/Cypher-System-Rulebook-9-Kieran-Yanner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 01 Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 02-Roberto Pitturru.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 03-Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 04-Jacob Atienza.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 05-Mirco Paganessi.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 06-Kim Sokol.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 07-Matt Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 08-Aaron Riley.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 09-Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 10-Lie Setiawan.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 11-Roberto Pitturru.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 12-Matt Stawicki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 13-Grzegorz Pedrycz.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 14-Aaron Riley.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall 15-Felipe Escobar.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall Map Afterworld-Jared Blando.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Cypher Creator Resources/Art Set 1 - Gods of the Fall/Gods of the Fall Map Deeps-Jared Blando.jpg
+INFO keith_llm.data.pdf_layout: OCR: 60/60 pages of Numenera XP Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Numenera XP Deck.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Game Tools/Decks/Numenera/Numenera XP Deck.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Numenera Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Game Tools/Numenera Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Setting - Gods of the Fall/Maps/Five Deeps.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Blank World Hex Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Blank World Hex Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Setting - Numenera/Maps/Blank World Hex Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Numenera Poster Unlabeled.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Setting - Numenera/Maps/Numenera Poster Unlabeled.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Setting - The Strange/Maps/Ardeyn Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Setting - The Strange/Maps/Ruk Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/720px-Peregrine_Profile_Sheet_1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/_CaptainsYacht_SovereignClass.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/adventure 4 - space map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/adventure 6 - map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/adventure 8 map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/anchorage1 - top level.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/beneath_the_praymid_map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/crash_map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/escape_from_the_obelisk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/galaxy_local.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/galaxy_ne.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/galaxy_nw.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/galaxy_se.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/inorganics cruiser.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/inside_the_pyramid_map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/lost_in_the_swamp_map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/Cypher-System-Rulebook-20-Grzegorz-Pedrycz.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/ExecutorBattle-SWM.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/Von-Neumann-Probe.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/akagi outside.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/cropped-st_bridgescene_final_layered_red.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/iilari medium drone.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/iilari1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/iilari2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/iilari3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/interceptor.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/kuri inside.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/kuri outside.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/logo 2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/lost galaxy big logo.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/lost galaxy small logo.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/mars base sera.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/earth starships/LargeBlueShip.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/earth starships/attribution.txt
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/earth starships/blue buster.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 1/orangeship.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 1/orangeship2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 1/orangeship3.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 1/smallorange.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 2/blueship1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 2/blueship2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 2/blueship3.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/open game art/millionth vector/faction 2/blueship4.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/patrol fleet.jpeg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/prime earth defense.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/romari1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/romari2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/romari3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/romari4.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/ryo-ohki black and white.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/ryo-ohki map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/ryo-ohki.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/scout drone.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/sf-23a fighter.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/shuttle map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/shuttle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/si-dek1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/si-dek2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/si-dek3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/solar mirror.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/solar system.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/starlance_telemon.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/tenryu outisde.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/travellers.PNG
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/yukikaze inside.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/media wiki assets/yukikaze outside.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/natural_and_unnatural_map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/player ships.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/please_help_us_map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/rude awakening/devilfish-starship-no-grid.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/rude awakening/rude-awakening-full-map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/rude awakening/rude-awakening-vt-maps.zip/devilfish-starship-no-grid.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/rude awakening/rude-awakening-vt-maps.zip/rude-awakening-full-map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/shadow_out_of_innsmouth.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/101.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Jade/Art/Jade 01.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Jade/Art/Jade 02.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Jade/Art/Jade Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Jade/Art/Jericho Engagement.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Phoenix/Art/Gryphon and Phoenix.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Phoenix/Art/Phoenix 01.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Phoenix/Art/Phoenix 02.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Phoenix/Art/Phoenix 03.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Phoenix/Art/Phoenix Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Port Jericho/Art/Port Jericho 01.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Port Jericho/Art/Port Jericho 02.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Port Jericho/Art/Port Jericho 03.jpg
+INFO keith_llm.data.pdf_layout: OCR: 70/72 pages of Port Jericho Maps_BW.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Port Jericho/Port Jericho Maps_BW.pdf
+INFO keith_llm.data.pdf_layout: OCR: 70/72 pages of Port Jericho Maps_color.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/19.Redux_Alpha/Port Jericho/Port Jericho Maps_color.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/Base Layout 1 and 2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/Base Layout 3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/Colony Pod.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/TOAD and Colony.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/Tri-Toad Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/TriToad 1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/TriToad 2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Colony Pods/Art/TriToad 3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Starlance/Art/Starlance 01.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Starlance/Art/Starlance 02.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Starlance/Art/Starlance 03.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Starlance/Art/Starlance Telemon and Tri-TOAD.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Telemon/Art/Telemon BR Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Telemon/Art/Telemon Blockade Runner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Telemon/Art/Telemon Extended Blockade Runner.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Telemon/Art/Telemon Extended.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Telemon/Art/Telemon Map.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/20. Redux_Beta/Telemon/Art/Telemon.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeoricMaps_TheMagpie.zip/HeoricMaps_TheMagpie.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeoricMaps_TheMagpie_Restroom.zip/HeoricMaps_TheMagpie_Restroom.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_HLS_Sentinel_jpeg.zip/HeroicMaps_HLS_Sentinel_jpeg.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of HeroicMaps_Magpie_SheetDwithRestroompdf.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing HeroicMaps_Magpie_SheetDwithRestroompdf.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Magpie_SheetDwithRestroompdf.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level1_Full_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level2_Full_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level3_Full_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID_White.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_GRID_White/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level2_Full_GRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_NoGRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_NoGRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level2_Full_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_NoGRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_NoGRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level3_Full_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_NoGRID_White.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_Full_Jpeg_NoGRID_White/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level2_Full_NoGRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_GRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_GRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level1_VTT_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_GRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_GRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level2_VTT_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_GRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_GRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level3_VTT_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_NoGRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_NoGRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level1_VTT_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_NoGRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_NoGRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level2_VTT_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_NoGRID.zip/HeroicMaps_Orbital_Station_Scova4_Red_Alert_VTT_NoGRID/HeroicMaps_OrbitalStation_Scova4_RedAlert_Level3_VTT_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID/HeroicMaps_Orbital_Station_Scova4_Level2_Full_Jpeg_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID/HeroicMaps_Orbital_Station_Scova4_Level3_Full_Jpeg_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova4_Level1_FullJpeg_GRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova4_Level2_FullJpeg_GRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova4_Level3_FullJpeg_GRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova4_Level1_FullJpeg_GRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova4_Level2_FullJpeg_GRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_GRID_White/HeroicMaps_Orbital_Station_Scova4_Level3_FullJpeg_GRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_NoGRID.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_NoGRID/HeroicMaps_Orbital_Station_Scova4_Level2_Full_Jpeg_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_NoGRID_White.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_NoGRID_White/HeroicMaps_Orbital_Station_Scova4_Level1_FullJpeg_NoGRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_NoGRID_White.zip/HeroicMaps_Orbital_Station_Scova_4_Full_Jpeg_NoGRID_White/HeroicMaps_Orbital_Station_Scova4_Level3_FullJpeg_NoGRID_White.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_VTT_GRID.zip/HeroicMaps_Orbital_Station_Scova_4_VTT_GRID/HeroicMaps_Orbital_Station_Scova4_Level1_VTT_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_VTT_GRID.zip/HeroicMaps_Orbital_Station_Scova_4_VTT_GRID/HeroicMaps_Orbital_Station_Scova4_Level2_VTT_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_VTT_GRID.zip/HeroicMaps_Orbital_Station_Scova_4_VTT_GRID/HeroicMaps_Orbital_Station_Scova4_Level3_VTT_GRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_VTT_NoGRID.zip/HeroicMaps_Orbital_Station_Scova_4_VTT_NoGRID/HeroicMaps_Orbital_Station_Scova4_Level1_VTT_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_VTT_NoGRID.zip/HeroicMaps_Orbital_Station_Scova_4_VTT_NoGRID/HeroicMaps_Orbital_Station_Scova4_Level2_VTT_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Orbital_Station_Scova_4_VTT_NoGRID.zip/HeroicMaps_Orbital_Station_Scova_4_VTT_NoGRID/HeroicMaps_Orbital_Station_Scova4_Level3_VTT_NoGRID.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Spacecraft_HLS_Perceptas_JPEG.zip/HeroicMaps_Spacecraft_HLS_Perceptas_JPEG.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/heroic maps/HeroicMaps_Spacecraft_Old_Scoter_jpeg.zip/HeroicMaps_Spacecraft_Old_Scoter_jpeg.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/aegis flipped.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/crystal shark.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/elite soldier.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/hive unity trooper.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/metallic centipede.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/space hydra.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Automated Orbital (Battery).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Avenger (Cruiser, Attack).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Bringer Of Victory (Battleship).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Crystal Base (Space Fortress).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Defender (Frigate).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Glaudez (Battleship, Heavy).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Goruba (Autostar).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Grendyl (Fighter, Superiority).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Harvester (Carrier).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Hyperion (Bomb).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Invader (Planetary Assault Ship).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Kealer (Shuttle).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Kileah (Cruiser, Heavy Strike).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Kilur (Cruiser, Light Strike).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Kojo (Corvette).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Plaeides (Battleship).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Prax (Carrier, Medium) (1).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Prax (Carrier, Medium).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Sark (Fighter, Reconnaisance).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Storm (Destroyer).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Tobin (Gunship).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Tobin (Recon Battlecraft).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Tobin (Shuttle).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Triad (Patrol Ship).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Tymean (Fighter-Bomber).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Vengeful (Carrier, Twin-Deck).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/Zobak (Heavy Factory Ship).gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/hailstorm-carrier-single-deck.gif
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of hexagonal.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing hexagonal.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/hexagonal.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/the blueprints/ravager-carrier-single-deck-attack.gif
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/star blazers ships/warbot.jpg
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of beowulf-hero.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing beowulf-hero.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/traveller/beowulf-hero.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of gyrocadis-hero.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing gyrocadis-hero.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/traveller/gyrocadis-hero.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of suleiman-hero.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing suleiman-hero.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/traveller/suleiman-hero.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Wolves-uncut-Mourning.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/wolves of albion/Wolves-uncut-Mourning.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Wolves-uncut-Shadow.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship designs/wolves of albion/Wolves-uncut-Shadow.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship supplements/A3_Hex_Battlemaps.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing A4_Hex_Battlemaps.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship supplements/A4_Hex_Battlemaps.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of TTA_ad.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship supplements/Destinations 7-Osiris/TTA_ad.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Letter_Hex_Battlemaps.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/ship supplements/Letter_Hex_Battlemaps.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/space hulk 1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/space hulk 2.png
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of TTA_ad.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/starrunner and destinations/Cantinas and More/TTA_ad.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of TTA_ad.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/starrunner and destinations/Charons Wall/TTA_ad.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of TTA_ad.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/starrunner and destinations/Destinations Trident Vespa/TTA_ad.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of TTA_ad.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/starrunner and destinations/Destinations_Repair_Station_7-Osiris.zip/Destinations 7-Osiris/TTA_ad.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/the_wardrobe.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): custom space exploration setting/wasp1.jpg
+INFO keith_llm.data.convert: conversion complete: {'converted': 12, 'cached': 589, 'rejected': 289, 'skipped': 64, 'archives': 21, 'failed': 0}
+{
+  "converted": 12,
+  "cached": 589,
+  "rejected": 289,
+  "skipped": 64,
+  "archives": 21,
+  "failed": 0
+}

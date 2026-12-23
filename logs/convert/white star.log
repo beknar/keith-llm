@@ -1,0 +1,11 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): White Star Individual Character Sheets/White Star Base Character Sheet Only.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): White Star Individual Character Sheets/White Star Blank Character Sheet.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 20, 'rejected': 2, 'skipped': 1, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 20,
+  "rejected": 2,
+  "skipped": 1,
+  "archives": 0,
+  "failed": 0
+}

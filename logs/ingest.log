@@ -1,0 +1,47 @@
+INFO keith_llm.data.corpus: low quality, skipping: data/raw/starfire/Ultimate Starfire CD/Classic Starfire/!Completed Nexuses/Starfire in Nexus2.doc.txt
+INFO keith_llm.data.corpus: low quality, skipping: data/raw/starfire/Ultimate Starfire CD/Galactic Starfire/GSF forms.doc.txt
+INFO keith_llm.data.corpus: low quality, skipping: data/raw/starfire/Ultimate Starfire CD/Galactic Starfire/SAW/SAW(GSF).doc.txt
+INFO keith_llm.data.corpus: low quality, skipping: data/raw/other/TIER/TIER_Blank_Character_Sheet.doc.txt
+INFO keith_llm.data.corpus: low quality, skipping: data/raw/other/TIER/TIER_Experience_Charts.doc.txt
+INFO keith_llm.data.corpus: corpus written to data/processed/corpus.jsonl: {'files_scanned': 19704, 'cache_hits': 6229, 'archives_expanded': 0, 'skipped_unsupported': 0, 'dropped_low_quality': 5, 'dropped_exact_dup': 2791, 'dropped_near_dup': 631, 'documents': 16277, 'characters': 3331962705, 'by_system': {'d6': 131, 'dnd5e': 3174, 'savage_worlds': 1265, 'call_of_cthulhu': 1205, 'dnd_magazines': 892, 'dnd_2e': 666, 'dnd_3e': 553, 'dnd_35': 94, 'fate': 611, 'dnd_becmi': 473, 'd20_modern': 540, 'shadowrun': 391, 'dnd_4e': 590, 'd20_variants': 76, 'add_1e': 291, 'cypher': 398, 'l5r': 141, 'warhammer_40k': 175, 'gurps': 126, 'starfire': 496, 'battletech': 140, 'deadlands': 244, 'exalted': 76, 'iron_kingdoms': 49, 'cyberpunk': 500, 'dcc': 270, 'world_of_darkness': 39, 'generic': 2671}}
+{
+  "files_scanned": 19704,
+  "cache_hits": 6229,
+  "archives_expanded": 0,
+  "skipped_unsupported": 0,
+  "dropped_low_quality": 5,
+  "dropped_exact_dup": 2791,
+  "dropped_near_dup": 631,
+  "documents": 16277,
+  "characters": 3331962705,
+  "by_system": {
+    "d6": 131,
+    "dnd5e": 3174,
+    "savage_worlds": 1265,
+    "call_of_cthulhu": 1205,
+    "dnd_magazines": 892,
+    "dnd_2e": 666,
+    "dnd_3e": 553,
+    "dnd_35": 94,
+    "fate": 611,
+    "dnd_becmi": 473,
+    "d20_modern": 540,
+    "shadowrun": 391,
+    "dnd_4e": 590,
+    "d20_variants": 76,
+    "add_1e": 291,
+    "cypher": 398,
+    "l5r": 141,
+    "warhammer_40k": 175,
+    "gurps": 126,
+    "starfire": 496,
+    "battletech": 140,
+    "deadlands": 244,
+    "exalted": 76,
+    "iron_kingdoms": 49,
+    "cyberpunk": 500,
+    "dcc": 270,
+    "world_of_darkness": 39,
+    "generic": 2671
+  }
+}

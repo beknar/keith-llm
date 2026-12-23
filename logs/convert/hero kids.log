@@ -1,0 +1,12 @@
+INFO keith_llm.data.pdf_layout: OCR: 53/53 pages of Hero_Kids_-_Fantasy_Expansion_-_Monster_Compendium_-_Monsters.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Hero_Kids_-_Fantasy_Expansion_-_Monster_Compendium_-_Monsters.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Hero_Kids_-_Fantasy_Expansion_-_Monster_Compendium_-_Monsters.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 41, 'rejected': 1, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 41,
+  "rejected": 1,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

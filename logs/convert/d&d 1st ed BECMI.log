@@ -1,0 +1,46 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): 1977 Holmes/Gateway to Adventure - 1979 TSR Catalog.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): 1977 Holmes/Holmes + OD&D Reference Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): 1977 Holmes/Holmes Cook Reference Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 9/63 pages of The Complete BX Adventurer.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 1981 B.X MoldvayCook/The Complete BX Adventurer.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ14/map-001.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ14/map-003.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ14/map-004.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ14/map-008.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-003.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-004.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-005.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-006.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-007.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-008.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-floors-comp.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-Rockhome-topo-comp.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-001.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-002.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-003.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-004.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-005.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-006.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-007.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): GAZ6/map-floors-008.jpg
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing The Arduin Adventure - Character Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/3rd Party/Arduin/The Arduin Adventure - Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 4/29 pages of Tomb of The Iron God.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/3rd Party/Swords & Wizardry/Modules/Tomb of The Iron God.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/Blackmoor Original Map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/ODD Print on Parchment Covers/Chainmail Cover.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of ODD Supplement II.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/ODD Print on Parchment Covers/ODD Supplement II.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of ODD Swords & Spells.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/ODD Print on Parchment Covers/ODD Swords & Spells.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/ODD Print on Parchment Covers/Whitebox Cover.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Original D&D/ODD Print on Parchment Covers/Woodbox Cover.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 482, 'rejected': 32, 'skipped': 3, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 482,
+  "rejected": 32,
+  "skipped": 3,
+  "archives": 0,
+  "failed": 0
+}

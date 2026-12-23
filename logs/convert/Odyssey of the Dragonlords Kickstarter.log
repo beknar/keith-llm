@@ -1,0 +1,99 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/City - Aresia (Numbered).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/City - Estoria (Numbered).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/City - Sunken Kingdom (Numbered).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/City - Temple District (Numbered).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Amazon Prison.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Colossus of Pythor.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Empyrean Palace.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Hypnos Throne.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Lizardfolk Village.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Oracle Temple Exterior.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Oracle Temple Grotto.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Oracle Temple Interior.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Praxys, Chamber Levels.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Praxys, Entrance.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Praxys, Full Tower.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Praxys, Level 1 Forge.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Praxys, Level 2 Heavens.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Praxys, Level 4 Throne.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Ancient Glade.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Chasm.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Forbidden Library.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Mithral Mines (Lower).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Mithral Mines (Upper).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Mossy Temple.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Necropolis.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Nether Sea.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Prison Fort.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Ultros (Lower).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Ultros (Upgraded).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - The Ultros (Upper).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Tomb of Karpathos.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Dungeon - Tomb of Xander.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Island - Aerie of the Roc.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Island - Garden of Helios.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Island - Indigo Island.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/Island - Island of Themis.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/World - Apokalypsis.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/World - Heartlands (Labeled).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/World - Islands (Numbered).jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_labeled/region_nether_sea.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/city_aresia.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/city_estoria.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/city_mytros.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/city_sunken_kingdom.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/city_temple_district.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_amazon_prison.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_ancient_glade.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_colossus_of_pythor.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_empyrean_palace.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_forbidden_library.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_hypnos.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_lizardfolk_village.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_mithral_mines_lower.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_mithral_mines_upper.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_mossy_temple.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_necropolis.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_oracle_temple_exterior.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_oracle_temple_grotto.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_oracle_temple_interior.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_praxys_chambers.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_praxys_entrance.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_praxys_level_1_forge.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_praxys_level_4_throne.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_praxys_tower.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_prison_cube.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_prison_fort.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_the_chasm.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_tomb_of_karpathos.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/dungeon_tomb_of_xander.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/island_aerie_of_the_roc.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/island_dragon.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/island_garden_of_helios.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/island_indigo_island.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/island_scorpion.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/island_themis.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/ship_ultros_lower.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/ship_ultros_upgraded.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/ship_ultros_upper.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/world_apokalypsis.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/world_constellations.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/world_heartlands.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_maps_v1_unlabeled/world_nether_sea.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Odyssey_of_the_Dragonlords_v1_GM_Screen_Exterior.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): map_city_aresia.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): map_city_estoria.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): odyssey_gm_screen_print_kit/odyssey_gm_screen_exterior_panel_1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): odyssey_gm_screen_print_kit/odyssey_gm_screen_exterior_panel_2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): odyssey_gm_screen_print_kit/odyssey_gm_screen_exterior_panel_3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): odyssey_gm_screen_print_kit/odyssey_gm_screen_exterior_panel_4.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): odyssey_gm_screen_print_kit/odyssey_gm_screen_interior_panel_4.jpg
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 27, 'rejected': 90, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 27,
+  "rejected": 90,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

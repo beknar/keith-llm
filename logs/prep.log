@@ -1,0 +1,15 @@
+=== train-tokenizer: Sun Jul 19 04:37:10 AM UTC 2026 ===
+INFO keith_llm.tokenizer.train: tokenizer trained: vocab 16384 -> data/tokenizer/tokenizer.json
+vocab_size=16384 -> data/tokenizer/tokenizer.json
+=== binarize: Sun Jul 19 04:38:39 AM UTC 2026 ===
+INFO keith_llm.data.binarize: binarized -> data/tokens: {'dtype': 'uint16', 'vocab_size': 16384, 'n_train_tokens': 808693566, 'n_val_tokens': 18096387, 'n_documents': 15533, 'n_val_documents': 295, 'tokenizer_sha1': '5d12b5ed38778e1ecc0544f18fcbb6bb5b0e96d2'}
+{
+  "dtype": "uint16",
+  "vocab_size": 16384,
+  "n_train_tokens": 808693566,
+  "n_val_tokens": 18096387,
+  "n_documents": 15533,
+  "n_val_documents": 295,
+  "tokenizer_sha1": "5d12b5ed38778e1ecc0544f18fcbb6bb5b0e96d2"
+}
+=== PREP DONE: Sun Jul 19 04:51:51 AM UTC 2026 ===

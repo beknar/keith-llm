@@ -1,0 +1,40 @@
+INFO keith_llm.data.pdf_layout: OCR: 250/250 pages of City of Greyhawk - Boxed Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/252 pages of From the Ashes - Boxed Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/54 pages of LT1 - The Star Cairns.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/54 pages of LT2 - Crypt of Lyzandred the Mad.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/54 pages of LT3 - The Doomgrinder.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/69 pages of MC5 - Monstrous Compendium - Greyhawk.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/73 pages of Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/68 pages of Return of the Eight.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/130 pages of Slavers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/152 pages of The Adventure Begins.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 102/102 pages of The Scarlet Brotherhood.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/36 pages of WG10 - Child's Play.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/36 pages of WG11 - Puppets.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/78 pages of WG12 - Vale of the Mage.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 129/129 pages of WG8 - Fate of Istus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/36 pages of WG9 - Gargoyle.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/98 pages of WGA1 - Falcon's Revenge.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 31/94 pages of WGA2 - Falconmaster.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/96 pages of WGA3 - Flames of the Falcon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/98 pages of WGA4 - Vecna Lives.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/38 pages of WGM1 - Border Watch.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/36 pages of WGQ1 - Patriots of Ulek.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/132 pages of WGR1 - Greyhawk Ruins.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/98 pages of WGR2 - Treasures of Greyhawk.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/69 pages of WGR3 - Rary the Traitor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/107 pages of WGR4 - The Marklands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/106 pages of WGR5 - Iuz the Evil.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/68 pages of WGR6 - The City of Skulls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/78 pages of WGS1 - Five Shall Be One.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/66 pages of WGS2 - Howl From the North.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 38/87 pages of Wars - Boxed Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 32, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 32,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

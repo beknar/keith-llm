@@ -1,0 +1,15 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Dragon Empire Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Dragon Empire Map.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dragon Empire Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Gamemaster's Screen (front).pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Gamemaster's Screen (front).pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Gamemaster's Screen (front).pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 97, 'rejected': 2, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 97,
+  "rejected": 2,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

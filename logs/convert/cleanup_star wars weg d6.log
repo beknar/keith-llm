@@ -1,0 +1,14 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/star wars weg d6/rpg.rem.uz/Star Wars WEG D6/WEG40080 - Star Wars D6 - Creatures of the Galaxy.pdf (Unknown filter: param={}); falling back to pypdf
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Object 476 0 not defined.
+WARNING keith_llm.data.convert: conversion failed for rpg.rem.uz/Star Wars WEG D6/WEG40080 - Star Wars D6 - Creatures of the Galaxy.pdf: 'NoneType' object is not subscriptable
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 127, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 127,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

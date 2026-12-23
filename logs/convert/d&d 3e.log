@@ -1,0 +1,484 @@
+WARNING keith_llm.data.convert: conversion failed for Adventures/D&D 3e - Bring Him Back Alive (adventure).pdf: 'NullObject' object has no attribute 'get'
+INFO keith_llm.data.pdf_layout: OCR: 226/226 pages of Age of Mortals.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/157 pages of Bestiary of Krynn Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of Bestiary of Krynn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 290/290 pages of Dragonlance Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/178 pages of Dragons of Krynn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/40 pages of Dungeon Master's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/164 pages of Holy Orders of the Stars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/161 pages of Knightly Orders of Ansalon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/210 pages of Legends of the Twins.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/178 pages of Lost Leaves From the Inn of the Last Home.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 63/420 pages of Price of Courage.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/242 pages of Races of Ansalon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of Tasslehoff's Map Pouch; Legends.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of Tasslehoff's Map Pouch; The Age of Mortals.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of Tasslehoff's Map Pouch; The War of the Lance.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/24 pages of Tobril.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/162 pages of Towers of High Sorcery.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/208 pages of War of the Darklance.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/197 pages of War of the Lance Chronicles I - Dragons of Autumn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 37/231 pages of War of the Lance Chronicles II - Dragons of Winter.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 47/341 pages of War of the Lance Chronicles III - Dragons of Spring.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/322 pages of War of the Lance.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/66 pages of Adventurer's Guide to Eberron.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/18 pages of Deluxe Dungeon Masters Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/66 pages of Deluxe Player Character Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Deluxe Player Character Sheets.pdf
+INFO keith_llm.data.pdf_layout: OCR: 4/162 pages of Dragonmarked.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/162 pages of Dragons of Eberron.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/333 pages of Eberron Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/162 pages of Explorer's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/130 pages of Eyes of the Lich Queen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/162 pages of Faiths of Eberron.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/159 pages of Five Nations.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of Grasp of the Emerald Claw.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Khorvaire Map Campaign Cartographer 1.3.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/160 pages of Magic of Eberron.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/159 pages of Player's Guide to Eberron.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/162 pages of Secrets of Sarlona.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/162 pages of Secrets of Xen'drik.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/35 pages of Shadows Of The Last War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/201 pages of Sharn - City of Towers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/162 pages of The Forge of War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Voyage Of The Golden Dragon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/36 pages of Whispers of the Vampire's Blade.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/162 pages of Anaruoch - The Empire of Shade.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 3/162 pages of Champions of Ruin.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/162 pages of Champions of Valor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/159 pages of City of Splendors, Waterdeep.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/178 pages of City of the Spider Queen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/168 pages of Cormyr - The Tearing of the Weave.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 42/42 pages of Dungeon Master's Screen.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 141/226 pages of Faiths & Pantheons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 62/335 pages of Forgotten Realms Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/162 pages of Grand History of the Realms.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/98 pages of Into the Dragons Lair.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/193 pages of Lords Of Darkness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/202 pages of Lost Empires of Faerun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/199 pages of Magic of Faerun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/97 pages of Monsters of Faerun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/162 pages of Mysteries of the Moonsea.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/198 pages of Player's Guide to Faerun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/101 pages of Pool of Radiance - Attack on Myth Drannor.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 7/161 pages of Power of Faerun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/193 pages of Races of Faerun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/195 pages of Serpent Kingdoms.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/194 pages of Shining South.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 10/169 pages of Silver Marches.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of Sons of Gruumsh.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 3/202 pages of Unapproachable East.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/194 pages of Underdark.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 161/242 pages of D&D 3.5 Kingdoms of Kalamar Atlas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 281/281 pages of D&D 3.5 Kingdoms of Kalamar Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 226/226 pages of D&D 3.5 Kingdoms of Kalamar Dangerous Denizens.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 281/281 pages of D&D 3.5 Kingdoms of Kalamar Player's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/146 pages of D&D 3.5 Kingdoms of Kalamar Salt And Sea Dogs.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/116 pages of D&D 3.5 Kingdoms of Kalamar Stealth and Style.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 175/175 pages of D&D 3.5 Kingdoms of Kalamar Villain Design Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/93 pages of Living Greyhawk Bandit Kingdoms Plot Points.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/195 pages of Living Greyhawk Gazetteer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/14 pages of Living Greyhawk Journal 00.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of Living Greyhawk Journal 01.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Living Greyhawk Journal 02.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Living Greyhawk Journal 03.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Living Greyhawk Journal 04.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/33 pages of Living Greyhawk Journal 05.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/11 pages of Living Greyhawk Journal 06.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of Living Greyhawk Journal 07.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/9 pages of Living Greyhawk Journal 08.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/10 pages of Living Greyhawk Journal 09.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/9 pages of Living Greyhawk Journal 10.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of Living Greyhawk Journal 11.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Living Greyhawk Journal 12.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of Living Greyhawk Journal 13.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of Living Greyhawk Journal 14.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Living Greyhawk Journal 15.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/7 pages of Living Greyhawk Journal 16.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of Living Greyhawk Journal 17.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Living Greyhawk Journal 18.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/5 pages of Living Greyhawk Journal 19.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Living Greyhawk Journal 20.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of Living Greyhawk Journal 21.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Living Greyhawk Journal 22.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Living Greyhawk Journal 23.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/7 pages of Living Greyhawk Journal 24.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/33 pages of River of Blood.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/68 pages of Barrow of the Forgotten King.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/52 pages of Bastion of Broken Souls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Caves of Shadow.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of Deep Horizon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/223 pages of Expedition to Castle Ravenloft.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/222 pages of Expedition to Undermountain.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/230 pages of Expedition to the Demonweb Pits.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/224 pages of Expedition to the Ruins of Greyhawk.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/24 pages of Fantastic Locations - City of Peril.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/20 pages of Fantastic Locations - Dragondown Grotto.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/20 pages of Fantastic Locations - Fane of the Drow.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/20 pages of Fantastic Locations - Fields of Ruin.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 57/57 pages of Fantastic Locations - Frostfell Rift.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of Fantastic Locations - Hellspike Prison.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/70 pages of Fortress of the Yuan-ti.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 36/36 pages of Heart of Nightfang Spire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/53 pages of Lord of the Iron Fortress.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 37/37 pages of Red Hand of Doom - Map Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/134 pages of Red Hand of Doom.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 23/214 pages of Return to the Temple of Elemental Evil.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of Scourge of the Howling Horde.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of The Forge of Fury.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of The Fright At Tristor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 50/440 pages of The Shackled City - Adventure Path.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/155 pages of The Shattered Gates of Slaughtergarde.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of The Speaker in Dreams.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of The Standing Stone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/36 pages of The Sunless Citadel.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 98/98 pages of Bloodspeakers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/260 pages of Oriental Adventures.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/322 pages of Dungeon Master's Guide (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/290 pages of Magic Item Compendium (Premium Edition).pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 2/322 pages of Monster Manual (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/322 pages of Player's Handbook (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/290 pages of Spell Compendium (Premium Edition).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 121/121 pages of Champions of Darkness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of DM'S Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/186 pages of Dark Tales & Disturbing Legends.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 180/180 pages of Denizens of Darkness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 244/244 pages of Denizens of Dread.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 127/127 pages of Heroes of Light.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/290 pages of Masque of the Red Death.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 262/262 pages of Players Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/223 pages of Ravenloft Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 246/246 pages of Ravenloft Dungeon Master's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 155/155 pages of Ravenloft Gazetteer Volume I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 162/162 pages of Ravenloft Gazetteer Volume II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 147/147 pages of Ravenloft Gazetteer Volume III.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/170 pages of Ravenloft Gazetteer Volume IV.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/178 pages of Ravenloft Gazetteer Volume V.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 64/64 pages of Secrets of The Dread Realms.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 19/19 pages of Tarokka Deck.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/156 pages of Van Richten's Arsenal Volume I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 122/122 pages of Van Richten's Guide the Walking Dead.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of Van Richten's Guide to the Shadow Fey.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/39 pages of Three-Dragon Ante - Emperors Gambit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/39 pages of Three-Dragon Ante.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of DT1 - Dungeon Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of DT2 - Arcane Corridors.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of DT3 - Hidden Crypts.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of DT4 - Ruins of the Wild.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/16 pages of DT5 - Lost Caverns of the Underdark.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of DT6 - Dire Tombs.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of DT7 - Fane of the Forgotten Gods.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of A Question of Ethics.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Base of Operations.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Black Rain.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/47 pages of Essence of Evil.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Fallen Angel.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/12 pages of Haunting Lodge.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of House of Harpies.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Ill Wind in Friezford.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/18 pages of Into The Frozen Waste.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Manifesting a Tale.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Matters of Vengeance.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of Self-Fulfilling Prophecy.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Shoals of Intrigue.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Start at the End.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/15 pages of Stone Dead.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/14 pages of The Alchemist’s Eyrie.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/10 pages of The Crumbling Hall of the Frost Giant Jarl.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/18 pages of The Ettin's Riddle.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of The Ministry of Winds.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of The Sea Witch.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/9 pages of The Secret of the Windswept Wall.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/28 pages of The Vessel of Stars.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Thicker than Water.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of Tiger's Palace.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of A Dark and Stormy Knight.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Bad Light.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/22 pages of Bad Moon Waning.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Cave of Spiders.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of Dry Spell.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/14 pages of Fait Accompli.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/11 pages of Fiendish Codex - Fiendish Aspects I.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/10 pages of Fiendish Codex - Fiendish Aspects II.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/9 pages of Frozen Whispers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/14 pages of Hasken's Manor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/15 pages of Lest Darkness Rise.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/16 pages of Lochfell's Secret.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/12 pages of Shrine of the Feathered Serpent.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Tarus's Banquet!.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of The Burning Plague.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of The Eye of the Sun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/12 pages of The Kopra Ruins.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/67 pages of Thunder Below.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/17 pages of To Quell the Rising Storm.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Tomb of Horrors Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Tower in the Ice.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/17 pages of War of Dragons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of White Plume Mountain Revised.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Wreck Ashore.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/139 pages of Dragon Fist.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/15 pages of Environs of Waterdeep.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of Ghostwalk Update for v3.5.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/36 pages of Return to the Temple of the Frog.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Rifinti Cliff Dwelling.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/6 pages of Ruined Gatehouse.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): WOTC Web Archive/Web Enhancements/Ruins of Fear and Madness.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Secrets Fochluchan College.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Sventsorggviresh's Volcano Lair.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Temple of the Gleaming Sands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/7 pages of The Alqalinde Guildhouse.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/12 pages of The Flow of Fresh Brains.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/10 pages of The Order of the Chalice Expansion.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/9 pages of Theaters of Death.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/38 pages of Tome of Battle Maneuver Cards.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/10 pages of Tower of Life & Tomb of Death.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/10 pages of Troll Outpost.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/26 pages of Vanrakdoom.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/21 pages of Variant Deck of Many Things.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/6 pages of Wemic Camp.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of 2004 - Lair of the Mad Alchemist.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of 2004 - Map Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing 2004 - Map Tiles.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Worldwide Game Days/2004 - Map Tiles.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/8 pages of 2006 - Curse of Gethin Abbey.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/12 pages of 2007 - The Fall of Frostsilver.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 345, 'cached': 256, 'rejected': 2, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 345,
+  "cached": 256,
+  "rejected": 2,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

@@ -1,0 +1,9 @@
+INFO keith_llm.data.convert: conversion complete: {'converted': 1, 'cached': 60, 'rejected': 0, 'skipped': 8, 'archives': 1, 'failed': 0}
+{
+  "converted": 1,
+  "cached": 60,
+  "rejected": 0,
+  "skipped": 8,
+  "archives": 1,
+  "failed": 0
+}

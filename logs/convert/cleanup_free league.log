@@ -1,0 +1,13 @@
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Symbaroum Starter Premade Characters.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/65 pages of Symbaroum Starter Set Adventure Compendium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/4 pages of Symbaroum Starter Set Digital Maps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/65 pages of Symbaroum Starter Set Rule Book.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 4, 'cached': 25, 'rejected': 0, 'skipped': 0, 'archives': 1, 'failed': 0}
+{
+  "converted": 4,
+  "cached": 25,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 1,
+  "failed": 0
+}

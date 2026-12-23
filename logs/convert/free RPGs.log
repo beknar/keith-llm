@@ -1,0 +1,13 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of wz.deckbox.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Whore Zone/wz.deckbox.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of btba.deckbox.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): btba.deckbox.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 56, 'rejected': 2, 'skipped': 1, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 56,
+  "rejected": 2,
+  "skipped": 1,
+  "archives": 0,
+  "failed": 0
+}

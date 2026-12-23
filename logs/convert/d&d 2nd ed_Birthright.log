@@ -1,0 +1,41 @@
+INFO keith_llm.data.pdf_layout: OCR: 219/316 pages of Birthright Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of Birthright Conspectus.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 77/145 pages of Blood Enemies, Abominations of Cerilia.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/84 pages of Blood Spawn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 128/128 pages of Book of Magecraft.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/130 pages of Book of Priestcraft.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/113 pages of Book of Regency.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/147 pages of Cities of the Sun.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 93/168 pages of Havens of the Great Bay.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/66 pages of King of the Giantdowns.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 101/162 pages of Legends of the Hero Kings.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 33/45 pages of Naval Battle System.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/40 pages of Player's Secrets of Ariya.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/40 pages of Player's Secrets of Baruk-Azhik.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 20/40 pages of Player's Secrets of Binsada.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/40 pages of Player's Secrets of Endier.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/40 pages of Player's Secrets of Halskapa.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/39 pages of Player's Secrets of Hogunmark.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/39 pages of Player's Secrets of Illien.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 40/40 pages of Player's Secrets of Khourane.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/40 pages of Player's Secrets of Medoere.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/36 pages of Player's Secrets of Muden.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/40 pages of Player's Secrets of Roesone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 27/40 pages of Player's Secrets of Stjordvik.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/40 pages of Player's Secrets of Talinie.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/40 pages of Player's Secrets of Tuarhievel.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/40 pages of Player's Secrets of Tuornen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 59/74 pages of Sword and Crown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 64/150 pages of The Rjurik Highlands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 55/68 pages of The Sword of Roele.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 69/107 pages of Tribes of the Heartless Waste.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 37/68 pages of Warlock of the Stonecrowns.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 32, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 32,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

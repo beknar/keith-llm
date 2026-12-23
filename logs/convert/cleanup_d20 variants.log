@@ -1,0 +1,15 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d20 variants/d20 Modern/d20 - Modern - Critical Locations.pdf (No /Root object! - Is this really a PDF?); falling back to pypdf
+WARNING pypdf._reader: invalid pdf header: b'\xff\xd8\xff\xe0\x00'
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for d20 Modern/d20 - Modern - Critical Locations.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of d20 - Star Wars Saga Edition - Jedi Academy Training Manual Fixed.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): d20 Star Wars/d20 - Star Wars Saga Edition - Jedi Academy Training Manual Fixed.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 275, 'rejected': 1, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 275,
+  "rejected": 1,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

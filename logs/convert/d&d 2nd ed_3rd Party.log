@@ -1,0 +1,15 @@
+INFO keith_llm.data.pdf_layout: OCR: 144/3145 pages of Monstrous Collection 2.1.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/310 pages of Nitehawk Interactive - Outcasia Core Rulebook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/52 pages of North Pole Publications - The Serpent Islands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/118 pages of Not Necessarily The Monstrous Compendium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 24/24 pages of WyrmWorks Maps - Alizaren's Castle.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 37/37 pages of WyrmWorks Maps - Bricks & Bones.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 6, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 6,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

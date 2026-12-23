@@ -1,0 +1,12 @@
+INFO keith_llm.data.pdf_layout: OCR: 60/60 pages of Game Master Publications - GM1 Flight of Eagles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 64/64 pages of Game Master Publications - GM2 Find The Lady.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 64/64 pages of Game Master Publications - GM3 In Search of New Gods.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 3, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 3,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

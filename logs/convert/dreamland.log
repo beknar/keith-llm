@@ -1,0 +1,30 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017/Adventures and Maps/map-onthewingsofdream.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017/Adventures and Maps/map-theloveofasisilon.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017/Adventures and Maps/map-theparadiseoftheunchanging.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017/Dreamland Components Image-2018.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017/Dreamland Components Image-2019.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017/Dreamland Components Image-old-1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017/Dreamland Components Image-old-2.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/20 pages of Dreamland-13.The Paradise of the Unchanging.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/26 pages of Dreamland-14.On the Wings of Dream.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017.zip/Dreamland - Summer 2017/Adventures and Maps/map-onthewingsofdream.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017.zip/Dreamland - Summer 2017/Adventures and Maps/map-theloveofasisilon.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017.zip/Dreamland - Summer 2017/Adventures and Maps/map-theparadiseoftheunchanging.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Dreamland-Roles-5-2019.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Dreamland-Words-2-2019.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017.zip/Dreamland - Summer 2017/Dreamland Components Image-2018.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017.zip/Dreamland - Summer 2017/Dreamland Components Image-2019.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017.zip/Dreamland - Summer 2017/Dreamland Components Image-old-1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dreamland - Summer 2017.zip/Dreamland - Summer 2017/Dreamland Components Image-old-2.jpg
+INFO keith_llm.data.pdf_layout: OCR: 2/30 pages of Dreamland-1.Starting the Game-5-2019.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/48 pages of Dreamland-2.Rules-4-2019-revision.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Dreamland-7.UNFINISHED-Dreamlanders.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 22, 'cached': 22, 'rejected': 14, 'skipped': 2, 'archives': 1, 'failed': 0}
+{
+  "converted": 22,
+  "cached": 22,
+  "rejected": 14,
+  "skipped": 2,
+  "archives": 1,
+  "failed": 0
+}

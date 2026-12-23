@@ -1,0 +1,41 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/77 pages of Mad Kaiser - Toxicant.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Party/Mad Kaiser - Toxicant.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): 5th age/ret.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of BMP-001 Front Cover.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/BMP-0001-(QuickShots Bravo)/BMP-001 Front Cover.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of BMP-0002-QuickShots Mission File Charlie-Front Cover.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/BMP-0002-QuickShots Mission File Charlie-Front Cover.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of ENP-3003-QuickShots-PDFCover.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/ENP-3003-QuickShots-PDFCover.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/DU_Turner_theatre.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/DU_Vortex.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/DV_HotelEden_1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/DV_HotelEden_2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/DV_HotelEden_3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/DV_HotelEden_4.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/DV_secret_garden.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/Dunklin_College.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/RH_Blizzard.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/RH_OldTown.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/RH_School.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_CityHall.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_Library_Works.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_Meechams_bar.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_Police_Records.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_Seaside_rendez.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_Town_Square.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_TreehouseVillage.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_mission_carillado.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SC_museum.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/SchaddoCreekInn.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/RPO3100/Maps/rydell_white.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): Adventures/pjr112.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 514, 'rejected': 28, 'skipped': 202, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 514,
+  "rejected": 28,
+  "skipped": 202,
+  "archives": 0,
+  "failed": 0
+}

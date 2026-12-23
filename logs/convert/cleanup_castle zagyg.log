@@ -1,0 +1,36 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Rescans/Page 23.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.115.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.118.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.14.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.154.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.185.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.23.jpg
+/genai/keith-llm/.venv/lib/python3.12/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (143116200 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.258 - Map A2.jpg
+/genai/keith-llm/.venv/lib/python3.12/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (143116200 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.259 - Map A3.jpg
+/genai/keith-llm/.venv/lib/python3.12/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (130628610 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.261 - Map B1.jpg
+/genai/keith-llm/.venv/lib/python3.12/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (135525429 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.263 - Map B3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.264 - B4.jpg
+/genai/keith-llm/.venv/lib/python3.12/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (129744657 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.265 - A1.jpg
+/genai/keith-llm/.venv/lib/python3.12/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (143116200 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.268 - A4.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): CZ Yggsburgh Scans/Yggsburgh.93.jpg
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 283, 'rejected': 15, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 283,
+  "rejected": 15,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

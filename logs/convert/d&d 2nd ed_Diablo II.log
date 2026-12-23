@@ -1,0 +1,11 @@
+INFO keith_llm.data.pdf_layout: OCR: 130/130 pages of Diablo II - The Awakening.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/4 pages of Diablo II - The Secret Cow Level.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 2, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 2,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

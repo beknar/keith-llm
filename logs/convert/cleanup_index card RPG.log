@@ -1,0 +1,525 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait amas.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait borrim.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait eric.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait gelkan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait gil.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait green witch.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait greenwarden.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait gurm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait hezbael.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait ivan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait kray.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait morgrim.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait mortimer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait razorclaw.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait ronald.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait skald.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait sticks.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait suras.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait thomas.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/portrait wrand.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/potrait red elk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token amas.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token borrim.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token eric.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token gelkan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token gil.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token green witch.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token greenwarden.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token gurm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token hezbael.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token ivan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token kray.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token morgrim.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token mortimer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token razorclaw.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token red elk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token ronald.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token skald.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token sticks.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token suras.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token thomas.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): Heroes_of_the_Hammer_-_Tokens/token wrand.png
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of ICME_fillable_char_sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing ICME_fillable_char_sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICME_fillable_char_sheet.pdf
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing ICRPG - JJones WarpShell_fill.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG - JJones WarpShell_fill.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/agnari map 1.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/agnari map3.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/agnarimap 2.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/block.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/bridge.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/corridor frnt.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/corridor mid.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/corridor rear.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/docking.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/door.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/engine.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/flare.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/generic vignette.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/goma's gate.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/map blank.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/offline glyph.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/offline runehammer logo.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Bases/science bay.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/her card tank.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card alyssa.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card aneesi.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card archer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card aseera.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card bear.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card blip.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card brack.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card brutus.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card coffee.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card commander.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card crow.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card dakota.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card diana.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card dingle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card durar.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card eifel.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card elgyn.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card energia.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card father sam.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card fernando.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card fist.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card fjarn.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card foxy.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card fragment.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card ganto.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card ghost.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card gobby.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card grace.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card grit.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card gunnir.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card gwen.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card hammur.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card heinrich.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card helm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card horus.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card ira.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card jun.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card kari.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card kellan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card knight.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card leaf.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card liette.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card m1rf.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card mage.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card mari.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card mecha.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card monkbheel.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card munson.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card ned.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card outsider.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card porter.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card proffessor.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card puma.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card rat.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card ratboy.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card reeves.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card rocco.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card rory.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card rune.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card sellak.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card silence.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card silus.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card slog.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card sparx.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card star.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card stryke.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card stylls.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card tharah.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card thaymos.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card thea.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card titan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card trigo.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card vandal.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card venomo.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card wells.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card wildling.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card wing.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card xill.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card ydda.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card zara.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card zeba.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card zero four.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card zheimer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Cards/hero card zurin.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token Hammur.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token Sparx.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token Zeba.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token aleesi.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token alyssa.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token archer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token aseera.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token bear.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token blip.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token brack.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token brutus.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token coffee.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token commander.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token crow.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token dakota.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token diana.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token dingle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token durar.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token elgyn.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token energia.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token father sam.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token fernando.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token ferrin.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token fist.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token fjarn.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token foxy.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token fragment.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token ganto.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token ghost.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token gobby.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token grace.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token grit.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token gunnir.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token gwen.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token heinrich.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token helm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token horus.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token ira.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token jun.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token kari.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token kellan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token knight.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token leaf.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token liette.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token m1rf.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token mari.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token mecha.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token monkbheel.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token munson.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token ned.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token outsider.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token porter.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token proffessor.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token puma.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token rat.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token ratboy.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token reeves.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token rocco.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token rory.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token rune.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token sellak.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token silence.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token silus.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token slog.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token star.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token stryke.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token stylls.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token tank.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token tharah.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token thaymos.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token thea.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token titan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token trigo.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token vandal.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token venomo.png
+WARNING keith_llm.data.convert: conversion failed for ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token wells.png: cannot identify image file '/genai/keith-llm/data/raw/messy-text/index card RPG/ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token wells.png'
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token wildling.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token wing.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token xill.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token ydda.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token zara.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token zero four.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token zheimer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/token zurin.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Hero Tokens/tokeneifel.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card agnar rider.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card agnar.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card arden staff.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card banshee.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card black drake.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card blind horror.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card bore worm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card brain horror.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card carrion crab.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card cave roper.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card child of azatoth.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card crystal worm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card eye beast.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card flaming skull.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card flimes.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card gargoleth.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card giant tentacle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card gobling.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card invincible berzerk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card invincible.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card lord arden.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card minotaur.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card ogre.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card once men.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card reptoid gargantua.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card reptoid mutant.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card sarvas.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card shadow lasher.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card shambler.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card skeleton.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card slime cube.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card the children.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster card tree of death.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Cards/monster carsd corroder.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/agnar rider.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/agnar.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/arden staff.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/banshee.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/black drake.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/blind horror.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/bore worm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/brain horror.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/carrion crab.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/cave roper.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/child of azatoth.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/corroder.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/crystal worm.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/eye beast.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/flaming skull.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/flimes.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/gargoleth.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/giant tentacle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/goblin.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/invincible berzerk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/invincible.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/lord rden.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/minotaur.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/ogre.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/once men.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/reptoid gargantua.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/reptoid mutant.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/sarvas.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/shadow lasher.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/shambler.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/skeleton.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/slime cube.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/the children.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Monster Tokens/tree of death.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 10.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 11.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 12.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 14.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 15.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 16.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 17.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 18.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 19.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 20.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target 9.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): ICRPG_CORE_Online_Play_Assets_1.3/Targets/target13.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/IndexCardRPG-AgeOfSnakes-BastEncounters-BackInTheDayRoom-FullRes.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/IndexCardRPG-AgeOfSnakes-BastEncounters-BackInTheDayRoom-VTT.jpg
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of IndexCardRPG-AgeOfSnakes-BastEncounters-BackInTheDayRoom.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing IndexCardRPG-AgeOfSnakes-BastEncounters-BackInTheDayRoom.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/IndexCardRPG-AgeOfSnakes-BastEncounters-BackInTheDayRoom.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/IndexCardRPG-AgeOfSnakes-BastEncounters-PresentDayRoom-FullRes.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/IndexCardRPG-AgeOfSnakes-BastEncounters-PresentDayRoom-VTT.jpg
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of IndexCardRPG-AgeOfSnakes-BastEncounters-PresentDayRoom.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing IndexCardRPG-AgeOfSnakes-BastEncounters-PresentDayRoom.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/IndexCardRPG-AgeOfSnakes-BastEncounters-PresentDayRoom.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/6 pages of IndexCardRPG-AgeOfSnakes-BastEncounters.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Bast Body.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Bast Face.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Daughter.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Garrick.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Kalypso Old.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Kalypso Undead.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Kalypso Young.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Megabeetle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token Pharaoh.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token orc slave.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token snake mage.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token undead1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token undead2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-BastEncounters.zip/token viperman.png
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of aos Ape Cave 6 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos Ape Cave 6 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos Ape Cave 6 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 9/9 pages of aos Bast Time Rooms 6 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos Bast Time Rooms 6 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos Bast Time Rooms 6 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of aos Beetle Road Beetle carriages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos Beetle Road Beetle carriages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos Beetle Road Beetle carriages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of aos beetle road 6 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos beetle road 6 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos beetle road 6 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 9/9 pages of aos gear room 9 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos gear room 9 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos gear room 9 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of aos gigapede room 8 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos gigapede room 8 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos gigapede room 8 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/6 pages of aos king room 6 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos king room 6 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos king room 6 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of aos mountain pass 8 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos mountain pass 8 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos mountain pass 8 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of aos snake hall 8 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos snake hall 8 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos snake hall 8 pages.pdf
+INFO keith_llm.data.pdf_layout: OCR: 12/12 pages of aos zaid room 8 pages.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing aos zaid room 8 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PDF.zip/aos zaid room 8 pages.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos ape cave.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos beetle road beetle carriage.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos beetle road empty.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos beetle road.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos gear room.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos gigpede cave empty.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos king room empty.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos mtn pass.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos snake hall.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos time room.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Maps-PNG.zip/aos zaid room.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos bast.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos beetle 3.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos beetle rider.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos beetlemaster.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos bokrugg.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos daughter.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos famer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos golem.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos head banger.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos henryk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos mega jacket.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos megapede.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos pharaoh.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos pharoah.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos vasayan.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos viperman.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos white ape.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-Monsters-PNG.zip/aos zaid.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos arkos.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos aslog.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos atet rai.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos bernie.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos branchborn.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos canda maall.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos famer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos garapolos.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos jom jom.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos kalypso.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos killian.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos merra.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos orlax.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos pharoah.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos ukk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-NPCtokens.zip/aos xander.png
+INFO keith_llm.data.pdf_layout: OCR: 7/8 pages of IndexCardRPG-AgeOfSnakes-standees.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-AgeOfSnakes/IndexCardRPG-AgeOfSnakes-standees.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Arturius.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Case2.0.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Centurion.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Coliostro.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Crusher.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Derrick.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Doomray.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Elias.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Elram.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/EvoSuit.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Firebat.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Galaxia.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Golak.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Grye.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Guss.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/HarmanVarb.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Hilda.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Kellas.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Kuria.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Kyra.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Lydia.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/MasterMurdo.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Nessa.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Poq.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Quatt.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Quaylence.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Rayna.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Redd.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Reeves.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Renald.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/ReptoidGunner.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Retoid.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Riva.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Rolf.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Sage.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Slayer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Squig.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Steve.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Talon.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Targ.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Thudd.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/XillGadgeter.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/YukonPete.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Zarkk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-FreeQuickstart-2E/IndexCardRPG-Quickstart-2E-Tokens/Zeimer.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-Maps/IndexCardRPG-TurnipKnights-Maps-Cave-VTT.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-Maps/IndexCardRPG-TurnipKnights-Maps-Church-VTT.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-Maps/IndexCardRPG-TurnipKnights-Maps-Tavern-VTT.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/Print and Play Sheet 1 png.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/Print and Play Sheet 2 png.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token Mountain Horror.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token Mountain King.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token NPC Father Buckfoot.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token NPC Greatsheep.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token NPC Pourman.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token NPC Turnfoot.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token PC Daisy.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token PC Glocken.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token PC Pally.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token PC Rollo.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token PC all.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-TurnipKnights/IndexCardRPG-TurnipKnights-TokensStandees/token Pond Bandit.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): bundle of holding icrpg and extras/IndexCardRPG-WorldsPosters-DoomvaultMap/IndexCardRPG-DoomvaultMap.jpg
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Exterior Imperium.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Exterior Rust.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Exterior Sparkle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Exterior Standard.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Exterior White Elk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Lower Deck GRID.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Lower Deck.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Rover Arctic.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Rover Assault.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Rover Buggy.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Rover Jungle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Upper Deck GRID.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets/Warp Shell Map Kit Assets/Warp Shell Upper Deck.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Exterior Imperium.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Exterior Rust.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Exterior Sparkle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Exterior Standard.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Exterior White Elk.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Lower Deck GRID.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Lower Deck.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Rover Arctic.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Rover Assault.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Rover Buggy.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Rover Jungle.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Upper Deck GRID.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/Warp_Shell_Map_Kit_Assets.zip/Warp Shell Map Kit Assets/Warp Shell Upper Deck.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/abomination_1.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/abomination_2.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/altered_token_omni.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/argent_dawn_ship_map.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/argent_dawn_ship_map_dark.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/dr_kade.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/kade_changed.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/kade_file.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/kade_file_decrypted.png
+INFO keith_llm.data.convert: discarded (unreadable / no text): warpshell map kit/red_sword_2_ship_map.png
+INFO keith_llm.data.convert: conversion complete: {'converted': 1, 'cached': 43, 'rejected': 486, 'skipped': 14, 'archives': 6, 'failed': 1}
+{
+  "converted": 1,
+  "cached": 43,
+  "rejected": 486,
+  "skipped": 14,
+  "archives": 6,
+  "failed": 1
+}

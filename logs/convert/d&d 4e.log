@@ -1,0 +1,274 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): 3rd Party/Dark Spire/Friar's Almanac #8 - Under Royal Seal Since Tower's Rising.pdf
+INFO keith_llm.data.pdf_layout: OCR: 18/501 pages of Kingdoms of Kalamar Fantasy Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/8 pages of Esoterica - Grafted.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Publisher Portfolio - Adventure Planner.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of Races of Fantasy - The Demigod.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/118 pages of Wraith Recon - Enemies Within.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/101 pages of Wraith Recon - Skies of Fire.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/147 pages of Wraith Recon Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/16 pages of Tankard Tales - Willowbark's.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/13 pages of A Curse at the Old Inn.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/18 pages of Asuang - Shapechanging Horrors.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Tikbalang - Guardians of Kalikasan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Shrine Maiden.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/51 pages of One Bad Egg - Codex Venenorum.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Bases - Gravestone and Statue.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Adventure - Arthur's Knights.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Bandit Warband.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Berserker Warband.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Brigand Warband.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Adventure - Cave Monsters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Adventure - Cave Trolls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Cavern Monsters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Adventure - Demons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Devils And Imps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Dungeon Heroes.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Adventure - Dungeon Monsters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Evil Cultists.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Evil Knights.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Female Tavern Patrons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Ghostly Spirits.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Goblin Warband.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Adventure - Goblinoid Monsters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Gothic Statues.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Grave Robbers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Gravestones And Gargoyles.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Adventure - Knights Of The Round Table.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Kobold Warband.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Male Tavern Patrons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Adventure - Monsterous Golems.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Adventure - Ogre Marauders.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Orc Warband.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Reptilian Monsters.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Scarecrows And Jack O' Lanterns.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Skeleton Warband.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Witches And Bats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Fantasy Adventure - Zombie Villagers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Elven Basic Cavalry.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Elven Basic Infantry.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Fantasy Armies - Elven Heavy Infantry.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Undead Archer Cavalry Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Undead Archer Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Fantasy Armies - Undead Army Command.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Undead Crossbow Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Fantasy Armies - Undead Dark Rider Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/4 pages of Fantasy Armies - Undead Glaive Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Undead Spear Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Undead Sword Cavalry Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Fantasy Armies - Undead Sword Regiment.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/74 pages of Imperial Gazetteer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/78 pages of Iron Gazetteer.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/90 pages of Kobold Quarterly 10.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/82 pages of Kobold Quarterly 11.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/66 pages of Kobold Quarterly 12.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/69 pages of Kobold Quarterly 13.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/74 pages of Kobold Quarterly 6.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/72 pages of Kobold Quarterly 7.pdf look image-only; running Tesseract
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d&d 4e/3rd Party/Open Design/Kobold Quarterly 8.pdf (No /Root object! - Is this really a PDF?); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 3rd Party/Open Design/Kobold Quarterly 8.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.pdf_layout: OCR: 11/69 pages of Kobold Quarterly 9.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/96 pages of Wrath of the River-King.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/14 pages of IVe Races - The Elkram.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of IVe Races - The Kroola.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Living Constructs.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of Wyrmstone Almanac TY 109.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/61 pages of Codex of War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/11 pages of Rugged Adventures.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/34 pages of The Lunar Scrolls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/64 pages of Skirmisher - Dhanurvidya & Varman The Arms and Armor of India.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/40 pages of Advanced Encounters - Alternate Objectives.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/31 pages of Advanced Encounters - Terrain Toolbox.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of Critical Augmentation Feats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/7 pages of Power Alteration Feats.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/13 pages of Horrors of Halloween.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/24 pages of Dargrim Four-Fingers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/21 pages of Reva the Rat Queen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/7 pages of War of Words.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/16 pages of Swords Against Shaligon!.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/305 pages of The Realms of Chirak.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/363 pages of d20 Modern 4e.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/32 pages of Glory and Blood Dark Sun Arenas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/9 pages of Kill the Messengers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/47 pages of Mines of Madness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Ringing in the Deep.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/11 pages of The Sands of Time.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/22 pages of The Sun Never Rises.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/28 pages of 2010 WOTC Fall Catalog.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/40 pages of 2010 WOTC Spring Catalog.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/28 pages of 2011 WOTC Fall Catalog.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/24 pages of 2011 WOTC Spring Catalog.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/11 pages of 4e Collected FAQ.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of Character Record Sheets.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/226 pages of Dungeon Master's Guide 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/226 pages of Dungeon Master's Guide Deluxe Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/226 pages of Dungeon Master's Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/10 pages of Dungeon Master's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 90/90 pages of Game Starter Set.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/226 pages of Monster Manual 2.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/226 pages of Monster Manual 3.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/290 pages of Monster Manual Deluxe Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/290 pages of Monster Manual.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/322 pages of Player's Handbook Deluxe Edition.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/322 pages of Player's Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/28 pages of Confrontation at Candlekeep.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/290 pages of D&D Next Preview - Ghosts of Dragonspear Castle.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/354 pages of D&D Next Final Playtest.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/44 pages of Isle of Dread.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/40 pages of Reclaiming Blingdenstone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/23 pages of The Caves of Chaos.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/14 pages of Monster Slayers - The Heroes Of Hesiod.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/64 pages of Season 1 - Undermountain - Halaster's Lost Apprentice.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/66 pages of Season 10 - Council of Spiders.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/80 pages of Season 11 - War of Everlasting Darkness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/81 pages of Season 12 - Against the Cult of Chaos.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 55/133 pages of Season 13 - Storm over Neverwinter.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 12/91 pages of Season 14 - Search for the Diamond Staff.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/21 pages of Season 15 - Murder in Baldurs Gate Launch Weekend.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/149 pages of Season 15 - Murder in Baldurs Gate.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/23 pages of Season 16 - Legacy of the Crystal Shard Launch Weekend.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 23/197 pages of Season 16 - Legacy of the Crystal Shard.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/103 pages of Season 17 - Scourge of the Sword Coast.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/127 pages of Season 18 - Dead in Thay.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/82 pages of Season 2 - Dark Sun, Fury of the Wastewalker.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 48/153 pages of Season 3  - Keep on the Borderlands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 19/64 pages of Season 4 - March of the Phantom Brigade.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/82 pages of Season 5 - Dark Legacy of Evard.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/79 pages of Season 6 - Lost Crown of Neverwinter.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/81 pages of Season 7 - Beyond the Crystal Cave.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/73 pages of Season 8 - The Elder Elemental Eye.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/89 pages of Season 9 - Web of the Spider Queen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/224 pages of Dark Sun Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dark Sun/Dark Sun City of Tyr Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/146 pages of Dark Sun Creature Catalog.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Dark Sun World Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Dark Sun/Dark Sun World Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 6/66 pages of Adventurer's Guide to Eberron.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Eberron - Continent of Khorvaire Map.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 2/290 pages of Eberron Campaign Guide.pdf look image-only; running Tesseract
+WARNING pdfminer.pdfinterp: Cannot set non-stroke color: 2 components specified, but only 1 (grayscale), 3 (RGB), and 4 (CMYK) are supported
+INFO keith_llm.data.pdf_layout: OCR: 10/10 pages of Deluxe Dungeon Master's Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/131 pages of Dungeon & Dragons Starter Set (Red Box).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/355 pages of Dungeon Master's Kit.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/370 pages of Heroes of The Fallen Lands.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/370 pages of Heroes of The Forgotten Kingdoms.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/22 pages of MS1 - The Dungeon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/22 pages of MS2 - The City.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/22 pages of MS3 - The Wilderness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/8 pages of Map Pack - Haunted Temples.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/8 pages of Map Pack - Shattered Keeps.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/8 pages of Map Pack - Vaults of the Underdark .pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 22/152 pages of Monster Vault - Threats To The Nentir Vale.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 26/377 pages of Monster Vault.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/324 pages of Rules Compendium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/178 pages of The Shadowfell - Gloomwrought And Beyond.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/194 pages of Ed Greenwood Presents - Elminster's Forgetten Realms.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/298 pages of Forgotten Realms Campaign Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 42/42 pages of Forgotten Realms Dungeon Master Screen.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Forgotten Realms World Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 10/130 pages of Menzoberranzan - City of Intrigue.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Neverwinter Campaign Map.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/242 pages of Neverwinter Campaign Setting.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 9/9 pages of Fortune Cards - Neverwinter.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/13 pages of Fortune Cards - Shadow Over Nentir Vale.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/27 pages of Lair Assault, Season 1 - Forge of the Dawn Titan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/23 pages of Lair Assault, Season 2 - Talon of Umberlee.pdf look image-only; running Tesseract
+WARNING pypdf._reader: Ignoring wrong pointing object 2 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 6 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 10 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 14 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 18 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 22 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 26 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 30 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 34 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 38 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 42 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 46 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 50 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 54 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 58 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 62 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 66 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 70 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 75 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 79 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 83 65536 (offset 0)
+WARNING pypdf._reader: Ignoring wrong pointing object 87 65536 (offset 0)
+INFO keith_llm.data.pdf_layout: OCR: 22/22 pages of Lair Assault, Season 3 - Attack of the Tyrantclaw.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/28 pages of Lair Assault, Season 4 - Spiderkiller.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/31 pages of Lair Assault, Season 5 - Kill the Wizard .pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 30/30 pages of Lair Assault, Season 6 - Temple of the Sky God.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/26 pages of Lair Assault, Season 7 - Into the Pit of Madness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/47 pages of DM Rewards - Hidden Shrine of Tamoachan.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/46 pages of DM Rewards - The Village of Hommlet.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/40 pages of DM Rewards - Tomb of Horrors.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 28/114 pages of E1 - Death's Reach.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 29/114 pages of E2 - Kingdom of the Ghouls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/100 pages of E3 - Prince of Undeath.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/150 pages of H1 - Keep on the Shadowfell.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/116 pages of H3 - Pyramid of Shadows.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of HS1 - The Slaying Stone.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/36 pages of HS2 - Orcs of Stonefang Pass.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 21/144 pages of Madness at Gardmore Abbey.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/34 pages of Marauders of the Dune Sea (Missing Maps).pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 17/115 pages of P2 - Demon Queen's Enclave.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/167 pages of Revenge of the Giants.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/103 pages of Seekers of the Ashen Crown.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 13/164 pages of Tomb of Horrors.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Condition Cards.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/162 pages of Demonomicon.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/226 pages of Draconomicon 2 - Metallic Dragons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/102 pages of Halls of Undermountain.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/38 pages of Hammerfast.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/162 pages of Into The Unknown - The Dungeon Survival Handbook.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/162 pages of Mordenkainen's Magnificent Emporium.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/162 pages of Player's Option - Heroes of Shadow.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/162 pages of Player's Option - Heroes of The Elemental Chaos.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/162 pages of Player's Option - Heroes of The Feywild.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/162 pages of Player's Strategy Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/162 pages of Primal Power.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/162 pages of Psionic Power.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 11/134 pages of The Book of Vile Darkness.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/162 pages of The Plane Above - Secrets Of The Astral Sea.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/37 pages of Vor Rukoth.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of DM Rewards - Ship Tiles.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): Tiles/DM Rewards - Ship Tiles.pdf
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of DN1 - Caverns of Icewind Dale.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of DN2 - The Witchlight Fens.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of DN3 - Shadowghast Manor.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 14/14 pages of DN4 - Cathedral of Chaos.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DN5 - The Urban Underdark.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DN6 - Castle Grimstead.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DN7 - Ruins of War.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of DU1 - Halls of the Giant Kings.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 16/16 pages of DU2 - Streets of Shadow.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DU3 - Caves of Carnage.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DU4 - Arcane Towers.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DU5 - Sinister Woods.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DU6 - Harrowing Halls.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 15/15 pages of DU7 - Desert of Athas.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/38 pages of 2008 - Into the Shadowhaunt.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/38 pages of 2008 - Treasure of Talon's Pass.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/20 pages of 2009 - A Passage Into Mystery.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/41 pages of 2009 - Journey Through the Silver Caves.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/38 pages of 2009 - Khyber's Harvest.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/33 pages of 2009 - One Dark Night in Weeping Briar.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/30 pages of 2010 - Beneath the Lonely Tower.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 4/41 pages of 2010 - Bloodsand Arena.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 7/36 pages of 2010 - Sunderpeak Temple.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 25/25 pages of 2010 - The Lost Cistern of Aravek.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of 2011 - Domain of Dread - Histaven.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 18/30 pages of 2011 - Gates of Neverdeath.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of 2012 - Dead In The Eye.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 8/42 pages of 2013 - Vault of the Dracolich.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 328, 'cached': 273, 'rejected': 4, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 328,
+  "cached": 273,
+  "rejected": 4,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

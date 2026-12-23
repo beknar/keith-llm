@@ -1,0 +1,209 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Alternate Covers/EABA CD Sleeve.jpg
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of EABA Fires of Heaven.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Alternate Covers/EABA Fires of Heaven.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of EABA Ythrek Castle.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Alternate Covers/EABA Ythrek Castle.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of EABA Ythrek Citadel.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Alternate Covers/EABA Ythrek Citadel.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/2 pages of EABA Ythrek Town.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Alternate Covers/EABA Ythrek Town.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of EABA v2.0 - Aethos - Character Form (Flat).pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/EABA v2.0 - Aethos - Character Form (Flat).pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of EABA v2.0 - Aethos - Character Form (Full).pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/EABA v2.0 - Aethos - Character Form (Full).pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of agent_orange.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing agent_orange.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/agent_orange.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of alexander.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing alexander.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/alexander.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of amp.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing amp.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/amp.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of angel.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing angel.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/angel.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of angle.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing angle.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/angle.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of army_of_one.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing army_of_one.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/army_of_one.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of black_knight.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing black_knight.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/black_knight.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of blur.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing blur.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/blur.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of bombshell.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing bombshell.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/bombshell.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of captain_chaos.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing captain_chaos.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/captain_chaos.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of cesium.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing cesium.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/cesium.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of chemist.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing chemist.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/chemist.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of chupacabra.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing chupacabra.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/chupacabra.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of ciphere.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing ciphere.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/ciphere.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of cover.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing cover.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/cover.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of crusher_jones.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing crusher_jones.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/crusher_jones.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of darwin.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing darwin.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/darwin.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of dreamblade.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing dreamblade.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/dreamblade.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of elite_soldier.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing elite_soldier.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/elite_soldier.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of enforcer.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing enforcer.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/enforcer.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of faithe.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing faithe.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/faithe.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of faustine.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing faustine.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/faustine.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of gaieas.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing gaieas.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/gaieas.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of generic_soldier.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing generic_soldier.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/generic_soldier.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of goldbug.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing goldbug.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/goldbug.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of guerro.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing guerro.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/guerro.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of iridium.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing iridium.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/iridium.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of jane_the_ripper.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing jane_the_ripper.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/jane_the_ripper.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of jazz_hands.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing jazz_hands.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/jazz_hands.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of john_doe.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing john_doe.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/john_doe.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of justice.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing justice.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/justice.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of karaneko.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing karaneko.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/karaneko.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of mad_bomber.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing mad_bomber.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/mad_bomber.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of mychar.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing mychar.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/mychar.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of necromancer.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing necromancer.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/necromancer.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of observer.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing observer.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/observer.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of ocho_diablo.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing ocho_diablo.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/ocho_diablo.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of phton.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing phton.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/phton.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of priest.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing priest.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/priest.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of prime.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing prime.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/prime.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of punditerrorist.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing punditerrorist.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/punditerrorist.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of reaper.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing reaper.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/reaper.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of skxll.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing skxll.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/skxll.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of solar_samurai.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing solar_samurai.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/solar_samurai.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of sturm.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing sturm.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/sturm.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of swarmer.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing swarmer.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/swarmer.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of ten_ton_timmy.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing ten_ton_timmy.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/ten_ton_timmy.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of thorsson.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing thorsson.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/thorsson.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of ultraninja.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing ultraninja.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/ultraninja.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of underboss.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing underboss.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/underboss.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of velvet_sledgehammer.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing velvet_sledgehammer.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/velvet_sledgehammer.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of viridian_torch.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing viridian_torch.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/viridian_torch.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of vlad.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing vlad.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/vlad.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of whorenado.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing whorenado.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/whorenado.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of xorro.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing xorro.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Eschaton - Hero Art/xorro.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Character Form.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Forms and Sheets/Character Form.pdf
+INFO keith_llm.data.pdf_layout: OCR: 3/3 pages of Character Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Forms and Sheets/Character Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Powers Form.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Powers Form.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Forms and Sheets/Powers Form.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Powers Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Powers Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Forms and Sheets/Powers Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Vehicle Form.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Forms and Sheets/Vehicle Form.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Combo Hex Form.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Combo Hex Form.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Hex Maps/Combo Hex Form.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Large Hex Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Hex Maps/Large Hex Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of Small Hex Sheet.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: PDF text layer looks garbled; re-OCRing Small Hex Sheet.pdf
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Game Aids/Hex Maps/Small Hex Sheet.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/1 pages of London East End 1882.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: discarded (unreadable / no text): EABA/Verne - Maps/London East End 1882.pdf
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 119, 'rejected': 71, 'skipped': 0, 'archives': 0, 'failed': 0}
+{
+  "converted": 0,
+  "cached": 119,
+  "rejected": 71,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 0
+}

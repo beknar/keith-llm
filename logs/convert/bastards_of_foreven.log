@@ -1,0 +1,11 @@
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/bastards_of_foreven/Bastards_of_Foreven_Fleet_Book_2_Starships.pdf (No /Root object! - Is this really a PDF?); falling back to pypdf
+WARNING keith_llm.data.convert: conversion failed for Bastards_of_Foreven_Fleet_Book_2_Starships.pdf: Cannot read an empty file
+INFO keith_llm.data.convert: conversion complete: {'converted': 0, 'cached': 4, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 0,
+  "cached": 4,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

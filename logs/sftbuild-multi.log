@@ -1,0 +1,8 @@
+INFO keith_llm.sft.build: SFT dataset written to data/sft/sft-multi.jsonl: {'total': 5755, 'seed': 26, 'bestiary': 3007, 'corpus': 2722, 'generator': 'both'}
+{
+  "total": 5755,
+  "seed": 26,
+  "bestiary": 3007,
+  "corpus": 2722,
+  "generator": "both"
+}

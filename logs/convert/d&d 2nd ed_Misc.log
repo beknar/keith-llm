@@ -1,0 +1,18 @@
+INFO keith_llm.data.pdf_layout: OCR: 1/12 pages of 1992 TSR Catalog.pdf look image-only; running Tesseract
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d&d 2nd ed/Misc/1993 TSR Catalog.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: EOF marker not found
+WARNING keith_llm.data.convert: conversion failed for 1993 TSR Catalog.pdf: Stream has ended unexpectedly
+INFO keith_llm.data.pdf_layout: OCR: 4/16 pages of 1997 TSR Catalog.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 34/34 pages of Ral Partha 1983 - The Miniature Art of Dungeons and Dragons.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 93/130 pages of The Art of D&D.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 72/120 pages of The Art of the AD&D Game.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 110/146 pages of The Worlds of TSR.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 6, 'cached': 0, 'rejected': 0, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 6,
+  "cached": 0,
+  "rejected": 0,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

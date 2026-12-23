@@ -1,0 +1,39 @@
+INFO keith_llm.data.convert: discarded (unreadable / no text): 101-150/Dungeon Magazine - 118 Web Enhancement.pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/2 pages of Dungeon Magazine - 118-121 Greyhawk Map.pdf look image-only; running Tesseract
+WARNING keith_llm.data.ocr: OCR failed on page 1 of /genai/keith-llm/data/raw/messy-text/d&d Magazines/Dungeon/101-150/Dungeon Magazine - 118-121 Greyhawk Map.pdf: (1, 'Error in pixCreateHeader: requested w = 28235, h = 19515, d = 32 Error in pixCreateHeader: requested bytes >= 2^31 Error in pixCreateNoInit: pixd not made Error in pixCreate: pixd not made Error in pixReadStreamPng: pix not made Error in pixReadStream: png: no pix returned Error in pixRead: pix not read Error during processing.')
+INFO keith_llm.data.convert: discarded (unreadable / no text): 101-150/Dungeon Magazine - 118-121 Greyhawk Map.pdf
+INFO keith_llm.data.pdf_layout: OCR: 1/77 pages of Dungeon Magazine - 190.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/75 pages of Dungeon Magazine - 191.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/84 pages of Dungeon Magazine - 192.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/83 pages of Dungeon Magazine - 193.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/67 pages of Dungeon Magazine - 194.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/78 pages of Dungeon Magazine - 195.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/111 pages of Dungeon Magazine - 196.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/91 pages of Dungeon Magazine - 197.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/81 pages of Dungeon Magazine - 198.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 5/60 pages of Dungeon Magazine - 199.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 6/166 pages of Dungeon Magazine - 200.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/74 pages of Dungeon Magazine - 201.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/46 pages of Dungeon Magazine - 202.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/44 pages of Dungeon Magazine - 203.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 3/63 pages of Dungeon Magazine - 204.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/48 pages of Dungeon Magazine - 205.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 1/76 pages of Dungeon Magazine - 206.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/60 pages of Dungeon Magazine - 208.pdf look image-only; running Tesseract
+WARNING keith_llm.data.pdf_layout: pdfplumber failed on /genai/keith-llm/data/raw/messy-text/d&d Magazines/Dungeon/201-221/Dungeon Magazine - 210.pdf (Unexpected EOF); falling back to pypdf
+WARNING pypdf._reader: incorrect startxref pointer(4)
+WARNING pypdf._reader: parsing for Object Streams
+WARNING pypdf._reader: Cannot find "/Root" key in trailer
+WARNING pypdf._reader: Searching object with "/Catalog" key
+WARNING keith_llm.data.convert: conversion failed for 201-221/Dungeon Magazine - 210.pdf: Cannot find Root object in pdf
+INFO keith_llm.data.pdf_layout: OCR: 2/161 pages of Dungeon Magazine Annual 2010.pdf look image-only; running Tesseract
+INFO keith_llm.data.pdf_layout: OCR: 2/18 pages of Savage Tide - Players Guide.pdf look image-only; running Tesseract
+INFO keith_llm.data.convert: conversion complete: {'converted': 38, 'cached': 225, 'rejected': 2, 'skipped': 0, 'archives': 0, 'failed': 1}
+{
+  "converted": 38,
+  "cached": 225,
+  "rejected": 2,
+  "skipped": 0,
+  "archives": 0,
+  "failed": 1
+}

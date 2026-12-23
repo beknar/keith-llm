@@ -50,6 +50,7 @@ Repository = "https://github.com/beknar/keith-llm"
 where = ["src"]
 
 [tool.setuptools.package-data]
+"keith_llm" = ["legacy_exports.json"]
 "keith_llm.sft" = ["*.jsonl"]
 
 [tool.pytest.ini_options]

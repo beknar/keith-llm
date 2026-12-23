@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import json
 import logging
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -14,7 +16,7 @@ logger = logging.getLogger(__name__)
 # Raw-completion template: the base model has no chat format. Prompts should
 # start with control tokens (e.g. "<|system:dnd5e|><|doc:adventure|>...");
 # llama.cpp prepends <|bos|> itself (add_bos_token=true in the GGUF).
-MODELFILE_TEMPLATE = """FROM ./{gguf_name}
+MODELFILE_TEMPLATE = """FROM {gguf_name}
 TEMPLATE "{{{{ .Prompt }}}}"
 PARAMETER stop <|eos|>
 PARAMETER temperature 0.8
@@ -43,7 +45,7 @@ def _chat_modelfile(gguf_name: str, num_predict: int) -> str:
         ]
     )
     lines = [
-        f"FROM ./{gguf_name}",
+        f"FROM {gguf_name}",
         f'TEMPLATE """{template}"""',
         'PARAMETER stop "<|eos|>"',
     ]
@@ -70,10 +72,16 @@ def write_modelfile(
     if not gguf_path.exists():
         raise FileNotFoundError(gguf_path)
     out_path = Path(out_path) if out_path else gguf_path.parent / "Modelfile"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    name = os.path.relpath(gguf_path.resolve(), out_path.parent.resolve())
+    if not name.startswith("../"):
+        name = "./" + name
+    if any(ch.isspace() for ch in name):
+        name = json.dumps(name, ensure_ascii=False)
     if chat:
-        out_path.write_text(_chat_modelfile(gguf_path.name, num_predict))
+        out_path.write_text(_chat_modelfile(name, num_predict))
     else:
-        out_path.write_text(MODELFILE_TEMPLATE.format(gguf_name=gguf_path.name))
+        out_path.write_text(MODELFILE_TEMPLATE.format(gguf_name=name))
     return out_path
 
 

@@ -3,6 +3,25 @@
 How to turn a trained **base** model into a **conversational chatbot** and
 serve it. Runs **on zulu** (`/genai/keith-llm`, RTX 4090) unless noted.
 
+## Resuming and checking a run
+
+Use `sft --base PATH` for a new run, including when starting from earlier SFT
+weights. Use a fresh output directory. For an interrupted run, replace
+`--base PATH` with `--resume RUN/latest.pt` and repeat the original dataset,
+tokenizer, epochs, learning rate and batch size. The default save interval
+is 100 updates. Set `--checkpoint-interval 0` for a final save only.
+Resume reconstructs the epoch permutation and skips completed batches.
+Older SFT checkpoints without this progress can only start a new run.
+
+Missing checkpoint provenance requires an explicit `--allow-unverified` on
+each affected operation. Matching vocabulary sizes alone cannot verify token
+IDs. The override leaves derived artifacts unverified.
+
+Native chat keeps the newest complete turns that fit alongside the current
+message and reply budget. Use `--history-turns 0` for independent questions
+or `reset` to clear the session. Shorten messages that leave no room for
+a reply. Exported Modelfiles locate the GGUF relative to the Modelfile.
+
 ## Base vs. chat — read this first
 
 The `keith-llm train` output is a **base (completion) model**: give it an

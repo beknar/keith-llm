@@ -1,0 +1,22 @@
+{
+  "d52a85970e872f0eb626a915ee64b2518253046a79a0925869a01003ea801dba": {
+    "export": "keith-llm-25m-f16.gguf",
+    "bpe_sha256": "e9657927c6834b20df6413763f51730153e9b26f9d425b2117c71e0947ef0759"
+  },
+  "3725d26e57b2d293ab4afd3bc9728d3c12871234a60633986ccd04110a277e45": {
+    "export": "keith-llm-125m-f16.gguf",
+    "bpe_sha256": "96368efb6e78d620e6577f84da38cfe8b6c049171263b6f9844d431116fd84d8"
+  },
+  "80a696f61840aea0769fe5e0be25f4082f3e73448de51dcd095261a2832fc1b9": {
+    "export": "keith-llm-sft-500m-f16.gguf",
+    "bpe_sha256": "96368efb6e78d620e6577f84da38cfe8b6c049171263b6f9844d431116fd84d8"
+  },
+  "d98b5ef68afa5ebdf32d0306ab006f44512a59740fb7b7720b08ce3f47a6e78a": {
+    "export": "keith-500m-chat-f16.gguf",
+    "bpe_sha256": "9e384742caec90f1df411847b5c00338f5b64819e8068f0d1a3e9ca2b21df407"
+  },
+  "31b4f77f3b0c76a054d82ef186269c1f6aa82bce6f226e5b72c561edd942805b": {
+    "export": "keith-500m-chat-multi-f16.gguf",
+    "bpe_sha256": "9e384742caec90f1df411847b5c00338f5b64819e8068f0d1a3e9ca2b21df407"
+  }
+}

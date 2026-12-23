@@ -1,3 +1,4 @@
+import os
 import shutil
 
 import gguf
@@ -33,7 +34,9 @@ def exported(tiny_tokenizer_path, tmp_path_factory):
     optimizer = torch.optim.AdamW(model.parameters())
     ckpt_path = tmp / "latest.pt"
     save_checkpoint(ckpt_path, model, optimizer, 0, cfg, TrainConfig(), np.random.default_rng(0))
-    gguf_path = export_gguf(ckpt_path, tiny_tokenizer_path, tmp / "model-f16.gguf")
+    gguf_path = export_gguf(
+        ckpt_path, tiny_tokenizer_path, tmp / "model-f16.gguf", allow_unverified=True
+    )
     return cfg, tok, gguf.GGUFReader(gguf_path), gguf_path
 
 
@@ -138,7 +141,7 @@ def test_modelfile_contents(exported, tmp_path):
     _, _, _, gguf_path = exported
     modelfile = write_modelfile(gguf_path, tmp_path / "Modelfile")
     text = modelfile.read_text()
-    assert f"FROM ./{gguf_path.name}" in text
+    assert text.splitlines()[0] == "FROM " + os.path.relpath(gguf_path, tmp_path)
     assert 'TEMPLATE "{{ .Prompt }}"' in text
     assert "PARAMETER stop <|eos|>" in text
 

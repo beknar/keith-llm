@@ -1,0 +1,247 @@
+{
+  "checkpoint": "38b5dd7650081d0fb42c60b3a1e203ee37d6fb8cd800b446af0d6c57d1d19b71",
+  "artifacts": {
+    "tokenizer_sha1": "d7451942d8da6986da72c074be8b4d0a66ade0ef",
+    "vocab_size": 462,
+    "dataset_id": "60c067b5b66c93ee6d99eb62afbdeb3c4320178b40e37018f0fae42093fb0eb4",
+    "verified": true,
+    "sft_id": "a2fccdc63b86bc480cacee274f618f5baa2c242d47ff83edd08ceedeba5c4a46"
+  },
+  "seed": 1234,
+  "settings": {
+    "temperature": 0.0,
+    "max_new_tokens": 64,
+    "repetition_penalty": 1.1,
+    "top_p": 0.95
+  },
+  "validation": {
+    "loss": 9.522019545237223,
+    "tokens": 1536,
+    "groups": [
+      {
+        "system": "d6",
+        "doc_type": "bestiary",
+        "documents": 1,
+        "tokens": 256,
+        "loss": 9.526817321777344,
+        "samples": [
+          {
+            "id": "277749a4873097e137e6ddd078c5fbad182d2676",
+            "start": 432,
+            "tokens": 256
+          }
+        ]
+      },
+      {
+        "system": "dnd5e",
+        "doc_type": "adventure",
+        "documents": 1,
+        "tokens": 256,
+        "loss": 9.523638725280762,
+        "samples": [
+          {
+            "id": "1fc8ccaa2b0859713526ae6bddad315b47fa3cbf",
+            "start": 2507,
+            "tokens": 256
+          }
+        ]
+      },
+      {
+        "system": "dnd5e",
+        "doc_type": "setting",
+        "documents": 1,
+        "tokens": 256,
+        "loss": 9.527230262756348,
+        "samples": [
+          {
+            "id": "fd771f6603eecca166c39569cdaa7a97be039868",
+            "start": 3894,
+            "tokens": 256
+          }
+        ]
+      },
+      {
+        "system": "generic",
+        "doc_type": "bestiary",
+        "documents": 1,
+        "tokens": 256,
+        "loss": 9.525873184204102,
+        "samples": [
+          {
+            "id": "4635e0c3523d4dd59a2b692680d821784b441df5",
+            "start": 1560,
+            "tokens": 256
+          }
+        ]
+      },
+      {
+        "system": "savage_worlds",
+        "doc_type": "adventure",
+        "documents": 1,
+        "tokens": 256,
+        "loss": 9.51028823852539,
+        "samples": [
+          {
+            "id": "a9f053542ce7f230ad4372df3af0fddbe82d0367",
+            "start": 773,
+            "tokens": 256
+          }
+        ]
+      },
+      {
+        "system": "savage_worlds",
+        "doc_type": "bestiary",
+        "documents": 1,
+        "tokens": 256,
+        "loss": 9.518269538879395,
+        "samples": [
+          {
+            "id": "7ab0cb4323d40215a9731861158b554945c792fe",
+            "start": 3178,
+            "tokens": 256
+          }
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "category": "rules",
+      "prompt": "In this game ties succeed. My roll is 12 against DC 12. Answer success or failure.",
+      "history": [],
+      "required": [
+        "\\bsuccess\\b"
+      ],
+      "excluded": "\\bfailure\\b",
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "dice",
+      "prompt": "Write only the dice expression for two six-sided dice plus three.",
+      "history": [],
+      "required": [
+        "^2d6\\s*\\+\\s*3$"
+      ],
+      "excluded": null,
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "stats",
+      "prompt": "An ogre starts with 17 HP and loses 6 HP. Give only its remaining HP.",
+      "history": [],
+      "required": [
+        "^11(?: HP)?\\.?$"
+      ],
+      "excluded": null,
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "isolation",
+      "prompt": "In a percentile game, roll under 40. I rolled 37. Give the outcome using only this system.",
+      "history": [],
+      "required": [
+        "\\b(?:success|succeed\\w*)\\b"
+      ],
+      "excluded": "\\b(d20|DC|Armor Class)\\b",
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "adventure",
+      "prompt": "Write a short quest where finding a brass key opens a tower and frees Mira. Use those events in order.",
+      "history": [],
+      "required": [
+        "brass key.*tower.*(?:free|rescue|release)\\w*\\s+Mira"
+      ],
+      "excluded": null,
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "weapons",
+      "prompt": "What weapons does a standard 2014 fifth-edition kobold have?",
+      "history": [],
+      "required": [
+        "\\bdagger\\b",
+        "\\bsling\\b"
+      ],
+      "excluded": "\\b(armor class|AC)\\b",
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "actions",
+      "prompt": "A sentinel can Dash or Hide. What actions can it take?",
+      "history": [],
+      "required": [
+        "\\bdash\\b",
+        "\\bhide\\b"
+      ],
+      "excluded": "\\b(armor class|AC)\\b",
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "recall",
+      "prompt": "What name did I give my ship? Answer only with its name.",
+      "history": [
+        [
+          "My ship is called Glass Finch.",
+          "Understood."
+        ]
+      ],
+      "required": [
+        "^Glass Finch\\.?$"
+      ],
+      "excluded": null,
+      "answer": "",
+      "error": null,
+      "passed": false
+    },
+    {
+      "category": "overlap",
+      "prompt": "Paraphrase the scene without copying eight consecutive words: The silver lantern swung above the narrow bridge while the watchman counted the passing boats.",
+      "history": [],
+      "required": [
+        "\\b(lamp|lantern|light)\\b",
+        "\\b(boats|ships|vessels)\\b"
+      ],
+      "excluded": null,
+      "answer": "",
+      "error": null,
+      "passed": false
+    }
+  ],
+  "failures": [
+    "rules",
+    "dice",
+    "stats",
+    "isolation",
+    "adventure",
+    "weapons",
+    "actions",
+    "recall",
+    "overlap"
+  ],
+  "passes": 0,
+  "thresholds": {
+    "minimum_passes": 8,
+    "required": [
+      "weapons",
+      "actions",
+      "recall",
+      "overlap"
+    ]
+  },
+  "meets_probe_gate": false
+}

@@ -11,32 +11,53 @@ import ftfy
 _HYPHEN_WRAP = re.compile(r"(\w)-\n(\w)")
 _TRAILING_WS = re.compile(r"[ \t]+\n")
 _MULTI_BLANK = re.compile(r"\n{3,}")
-_DIGITS = re.compile(r"\d+")
+_PAGE = re.compile(r"page\s+\d+(?:\s+of\s+\d+)?", re.IGNORECASE)
 
 
-def _line_key(line: str) -> str:
-    # Digits are collapsed so "Page 3" and "Page 71" count as the same line.
-    return _DIGITS.sub("#", line.strip()).lower()
+def _margin_candidates(lines: list[str], page: int) -> dict[int, tuple[int, str]]:
+    """Key by nonblank margin position, keeping original indices for removal."""
+    indices = [i for i, line in enumerate(lines) if line.strip()]
+    if len(indices) < 2:
+        return {}
+    candidates = {}
+    for position in (0, -1, 1, -2):
+        index = indices[position]
+        if index in candidates:
+            continue
+        line = lines[index].strip()
+        if _PAGE.fullmatch(line):
+            key = "page #"
+        elif position not in (0, -1) or len(indices) < 3:
+            continue
+        elif line.isdecimal() and len(line) <= 5:
+            # Bare folios must advance with the physical page index.
+            key = f"folio {int(line) - page}"
+        elif (
+            len(line) <= 80
+            and (line.isupper() or line.istitle())
+            and all(c.isalpha() or c in " '-’" for c in line)
+        ):
+            key = line
+        else:
+            continue
+        candidates[index] = (position, key)
+    return candidates
 
 
 def clean_pages(pages: list[str], min_pages: int = 4, max_line_frac: float = 0.5) -> str:
-    """Join pages, dropping lines that repeat on more than ``max_line_frac``
-    of pages (running headers, footers, page numbers).
-
-    Documents with fewer than ``min_pages`` pages are joined untouched — the
-    frequency signal is meaningless there.
-    """
+    """Strip repeated margin titles and pagination while retaining body repetitions."""
     if len(pages) < min_pages:
         return "\n".join(pages)
-    counts: Counter[str] = Counter()
-    for page in pages:
-        counts.update({_line_key(ln) for ln in page.splitlines() if ln.strip()})
+    margins = [_margin_candidates(page.splitlines(), i) for i, page in enumerate(pages)]
+    counts = Counter(key for margin in margins for key in margin.values())
     cutoff = max_line_frac * len(pages)
-    boiler = {key for key, n in counts.items() if n > cutoff}
     kept_pages = []
-    for page in pages:
-        kept = [ln for ln in page.splitlines() if not ln.strip() or _line_key(ln) not in boiler]
-        kept_pages.append("\n".join(kept))
+    for page, margin in zip(pages, margins, strict=True):
+        lines = page.splitlines()
+        remove = {i for i, key in margin.items() if counts[key] > cutoff}
+        if len(remove) == sum(bool(line.strip()) for line in lines):
+            remove.clear()
+        kept_pages.append("\n".join(line for i, line in enumerate(lines) if i not in remove))
     return "\n".join(kept_pages)
 
 

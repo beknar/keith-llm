@@ -91,6 +91,7 @@ def test_sft_trainer_end_to_end(tiny_tokenizer_path, tmp_path):
         tokenizer_path=tiny_tokenizer_path,
         out_dir=out,
         epochs=5,
+        allow_unverified=True,
         lr=3e-3,
         batch_size=4,
         device="cpu",
@@ -114,7 +115,7 @@ def test_sft_trainer_rejects_vocab_mismatch(tiny_tokenizer_path, tmp_path):
     tok = KeithTokenizer.load(tiny_tokenizer_path)
     base = tmp_path / "base.pt"
     # base with a different vocab than the tokenizer
-    cfg = ModelConfig(vocab_size=tok.vocab_size + 10, d_model=32, n_layers=1, n_heads=2)
+    cfg = ModelConfig(vocab_size=tok.vocab_size - 10, d_model=32, n_layers=1, n_heads=2)
     torch.manual_seed(0)
     model = Transformer(cfg)
     save_checkpoint(

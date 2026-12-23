@@ -74,6 +74,8 @@ def test_full_pipeline(workspace, tmp_path_factory):
                 str(corpus),
                 "--out",
                 str(tok_path),
+                "--val-mod",
+                "3",
                 "--vocab-size",
                 "512",
             ]

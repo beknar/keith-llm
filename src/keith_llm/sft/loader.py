@@ -106,11 +106,12 @@ def sft_batches(
     rng: np.random.Generator,
     device: str | torch.device = "cpu",
     shuffle: bool = True,
+    start_batch: int = 0,
 ):
     """Yield right-padded (x, y) int64 tensors. One pass over the examples."""
     order = rng.permutation(len(examples)) if shuffle else np.arange(len(examples))
     device = torch.device(device)
-    for start in range(0, len(examples), batch_size):
+    for start in range(start_batch * batch_size, len(examples), batch_size):
         batch = [examples[i] for i in order[start : start + batch_size]]
         maxlen = max(len(x) for x, _ in batch)
         xs = torch.full((len(batch), maxlen), pad_id, dtype=torch.int64)

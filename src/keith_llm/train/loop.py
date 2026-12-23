@@ -7,12 +7,14 @@ import json
 import logging
 import random
 import time
+from dataclasses import asdict
 from pathlib import Path
 
 import numpy as np
 import psutil
 import torch
 
+from keith_llm.artifacts import bin_identity, checked_tokenizer, checkpoint_identity
 from keith_llm.config import ModelConfig, TrainConfig
 from keith_llm.model import Transformer
 from keith_llm.train.checkpoint import load_checkpoint, restore_rng, save_checkpoint
@@ -33,22 +35,69 @@ class Trainer:
         device: str | None = None,
         resume: str | Path | None = None,
         tokenizer_path: str | Path | None = None,
+        allow_unverified: bool = False,
+        init_from: str | Path | None = None,
     ):
         self.model_cfg = model_cfg
         self.cfg = train_cfg
+        self.data_dir = Path(train_cfg.data_dir).resolve()
         self.device = torch.device(device or ("cuda" if torch.cuda.is_available() else "cpu"))
         self.out_dir = Path(train_cfg.out_dir)
         self.out_dir.mkdir(parents=True, exist_ok=True)
-        self.tokenizer_path = tokenizer_path
 
-        meta_path = Path(train_cfg.data_dir) / "meta.json"
-        if meta_path.exists():
-            meta = json.loads(meta_path.read_text())
-            if meta["vocab_size"] > model_cfg.vocab_size:
-                raise ValueError(
-                    f"token bins use vocab {meta['vocab_size']} > model vocab "
-                    f"{model_cfg.vocab_size}"
+        self.artifacts = bin_identity(self.data_dir, model_cfg, train_cfg)
+        self.validation_docs = json.loads((self.data_dir / "meta.json").read_text()).get(
+            "validation"
+        )
+        self.tokenizer = None
+        if tokenizer_path is None and (self.data_dir / "tokenizer.json").exists():
+            tokenizer_path = self.data_dir / "tokenizer.json"
+        if tokenizer_path is not None:
+            self.tokenizer, _ = checked_tokenizer(
+                {"artifacts": self.artifacts, "model_cfg": asdict(model_cfg)},
+                tokenizer_path,
+                allow_unverified,
+            )
+        ckpt = None
+        if resume and init_from:
+            raise ValueError("choose either resume or init_from")
+        if resume or init_from:
+            ckpt = load_checkpoint(resume or init_from)
+            if init_from:
+                ckpt.pop("optimizer_state", None)
+                if Path(init_from).resolve().parent == self.out_dir.resolve():
+                    raise ValueError("use a new output directory for a new run")
+                source = checkpoint_identity(
+                    ckpt,
+                    {k: self.artifacts[k] for k in ("tokenizer_sha1", "vocab_size")},
+                    allow_unverified,
+                    tokenizer_path,
                 )
+                self.artifacts["verified"] = source["verified"]
+                self.artifacts["parent_dataset_id"] = source.get("dataset_id")
+
+            for key, value in asdict(model_cfg).items():
+                if ckpt["model_cfg"].get(key) != value:
+                    raise ValueError(f"model config mismatch: {key}")
+        if resume:
+            for key, value in asdict(train_cfg).items():
+                if (
+                    key
+                    not in {
+                        "out_dir",
+                        "data_dir",
+                        "checkpoint_interval",
+                        "eval_interval",
+                        "eval_batches",
+                    }
+                    and ckpt["train_cfg"].get(key) != value
+                ):
+                    raise ValueError(f"training config mismatch: {key}")
+            if ckpt.get("artifacts", {}).get("sft_id"):
+                raise ValueError("cannot resume SFT as pretraining")
+            self.artifacts = checkpoint_identity(
+                ckpt, self.artifacts, allow_unverified, tokenizer_path
+            )
 
         torch.manual_seed(train_cfg.seed)
         random.seed(train_cfg.seed)
@@ -57,12 +106,17 @@ class Trainer:
         self.model = Transformer(model_cfg).to(self.device)
         self.optimizer = self._make_optimizer()
         self.step = 0
-        if resume is not None:
-            ckpt = load_checkpoint(resume, map_location=self.device)
+        self.best_loss = float("inf")
+        self.best_step = None
+        if ckpt is not None:
             self.model.load_state_dict(ckpt["model_state"])
+        if resume:
             self.optimizer.load_state_dict(ckpt["optimizer_state"])
             self.step = ckpt["step"]
-            restore_rng(ckpt["rng"], self.np_rng)
+            progress = ckpt.get("progress", {})
+            self.best_loss = progress.get("best_loss", float("inf"))
+            self.best_step = progress.get("best_step")
+            restore_rng(ckpt["rng"], self.np_rng, device=self.device)
             logger.info("resumed from %s at step %d", resume, self.step)
 
         self.fwd = self.model
@@ -94,7 +148,7 @@ class Trainer:
 
     def _batch(self, split: str, rng: np.random.Generator) -> tuple[torch.Tensor, torch.Tensor]:
         return get_batch(
-            self.cfg.data_dir,
+            self.data_dir,
             split,
             self.cfg.batch_size,
             self.model_cfg.max_seq_len,
@@ -116,30 +170,37 @@ class Trainer:
         return float(np.mean(losses))
 
     def _sample(self, step: int) -> None:
-        if self.tokenizer_path is None or not Path(self.tokenizer_path).exists():
+        if self.tokenizer is None:
             return
         from keith_llm.constants import SYSTEMS
         from keith_llm.generate import generate
-        from keith_llm.tokenizer.wrapper import KeithTokenizer
 
-        tok = KeithTokenizer.load(self.tokenizer_path)
+        tok = self.tokenizer
         lines = [f"=== step {step} ==="]
         for system in SYSTEMS:
             prompt = tok.control_prefix(system, "adventure")
-            ids = generate(self.model, prompt, max_new_tokens=120, stop_ids=[tok.eos_id])
+            ids = generate(
+                self.model,
+                prompt,
+                max_new_tokens=120,
+                stop_ids=[tok.eos_id],
+                vocab_size=tok.vocab_size,
+            )
             lines.append(f"--- {system} ---\n{tok.decode(ids)}\n")
         with (self.out_dir / "samples.txt").open("a") as fh:
             fh.write("\n".join(lines) + "\n")
 
-    def _checkpoint(self, step: int) -> None:
+    def _checkpoint(self, step: int, filename="latest.pt") -> None:
         save_checkpoint(
-            self.out_dir / "latest.pt",
+            self.out_dir / filename,
             self.model,
             self.optimizer,
             step,
             self.model_cfg,
             self.cfg,
             self.np_rng,
+            artifacts=self.artifacts,
+            progress=dict(best_step=self.best_step, best_loss=self.best_loss),
         )
 
     def train(self) -> float:
@@ -154,27 +215,40 @@ class Trainer:
                 group["lr"] = lr
 
             t0 = time.perf_counter()
-            loss_accum = 0.0
+            loss_accum = torch.zeros((), device=self.device, dtype=torch.float64)
             for _ in range(cfg.grad_accum):
                 x, y = self._batch("train", self.np_rng)
                 with self.autocast:
                     _, loss = self.fwd(x, y)
                 loss = loss / cfg.grad_accum
-                loss_accum += loss.item()
+                loss_accum += loss.detach()
                 loss.backward()
-            torch.nn.utils.clip_grad_norm_(self.model.parameters(), cfg.grad_clip)
+            if cfg.grad_clip:
+                torch.nn.utils.clip_grad_norm_(self.model.parameters(), cfg.grad_clip)
             self.optimizer.step()
             self.optimizer.zero_grad(set_to_none=True)
+            last_loss = loss_accum.item()
             dt = time.perf_counter() - t0
-            last_loss = loss_accum
 
             done = step + 1
             val_loss = None
             if cfg.eval_interval and done % cfg.eval_interval == 0:
                 val_loss = self.evaluate()
+            domain = None
+            if (
+                val_loss is not None
+                and self.validation_docs
+                and done % (5 * cfg.eval_interval) == 0
+            ):
+                from keith_llm.evaluation import grouped_loss
+
+                domain = grouped_loss(
+                    self.model, self.data_dir, self.validation_docs, seed=_EVAL_SEED
+                )
             self.logger.log(
+                domain=domain,
                 step=done,
-                loss=loss_accum,
+                loss=last_loss,
                 val_loss=val_loss,
                 lr=lr,
                 tok_per_sec=tokens_per_step / dt,
@@ -185,7 +259,11 @@ class Trainer:
             )
             if cfg.sample_interval and done % cfg.sample_interval == 0:
                 self._sample(done)
-            if cfg.checkpoint_interval and done % cfg.checkpoint_interval == 0:
+            improved = val_loss is not None and val_loss < self.best_loss
+            if improved:
+                self.best_loss, self.best_step = val_loss, done
+                self._checkpoint(done, "best.pt")
+            if improved or (cfg.checkpoint_interval and done % cfg.checkpoint_interval == 0):
                 self._checkpoint(done)
             self.step = done
 

@@ -7,6 +7,7 @@ are rejected so typos fail loudly instead of silently using defaults.
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass, fields
 from pathlib import Path
 from typing import Any
@@ -28,10 +29,21 @@ class ModelConfig:
     tie_embeddings: bool = True
 
     def __post_init__(self) -> None:
+        for key in ("vocab_size", "d_model", "n_layers", "n_heads", "ffn_hidden", "max_seq_len"):
+            value = getattr(self, key)
+            if type(value) is not int or value <= 0:
+                raise ValueError(f"{key} must be a positive integer")
+        if not 0 <= self.dropout < 1:
+            raise ValueError("dropout must be in [0,1)")
+        for key in ("rope_theta", "norm_eps"):
+            if not 0 < getattr(self, key) < math.inf:
+                raise ValueError(f"{key} must be finite and positive")
         if self.d_model % self.n_heads != 0:
             raise ValueError(
                 f"d_model ({self.d_model}) must be divisible by n_heads ({self.n_heads})"
             )
+        if self.head_dim % 2:
+            raise ValueError("RoPE requires even head dimensions")
         if self.vocab_size >= 2**16:
             raise ValueError("vocab_size must fit in uint16 token bins (< 65536)")
 
@@ -61,6 +73,27 @@ class TrainConfig:
     out_dir: str = "checkpoints/run"
 
     def __post_init__(self) -> None:
+        for key in (
+            "batch_size",
+            "grad_accum",
+            "max_steps",
+            "warmup_steps",
+            "eval_batches",
+            "checkpoint_interval",
+            "eval_interval",
+            "sample_interval",
+        ):
+            minimum = int(
+                key in ("batch_size", "grad_accum", "max_steps")
+                or (key == "eval_batches" and self.eval_interval > 0)
+            )
+            value = getattr(self, key)
+            if type(value) is not int or value < minimum:
+                raise ValueError(f"{key} must be an integer >= {minimum}")
+        if not (0 <= self.min_lr <= self.lr < math.inf and self.lr > 0):
+            raise ValueError("require 0 <= min_lr <= lr and finite positive lr")
+        if not (0 <= self.weight_decay < math.inf and 0 <= self.grad_clip < math.inf):
+            raise ValueError("weight_decay and grad_clip must be finite and nonnegative")
         if self.dtype not in ("float32", "bfloat16"):
             raise ValueError(f"dtype must be float32 or bfloat16, got {self.dtype!r}")
         if self.warmup_steps > self.max_steps:

@@ -62,3 +62,24 @@ def test_minhash_deterministic():
     out1 = minhash_dedup([dict(r) for r in records])
     out2 = minhash_dedup([dict(r) for r in records])
     assert [r["text"] for r in out1] == [r["text"] for r in out2]
+
+
+def test_cached_signatures_preserve_selection_and_version(tmp_path, monkeypatch):
+    from keith_llm.data import dedup
+
+    path = tmp_path / "cache.sqlite"
+    docs = [_rec(_doc()), _rec(_doc((25,), 3)), _rec("a different adventure")]
+    expected = minhash_dedup(docs)
+    assert minhash_dedup(docs, cache_path=path) == expected
+    calls = []
+    original = dedup._signature
+
+    def record(*args):
+        calls.append(1)
+        return original(*args)
+
+    monkeypatch.setattr(dedup, "_signature", record)
+    assert minhash_dedup(docs, cache_path=path) == expected
+    assert not calls
+    minhash_dedup(docs, num_hashes=32, cache_path=path)
+    assert len(calls) == len(docs)

@@ -53,3 +53,29 @@ def test_is_quality_accepts_prose():
 def test_is_quality_rejects_digit_soup():
     table = " ".join(str(n) for n in range(150))
     assert not is_quality(table)
+
+
+def test_margin_titles_and_pagination_do_not_erase_stats_or_tables():
+    bodies = [
+        f"Armor Class {12 + i}\nSTR DEX CON\n{8 + i} 10 14\nField Guide\nHit Points {20 + i}"
+        for i in range(4)
+    ]
+    pages = [f"\nField Guide\n{body}\nPage {n} of 12\n" for n, body in enumerate(bodies, 9)]
+    assert clean_pages(pages) == "\n".join(f"\n{body}" for body in bodies)
+
+
+def test_stats_at_both_edges_survive_even_when_identical():
+    pages = [f"Armor Class 15\nAttack {i}\nHit Points {30 + i}" for i in range(4)]
+    assert clean_pages(pages) == "\n".join(pages)
+
+
+def test_short_pages_keep_isolated_numbers_and_body_lines():
+    pages = ["11", "12", "13", "14"]
+    assert clean_pages(pages) == "\n".join(pages)
+    pages = [f"Armor Class {i}\nHit Points 20" for i in range(4)]
+    assert clean_pages(pages) == "\n".join(pages)
+
+
+def test_sequential_folios_at_consistent_margin():
+    pages = [f"Bestiary\nArmor Class {i}\n{i}" for i in range(10, 14)]
+    assert clean_pages(pages) == "\n".join(f"Armor Class {i}" for i in range(10, 14))

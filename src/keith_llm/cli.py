@@ -168,9 +168,12 @@ def _cmd_sft(args: argparse.Namespace) -> int:
     from keith_llm.sft.trainer import SFTTrainer
 
     trainer = SFTTrainer(
-        base_ckpt=args.base,
+        base_ckpt=args.resume or args.base,
+        resume=bool(args.resume),
+        checkpoint_interval=args.checkpoint_interval,
         data_jsonl=args.data,
         tokenizer_path=args.tokenizer,
+        allow_unverified=args.allow_unverified,
         out_dir=args.out_dir,
         epochs=args.epochs,
         lr=args.lr,
@@ -185,28 +188,45 @@ def _cmd_sft(args: argparse.Namespace) -> int:
     return 0
 
 
-def _cmd_chat(args: argparse.Namespace) -> int:
+def _inference(args):
     import torch
 
-    from keith_llm.config import ModelConfig
+    from keith_llm.artifacts import checked_tokenizer
+    from keith_llm.config import ModelConfig, load_config
     from keith_llm.model import Transformer
-    from keith_llm.sft.chat import chat_once, chat_repl
-    from keith_llm.tokenizer.wrapper import KeithTokenizer
     from keith_llm.train.checkpoint import load_checkpoint
 
     device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
-    ckpt = load_checkpoint(args.ckpt, map_location=device)
+    ckpt = load_checkpoint(args.ckpt)
+    ckpt.pop("optimizer_state", None)
+    if "model_cfg" not in ckpt:
+        from dataclasses import asdict
+
+        if not getattr(args, "config", None) or not args.allow_unverified:
+            raise ValueError("raw legacy weights require --config and --allow-unverified")
+        if "model_state" not in ckpt:
+            ckpt = {"model_state": ckpt}
+        ckpt["model_cfg"] = asdict(load_config(args.config)[0])
     cfg = ModelConfig(**ckpt["model_cfg"])
-    model = Transformer(cfg).to(device)
+    if getattr(args, "config", None) and load_config(args.config)[0] != cfg:
+        raise ValueError("model config mismatch with checkpoint")
+    tok, identity = checked_tokenizer(ckpt, args.tokenizer, args.allow_unverified)
+    model = Transformer(cfg)
     model.load_state_dict(ckpt["model_state"])
-    model.eval()
-    tok = KeithTokenizer.load(args.tokenizer)
+    del ckpt
+    return model.eval().to(device), tok, device, identity
+
+
+def _cmd_chat(args: argparse.Namespace) -> int:
+    from keith_llm.sft.chat import chat_once, chat_repl
+
+    model, tok, _, _ = _inference(args)
 
     gen = dict(max_new_tokens=args.max_new_tokens, temperature=args.temperature)
     if args.message:
         print(chat_once(model, tok, args.message, **gen))
     else:
-        chat_repl(model, tok, **gen)
+        chat_repl(model, tok, history_turns=args.history_turns, **gen)
     return 0
 
 
@@ -318,7 +338,13 @@ def _cmd_fetch_5etools(args: argparse.Namespace) -> int:
 def _cmd_train_tokenizer(args: argparse.Namespace) -> int:
     from keith_llm.tokenizer.train import train_bpe
 
-    tok = train_bpe(args.corpus, args.out, vocab_size=args.vocab_size)
+    tok = train_bpe(
+        args.corpus,
+        args.out,
+        vocab_size=args.vocab_size,
+        val_mod=args.val_mod,
+        test_mod=args.test_mod,
+    )
     print(f"vocab_size={tok.vocab_size} -> {args.out}")
     return 0
 
@@ -326,7 +352,9 @@ def _cmd_train_tokenizer(args: argparse.Namespace) -> int:
 def _cmd_binarize(args: argparse.Namespace) -> int:
     from keith_llm.data.binarize import binarize
 
-    meta = binarize(args.corpus, args.tokenizer, args.out_dir, val_mod=args.val_mod)
+    meta = binarize(
+        args.corpus, args.tokenizer, args.out_dir, val_mod=args.val_mod, test_mod=args.test_mod
+    )
     print(json.dumps(meta, indent=2))
     return 0
 
@@ -342,14 +370,16 @@ def _cmd_train(args: argparse.Namespace) -> int:
         train_cfg = replace(train_cfg, data_dir=args.data_dir)
     if args.out_dir:
         train_cfg = replace(train_cfg, out_dir=args.out_dir)
-    if args.max_steps:
+    if args.max_steps is not None:
         train_cfg = replace(train_cfg, max_steps=args.max_steps)
     trainer = Trainer(
         model_cfg,
         train_cfg,
         device=args.device,
         resume=args.resume,
+        init_from=args.init_from,
         tokenizer_path=args.tokenizer,
+        allow_unverified=args.allow_unverified,
     )
     final_loss = trainer.train()
     print(f"done: step={trainer.step} loss={final_loss:.4f} out={train_cfg.out_dir}")
@@ -359,22 +389,9 @@ def _cmd_train(args: argparse.Namespace) -> int:
 def _cmd_generate(args: argparse.Namespace) -> int:
     import torch
 
-    from keith_llm.config import load_config
     from keith_llm.generate import generate
-    from keith_llm.model import Transformer
-    from keith_llm.tokenizer.wrapper import KeithTokenizer
 
-    model_cfg, _ = load_config(args.config)
-    tok = KeithTokenizer.load(args.tokenizer)
-    if tok.vocab_size != model_cfg.vocab_size:
-        raise SystemExit(
-            f"tokenizer vocab ({tok.vocab_size}) != model vocab ({model_cfg.vocab_size}); "
-            "use the config the checkpoint was trained with"
-        )
-    device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
-    model = Transformer(model_cfg).to(device)
-    ckpt = torch.load(args.ckpt, map_location=device, weights_only=True)
-    model.load_state_dict(ckpt.get("model_state", ckpt))
+    model, tok, device, _ = _inference(args)
 
     generator = None
     if args.seed is not None:
@@ -392,15 +409,32 @@ def _cmd_generate(args: argparse.Namespace) -> int:
         repetition_penalty=args.repetition_penalty,
         stop_ids=[tok.eos_id],
         generator=generator,
+        vocab_size=tok.vocab_size,
     )
     print(tok.decode(out_ids))
+    return 0
+
+
+def _cmd_evaluate(args):
+    from pathlib import Path
+
+    from keith_llm.evaluation import benchmark
+
+    model, tok, _, identity = _inference(args)
+    report = benchmark(model, tok, args.data_dir, args.ckpt, identity, args.seed)
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(report, indent=2) + "\n")
+    print(f"Validation loss {report['validation']['loss']:.4f}, failures {report['failures']}")
     return 0
 
 
 def _cmd_export(args: argparse.Namespace) -> int:
     from keith_llm.export.gguf_export import export_gguf
 
-    out = export_gguf(args.ckpt, args.tokenizer, args.out, name=args.name)
+    out = export_gguf(
+        args.ckpt, args.tokenizer, args.out, name=args.name, allow_unverified=args.allow_unverified
+    )
     print(out)
     return 0
 
@@ -432,6 +466,14 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--version", action="version", version=f"keith-llm {__version__}")
     sub = parser.add_subparsers(dest="command")
+    p = sub.add_parser("evaluate", help="score frozen validation groups and RPG prompts")
+    p.add_argument("--ckpt", required=True)
+    p.add_argument("--data-dir", default="data/tokens")
+    p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
+    p.add_argument("--device")
+    p.add_argument("--out", required=True)
+    p.add_argument("--seed", type=int, default=1234)
+    p.set_defaults(func=_cmd_evaluate, allow_unverified=False)
 
     p = sub.add_parser(
         "convert",
@@ -526,14 +568,23 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("chat", help="chat locally with an SFT checkpoint (no ollama needed)")
     p.add_argument("--ckpt", required=True, help="SFT checkpoint (latest.pt)")
     p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
+    p.add_argument("--history-turns", type=int, default=6)
     p.add_argument("--message", default=None, help="one-shot message (omit for interactive REPL)")
     p.add_argument("--max-new-tokens", type=int, default=512)
     p.add_argument("--temperature", type=float, default=0.7)
     p.add_argument("--device", default=None)
+    p.add_argument(
+        "--allow-unverified",
+        action="store_true",
+        help="accept missing legacy provenance, never a known mismatch",
+    )
     p.set_defaults(func=_cmd_chat)
 
     p = sub.add_parser("sft", help="instruction-tune (SFT) a base checkpoint on an SFT dataset")
-    p.add_argument("--base", required=True, help="base checkpoint to fine-tune (latest.pt)")
+    source = p.add_mutually_exclusive_group(required=True)
+    source.add_argument("--base", help="start a new SFT run from these weights")
+    source.add_argument("--resume", help="resume an interrupted SFT run")
+    p.add_argument("--checkpoint-interval", type=int, default=100)
     p.add_argument("--data", default="data/sft/sft.jsonl")
     p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
     p.add_argument("--out-dir", default="checkpoints/sft")
@@ -541,6 +592,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--lr", type=float, default=2e-5)
     p.add_argument("--batch-size", type=int, default=8)
     p.add_argument("--device", default=None)
+    p.add_argument(
+        "--allow-unverified",
+        action="store_true",
+        help="accept missing legacy provenance, never a known mismatch",
+    )
     p.set_defaults(func=_cmd_sft)
 
     p = sub.add_parser(
@@ -619,13 +675,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--corpus", default="data/processed/corpus.jsonl")
     p.add_argument("--out", default="data/tokenizer/tokenizer.json")
     p.add_argument("--vocab-size", type=int, default=16384)
+    p.add_argument("--val-mod", type=int, default=50)
+    p.add_argument("--test-mod", type=int, default=50)
     p.set_defaults(func=_cmd_train_tokenizer)
 
     p = sub.add_parser("binarize", help="tokenize the corpus into uint16 train/val bins")
     p.add_argument("--corpus", default="data/processed/corpus.jsonl")
     p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
     p.add_argument("--out-dir", default="data/tokens")
-    p.add_argument("--val-mod", type=int, default=50, help="1-in-N documents go to val")
+    p.add_argument("--val-mod", type=int)
+    p.add_argument("--test-mod", type=int)
     p.set_defaults(func=_cmd_binarize)
 
     p = sub.add_parser("train", help="train a model from token bins")
@@ -633,13 +692,20 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--data-dir", default=None, help="override train.data_dir")
     p.add_argument("--out-dir", default=None, help="override train.out_dir")
     p.add_argument("--max-steps", type=int, default=None, help="override train.max_steps")
-    p.add_argument("--resume", default=None, help="checkpoint to resume from")
-    p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
+    source = p.add_mutually_exclusive_group()
+    source.add_argument("--resume", help="checkpoint to resume from")
+    source.add_argument("--init-from", help="start a fresh run from checkpoint weights")
+    p.add_argument("--tokenizer", help="defaults to the staged tokenizer")
     p.add_argument("--device", default=None)
+    p.add_argument(
+        "--allow-unverified",
+        action="store_true",
+        help="accept missing legacy provenance, never a known mismatch",
+    )
     p.set_defaults(func=_cmd_train)
 
     p = sub.add_parser("generate", help="generate text from a trained checkpoint")
-    p.add_argument("--config", required=True)
+    p.add_argument("--config", help="optional architecture check")
     p.add_argument("--ckpt", required=True)
     p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
     p.add_argument("--system", default="generic", help="rule system to condition on")
@@ -652,6 +718,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--repetition-penalty", type=float, default=1.1)
     p.add_argument("--seed", type=int, default=None)
     p.add_argument("--device", default=None)
+    p.add_argument(
+        "--allow-unverified",
+        action="store_true",
+        help="accept missing legacy provenance, never a known mismatch",
+    )
     p.set_defaults(func=_cmd_generate)
 
     p = sub.add_parser("export", help="export a checkpoint to f16 GGUF (llama arch)")
@@ -659,6 +730,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
     p.add_argument("--out", required=True)
     p.add_argument("--name", default="keith-llm")
+    p.add_argument(
+        "--allow-unverified",
+        action="store_true",
+        help="accept missing legacy provenance, never a known mismatch",
+    )
     p.set_defaults(func=_cmd_export)
 
     p = sub.add_parser("quantize", help="quantize a GGUF via llama.cpp llama-quantize")

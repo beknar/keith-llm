@@ -1,4 +1,6 @@
 import json
+import random
+from dataclasses import replace
 
 import numpy as np
 import pytest
@@ -6,6 +8,7 @@ import torch
 
 from keith_llm.config import ModelConfig, TrainConfig
 from keith_llm.model import Transformer
+from keith_llm.train.checkpoint import restore_rng
 from keith_llm.train.data_loader import get_batch
 from keith_llm.train.loop import Trainer
 from keith_llm.train.lr import cosine_warmup_lr
@@ -129,28 +132,65 @@ def test_training_reduces_loss_and_logs(tiny_bins, tmp_path):
     assert (tmp_path / "run" / "latest.pt").exists()
 
 
-def test_checkpoint_resume_bit_exact(tiny_bins, tmp_path):
+@pytest.mark.parametrize("device", ["cpu", "cuda"])
+def test_checkpoint_resume_bit_exact(tiny_bins, tmp_path, monkeypatch, device, request):
+    if device == "cuda" and not (torch.cuda.is_available() and torch.cuda.is_bf16_supported()):
+        pytest.skip("requires CUDA with bf16")
     bins_dir, meta = tiny_bins
     mcfg = _model_cfg(meta["vocab_size"])
+    mcfg.dropout = 0.2
+    if device == "cuda":
+        previous = torch.get_deterministic_debug_mode()
+        request.addfinalizer(lambda: torch.set_deterministic_debug_mode(previous))
+        torch.use_deterministic_algorithms(True)
+    cfg = _train_cfg(
+        bins_dir,
+        tmp_path / "full",
+        grad_accum=4,
+        dtype="bfloat16" if device == "cuda" else "float32",
+        compile=device == "cuda",
+    )
+    batches = []
+    original_batch = Trainer._batch
 
-    # Uninterrupted 6-step run (checkpoint written at step 3).
-    cfg_a = _train_cfg(bins_dir, tmp_path / "a")
-    trainer_a = Trainer(mcfg, cfg_a, device="cpu")
-    loss_a = trainer_a.train()
+    def record_batch(self, split, rng):
+        batch = original_batch(self, split, rng)
+        batches.append(batch)
+        return batch
 
-    # Fresh 3-step run, then resume from its checkpoint for the last 3.
-    cfg_b3 = _train_cfg(bins_dir, tmp_path / "b", max_steps=3)
-    Trainer(mcfg, cfg_b3, device="cpu").train()
-    cfg_b6 = _train_cfg(bins_dir, tmp_path / "b", max_steps=6)
-    trainer_b = Trainer(mcfg, cfg_b6, device="cpu", resume=tmp_path / "b" / "latest.pt")
-    assert trainer_b.step == 3
-    loss_b = trainer_b.train()
+    monkeypatch.setattr(Trainer, "_batch", record_batch)
+    full = Trainer(mcfg, cfg, device=device)
+    full.train()
+    expected = batches[3 * cfg.grad_accum]
+    batches.clear()
 
-    assert loss_a == loss_b
-    state_a = trainer_a.model.state_dict()
-    state_b = trainer_b.model.state_dict()
-    for key in state_a:
-        assert torch.equal(state_a[key], state_b[key]), key
+    cfg = replace(cfg, out_dir=str(tmp_path / "split"))
+    interrupted = Trainer(mcfg, cfg, device=device)
+
+    def stop_after_save(step):
+        Trainer._checkpoint(interrupted, step)
+        raise InterruptedError
+
+    monkeypatch.setattr(interrupted, "_checkpoint", stop_after_save)
+    with pytest.raises(InterruptedError):
+        interrupted.train()
+    interrupted.logger.close()
+    batches.clear()
+    resumed = Trainer(mcfg, cfg, device=device, resume=interrupted.out_dir / "latest.pt")
+    assert resumed.step == 3
+    resumed.train()
+    assert resumed.step == full.step == 6
+    torch.testing.assert_close(batches[0], expected, rtol=0, atol=0)
+
+    def metrics(trainer):
+        lines = (trainer.out_dir / "metrics.jsonl").read_text().splitlines()
+        return [(m["step"], m["lr"], m["loss"]) for m in map(json.loads, lines)]
+
+    assert metrics(full) == metrics(resumed)
+    torch.testing.assert_close(full.model.state_dict(), resumed.model.state_dict(), rtol=0, atol=0)
+    torch.testing.assert_close(
+        full.optimizer.state_dict(), resumed.optimizer.state_dict(), rtol=0, atol=0
+    )
 
 
 def test_eval_is_deterministic(tiny_bins, tmp_path):
@@ -180,3 +220,33 @@ def test_overfit_tiny_text(tiny_bins, tmp_path):
     trainer = Trainer(_model_cfg(meta["vocab_size"]), cfg, device="cpu")
     final_loss = trainer.train()
     assert final_loss < 2.0, f"expected memorization, got loss {final_loss}"
+
+
+@pytest.mark.parametrize("saved", [None, [torch.get_rng_state()] * 2])
+def test_cuda_resume_rejects_incompatible_device_count(saved, monkeypatch):
+    monkeypatch.setattr(torch.cuda, "device_count", lambda: 1)
+    with pytest.raises(ValueError, match="CUDA RNG device count mismatch"):
+        restore_rng({"cuda": saved}, np.random.default_rng(), device=torch.device("cuda"))
+
+
+def test_restore_rng_normalizes_noncontiguous_states(monkeypatch):
+    rng = np.random.default_rng(7)
+    state = torch.arange(10, dtype=torch.uint8)[::2]
+    captured = []
+    monkeypatch.setattr(torch.cuda, "device_count", lambda: 1)
+    monkeypatch.setattr(torch, "set_rng_state", captured.append)
+    monkeypatch.setattr(torch.cuda, "set_rng_state_all", captured.extend)
+    restore_rng(
+        {
+            "python": random.getstate(),
+            "numpy": rng.bit_generator.state,
+            "torch": state,
+            "cuda": [state],
+        },
+        rng,
+        device=torch.device("cuda"),
+    )
+    assert len(captured) == 2
+    for actual in captured:
+        assert actual.is_contiguous() and actual.device.type == "cpu"
+        assert torch.equal(actual, state)

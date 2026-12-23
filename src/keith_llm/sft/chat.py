@@ -28,6 +28,31 @@ def _conversation_prompt_ids(
     return ids
 
 
+class MessageTooLong(ValueError):
+    """The current message alone leaves no room to generate."""
+
+
+def budget_prompt(tok, history, message, context, requested):
+    if requested < 1:
+        raise ValueError("max_new_tokens must be positive")
+    current = _conversation_prompt_ids(tok, [], message)
+    if len(current) >= context:
+        raise MessageTooLong(
+            f"Message needs {len(current)} tokens with formatting. "
+            f"Shorten it to fit {context - 1} tokens including formatting."
+        )
+    reply = min(requested, context - len(current))
+    remaining = context - len(current) - reply
+    turns = []
+    for user, answer in reversed(history):
+        turn = tok.encode(build_prompt(user)) + tok.encode(answer.strip()) + [tok.eos_id]
+        if len(turn) > remaining:
+            break
+        turns.append(turn)
+        remaining -= len(turn)
+    return [tok.bos_id] + [i for turn in reversed(turns) for i in turn] + current[1:], reply
+
+
 def chat_once(
     model: Transformer,
     tok: KeithTokenizer,
@@ -42,7 +67,9 @@ def chat_once(
     """Generate one reply to ``message``. ``history`` is prior (user, assistant)
     turns, rendered ahead of the message in the trained multi-turn layout.
     Returns only the new response text."""
-    prompt_ids = _conversation_prompt_ids(tok, history or [], message)
+    prompt_ids, max_new_tokens = budget_prompt(
+        tok, history or [], message, model.cfg.max_seq_len, max_new_tokens
+    )
     out = generate(
         model,
         prompt_ids,
@@ -52,6 +79,7 @@ def chat_once(
         repetition_penalty=repetition_penalty,
         stop_ids=[tok.eos_id],
         generator=generator,
+        vocab_size=tok.vocab_size,
     )
     text = tok.decode(out[len(prompt_ids) :])
     for stop in STOP_SEQUENCES:  # trim a run-on that started a new turn
@@ -82,6 +110,10 @@ def chat_repl(
             continue
         if not message:
             continue
-        reply = chat_once(model, tok, message, history=history, **gen_kwargs)
+        try:
+            reply = chat_once(model, tok, message, history=history, **gen_kwargs)
+        except MessageTooLong as exc:
+            print(exc)
+            continue
         print("bot>", reply)
-        history = (history + [(message, reply)])[-history_turns:]
+        history = (history + [(message, reply)])[-history_turns:] if history_turns > 0 else []

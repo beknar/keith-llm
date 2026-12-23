@@ -160,7 +160,7 @@ def build_corpus(
     records = exact_dedup(records)
     n_after_exact = len(records)
     records = paragraph_dedup(records)
-    records = minhash_dedup(records)
+    records = minhash_dedup(records, cache_path=cache_path if use_cache else None)
 
     for rec in records:
         rec["id"] = hashlib.sha1(rec["text"].encode()).hexdigest()

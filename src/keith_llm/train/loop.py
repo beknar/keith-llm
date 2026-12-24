@@ -21,6 +21,7 @@ from keith_llm.train.checkpoint import load_checkpoint, restore_rng, save_checkp
 from keith_llm.train.data_loader import get_batch
 from keith_llm.train.lr import cosine_warmup_lr
 from keith_llm.train.metrics import JsonlLogger
+from keith_llm.train.offload import offload_moments
 
 logger = logging.getLogger(__name__)
 
@@ -90,7 +91,8 @@ class Trainer:
                         "eval_interval",
                         "eval_batches",
                     }
-                    and ckpt["train_cfg"].get(key) != value
+                    and ckpt["train_cfg"].get(key, False if key == "offload_optimizer" else None)
+                    != value
                 ):
                     raise ValueError(f"training config mismatch: {key}")
             if ckpt.get("artifacts", {}).get("sft_id"):
@@ -119,6 +121,8 @@ class Trainer:
             restore_rng(ckpt["rng"], self.np_rng, device=self.device)
             logger.info("resumed from %s at step %d", resume, self.step)
 
+        if train_cfg.offload_optimizer:
+            offload_moments(self.optimizer, self.device)
         self.fwd = self.model
         if train_cfg.compile and self.device.type == "cuda":
             self.fwd = torch.compile(self.model)

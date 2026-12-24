@@ -68,6 +68,7 @@ class TrainConfig:
     checkpoint_interval: int = 100
     dtype: str = "float32"  # float32 | bfloat16
     compile: bool = False
+    offload_optimizer: bool = False
     seed: int = 1337
     data_dir: str = "data/tokens"
     out_dir: str = "checkpoints/run"

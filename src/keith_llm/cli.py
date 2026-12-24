@@ -171,6 +171,10 @@ def _cmd_sft(args: argparse.Namespace) -> int:
         base_ckpt=args.resume or args.base,
         resume=bool(args.resume),
         checkpoint_interval=args.checkpoint_interval,
+        validation_jsonl=args.validation,
+        eval_interval=args.eval_interval,
+        patience=args.patience,
+        offload_optimizer=args.offload_optimizer,
         data_jsonl=args.data,
         tokenizer_path=args.tokenizer,
         allow_unverified=args.allow_unverified,
@@ -182,7 +186,7 @@ def _cmd_sft(args: argparse.Namespace) -> int:
     )
     final_loss = trainer.train()
     print(
-        f"done: {len(trainer.examples)} examples, {trainer.total_steps} steps, "
+        f"done: {len(trainer.examples)} examples, {trainer.step} steps, "
         f"loss {final_loss:.4f} -> {args.out_dir}"
     )
     return 0
@@ -585,6 +589,10 @@ def main(argv: list[str] | None = None) -> int:
     source.add_argument("--base", help="start a new SFT run from these weights")
     source.add_argument("--resume", help="resume an interrupted SFT run")
     p.add_argument("--checkpoint-interval", type=int, default=100)
+    p.add_argument("--validation", help="held-out SFT JSONL for best checkpoint selection")
+    p.add_argument("--eval-interval", type=int, default=100)
+    p.add_argument("--patience", type=int, default=4)
+    p.add_argument("--offload-optimizer", action="store_true")
     p.add_argument("--data", default="data/sft/sft.jsonl")
     p.add_argument("--tokenizer", default="data/tokenizer/tokenizer.json")
     p.add_argument("--out-dir", default="checkpoints/sft")

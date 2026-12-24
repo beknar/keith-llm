@@ -1,5 +1,7 @@
 # Chatbot runbook (SFT → serve)
 
+See the [instruction correction plan](instruction-correction.md) for the fresh 125M baseline, dataset targets and evaluation gates.
+
 How to turn a trained **base** model into a **conversational chatbot** and
 serve it. Runs **on zulu** (`/genai/keith-llm`, RTX 4090) unless noted.
 

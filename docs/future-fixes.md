@@ -12,6 +12,8 @@ capability · effort is a rough T-shirt size.
 ## Known issues (fixes)
 
 ### 1. SFT instruction-following collapse — *highest impact* [fix]
+See the [active correction plan](instruction-correction.md) for the new training run.
+
 **Symptom.** The SFT chat model (`keith-llm-sft-500m`) forces almost every
 question into its most-memorized template ("The X has an Armor Class of Y"),
 ignoring the actual question — e.g. *"what weapons does a kobold have?"* →

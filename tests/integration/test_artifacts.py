@@ -230,3 +230,39 @@ def test_archived_export_rejects_known_mismatch(base, tiny_tokenizer_path, monke
     record["bpe_sha256"] = "wrong"
     with pytest.raises(ValueError, match="fixture.gguf"):
         checked_tokenizer(legacy, tiny_tokenizer_path, True)
+
+
+def test_sft_validation(base, tmp_path, tiny_tokenizer_path, monkeypatch):
+    _, _, path = base
+    data = tmp_path / "train.jsonl"
+    dev = tmp_path / "dev.jsonl"
+    data.write_text('{"instruction":"a","response":"b"}\n' * 7)
+    dev.write_text('{"instruction":"d","response":"e"}\n')
+
+    def make(resume=False):
+        return SFTTrainer(
+            tmp_path / "latest.pt" if resume else path,
+            data,
+            tiny_tokenizer_path,
+            tmp_path,
+            epochs=1,
+            batch_size=1,
+            device="cpu",
+            validation_jsonl=dev,
+            eval_interval=2,
+            patience=2,
+            resume=resume,
+        )
+
+    trainer = make()
+    assert trainer.validation_loss() > 0 and trainer.model.training
+    losses = iter([2.0, 3.0, 4.0])
+    monkeypatch.setattr(trainer, "validation_loss", lambda: next(losses))
+    trainer.train()
+    assert load_checkpoint(tmp_path / "best.pt")["step"] == 2
+    assert load_checkpoint(tmp_path / "latest.pt")["step"] == 6
+    with pytest.raises(ValueError, match="already stopped"):
+        make(True)
+    dev.write_text('{"instruction":"f","response":"e"}\n')
+    with pytest.raises(ValueError, match="validation policy"):
+        make(True)

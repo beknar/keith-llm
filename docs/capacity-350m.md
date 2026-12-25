@@ -37,7 +37,7 @@ standard AdamW exhausted available GPU memory on update two. The offload
 probe reserved 6,446 MiB and a separate GPU test matched fused AdamW
 updates exactly. Run `bash scripts/capacity-350m.sh` with the frozen local
 inputs and a new private `CAPACITY_OUT` directory to reproduce. The default
-is `$HOME/keith-capacity-350m`. Checkpoints and examples remain private.
+is `checkpoints/capacity-350m`. Checkpoints and examples remain private.
 
 Both runs used 1,441,792,000 pretraining targets and 30,000 instruction
 examples. Dataset identities and sampled validation windows matched in all

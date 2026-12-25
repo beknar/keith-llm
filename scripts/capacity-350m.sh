@@ -2,7 +2,7 @@
 # Run once in a new private directory. A completed stage is never overwritten.
 set -euo pipefail
 umask 077
-out=${CAPACITY_OUT:-"$HOME/keith-capacity-350m"}
+out=${CAPACITY_OUT:-"$PWD/checkpoints/capacity-350m"}
 mkdir -p "$out"
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 cli=.venv/bin/keith-llm

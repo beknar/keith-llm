@@ -103,6 +103,8 @@ def test_reingest_uses_cache_and_skips_extraction(tmp_path, monkeypatch):
     assert first["cache_hits"] == 0  # cold cache: extracted
     assert first["documents"] == 1
 
+    fresh = out.read_bytes()
+
     # On the second run, extraction MUST NOT be called — the cache serves it.
     def boom(*a, **k):
         raise AssertionError("extract_pages must not run for a cached unchanged file")
@@ -112,7 +114,7 @@ def test_reingest_uses_cache_and_skips_extraction(tmp_path, monkeypatch):
     assert second["cache_hits"] == 1
     assert second["documents"] == 1
     # identical corpus produced from cache
-    assert out.read_text() == (tmp_path / "corpus.jsonl").read_text()
+    assert out.read_bytes() == fresh
 
 
 def test_changed_file_is_reextracted(tmp_path):

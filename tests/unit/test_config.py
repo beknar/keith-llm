@@ -77,3 +77,30 @@ def test_empty_config_uses_defaults(tmp_path):
     model, train = load_config(cfg)
     assert model.d_model == ModelConfig().d_model
     assert train.lr == TrainConfig().lr
+
+
+@pytest.mark.parametrize(
+    "values", [{"d_model": 30, "n_heads": 2}, {"n_heads": 0}, {"n_layers": -1}, {"dropout": 1}]
+)
+def test_invalid_dimensions(values):
+    with pytest.raises(ValueError):
+        ModelConfig(**values)
+
+
+@pytest.mark.parametrize(
+    "values",
+    [
+        {"batch_size": 0},
+        {"grad_accum": 0},
+        {"min_lr": 1},
+        {"warmup_steps": -1},
+        {"eval_interval": -1},
+    ],
+)
+def test_invalid_schedule(values):
+    with pytest.raises(ValueError):
+        TrainConfig(**values)
+
+
+def test_optional_zeroes():
+    TrainConfig(warmup_steps=0, eval_interval=0, eval_batches=0, grad_clip=0, checkpoint_interval=0)

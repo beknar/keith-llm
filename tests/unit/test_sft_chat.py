@@ -122,3 +122,44 @@ def test_chat_repl_reset_clears_history(tiny_tokenizer_path, monkeypatch, capsys
     chat_repl(model, tok, max_new_tokens=6)
     out = capsys.readouterr().out
     assert "history cleared" in out
+
+
+def test_context_budget_and_turn_boundaries(tiny_tokenizer_path):
+    import pytest
+
+    from keith_llm.sft.chat import MessageTooLong, _conversation_prompt_ids, budget_prompt
+
+    tok = KeithTokenizer.load(tiny_tokenizer_path)
+    history = [("old", "long " * 100), ("new", "answer")]
+    last = _conversation_prompt_ids(tok, history[-1:], "hi")
+    assert budget_prompt(tok, history, "hi", len(last) + 4, 4) == (last, 4)
+    current = _conversation_prompt_ids(tok, [], "hi")
+    assert budget_prompt(tok, history, "hi", len(current) + 1, 50) == (current, 1)
+    with pytest.raises(MessageTooLong):
+        budget_prompt(tok, history, "hi", len(current), 1)
+
+
+def test_repl_recovers_and_zero_history(tiny_tokenizer_path, monkeypatch, capsys):
+    tok = KeithTokenizer.load(tiny_tokenizer_path)
+    model = _tiny_model(tok)
+    messages = iter(["huge " * 200, "ok", "ok", "reset", "ok", "exit"])
+    monkeypatch.setattr(builtins, "input", lambda _: next(messages))
+    prompts = []
+
+    def fake(model, ids, **kwargs):
+        prompts.append(ids)
+        return ids + tok.encode("long " * 80)
+
+    monkeypatch.setattr("keith_llm.sft.chat.generate", fake)
+    chat_repl(model, tok, history_turns=0, max_new_tokens=4)
+    assert len(prompts) == 3 and prompts[0] == prompts[1] == prompts[2]
+    assert "Shorten" in capsys.readouterr().out
+
+
+def test_spaced_modelfile_paths(tmp_path):
+    source = tmp_path / "other folder"
+    source.mkdir()
+    model = _gguf(source)
+    for chat in (True, False):
+        text = write_modelfile(model, tmp_path / "serve" / "Modelfile", chat=chat).read_text()
+        assert text.splitlines()[0] == 'FROM "../other folder/m.gguf"'

@@ -98,11 +98,32 @@ keith-llm dedup-report --apply --hard
 afterward to rebuild the corpus without them. Quarantined files can be restored
 from `data/quarantine/` (delete that directory to make removal permanent).
 
+Keep the old tokenizer, its bins, checkpoints and YAML together. Choose a new
+directory for each new tokenizer. For example, after reviewing the cleaned corpus,
+build a candidate with the following commands.
+
 ```bash
-keith-llm train-tokenizer     # -> data/tokenizer/tokenizer.json (vocab 16384)
-keith-llm binarize            # -> data/tokens/{train,val}.bin + meta.json
-jq . data/tokens/meta.json    # sanity: token counts, vocab
+keith-llm train-tokenizer --out data/candidate/tokenizer.json --val-mod 50 --test-mod 50
+keith-llm binarize --tokenizer data/candidate/tokenizer.json --out-dir data/candidate/tokens
+jq 'del(.validation)' data/candidate/tokens/meta.json
 ```
+
+The tokenizer records assignments in `tokenizer.splits.json` and fits BPE on
+training text only. Set `source_group` on JSONL records for related editions
+with different titles. The fallback groups normalized file stems and identical
+normalized text transitively. Review assignments for missed editions and generic
+filenames. Each enabled split takes roughly one in N remaining groups. Zero
+disables a split. Small corpora reserve training first, then validation, then
+test. Set `eval_interval: 0` when validation is disabled. Training and enabled
+validation each need at least `max_seq_len + 1` tokens.
+
+Binarization checks the frozen assignments, copies the tokenizer, verifies the
+uint16 streams and atomically replaces the output symlink. An existing nonempty
+ordinary directory needs a different output path. Retain previous target
+directories while any training process uses them. Pass the chosen symlink with
+`--data-dir` to training. Use the same tokenizer for generation, SFT and export.
+Legacy tokenizers without split manifests can encode bins, but those splits
+cannot establish held-out performance.
 
 Pick `max_steps` from the corpus size: `steps ≈ epochs × n_train_tokens /
 (batch_size × grad_accum × max_seq_len)`. 15–25 epochs is reasonable for the
@@ -111,33 +132,76 @@ Pick `max_steps` from the corpus size: `steps ≈ epochs × n_train_tokens /
 ## 2. Train
 
 ```bash
-scripts/train_zulu.sh configs/25m.yaml sanity-25m     # ~1-2h sanity run first
-scripts/train_zulu.sh configs/125m.yaml prod-125m     # primary model
+scripts/train_zulu.sh configs/25m.yaml sanity-25m --data-dir data/candidate/tokens  # ~1-2h sanity run first
+scripts/train_zulu.sh configs/125m.yaml candidate-125m --data-dir data/candidate/tokens  # primary model
 ```
 
 Monitor (any of):
 
 ```bash
-tmux attach -t prod-125m                 # detach: Ctrl-b d
-tail -f checkpoints/prod-125m/train.log
-tail -1 checkpoints/prod-125m/metrics.jsonl | jq '{step,loss,val_loss,tok_per_sec}'
+tmux attach -t candidate-125m                 # detach: Ctrl-b d
+tail -f checkpoints/candidate-125m/train.log
+tail -1 checkpoints/candidate-125m/metrics.jsonl | jq '{step,loss,val_loss,tok_per_sec}'
 watch -n5 nvidia-smi
-less checkpoints/prod-125m/samples.txt   # periodic conditioned samples
+less checkpoints/candidate-125m/samples.txt   # periodic conditioned samples
 ```
 
 Interrupt/resume:
 
 ```bash
-keith-llm train --config configs/125m.yaml --out-dir checkpoints/prod-125m \
-    --resume checkpoints/prod-125m/latest.pt
+keith-llm train --config configs/125m.yaml --out-dir checkpoints/candidate-125m \
+    --data-dir data/candidate/tokens --resume checkpoints/candidate-125m/latest.pt
 ```
+
+For reproducible continuation, keep the original schedule (including
+`max_steps`), device type and CUDA device order. CUDA resume requires one
+saved random generator state per visible GPU. If the counts differ, restore
+the original `CUDA_VISIBLE_DEVICES` setting before restarting. A CPU-only
+checkpoint without CUDA states cannot resume directly on CUDA. CPU resume
+ignores any saved CUDA states. Normal CUDA kernels can introduce small
+floating-point differences even with the same random states.
+
+### Resume, retention and evaluation
+
+Checkpoints store model and training settings, tokenizer fingerprint, usable
+vocabulary, dataset ID and RNG state. Resume requires the same model and
+schedule. Paths may change if the data identity still matches. Checkpoint and
+evaluation intervals and evaluation batch count may change. Keep evaluation
+settings fixed when comparing scores. For a new schedule or new data encoded by
+the original tokenizer, use `train --init-from PATH` with a separate output
+directory. This starts at step zero with a new optimizer. A new tokenizer needs
+a new model.
+
+The trainer keeps `latest.pt` at save intervals, improvements and completion.
+`best.pt` changes on a strictly lower validation loss. No numbered snapshots
+are retained. Archive milestones separately. Use `--allow-unverified` only
+after reviewing missing legacy provenance. Overrides are logged and inherited
+by descendant checkpoints and GGUF files. Known mismatches always fail.
+Generation reads the saved architecture. For raw weights without a saved
+configuration, generation also needs the original `--config`.
+
+Every fifth validation adds one seeded window per document for up to eight
+documents per system and document type. The usual fixed validation batches
+still determine the best checkpoint. To record a candidate evaluation, run
+
+```bash
+keith-llm evaluate --ckpt checkpoints/candidate-125m/best.pt \
+    --tokenizer data/candidate/tokens/tokenizer.json --data-dir data/candidate/tokens \
+    --out checkpoints/candidate-125m/evaluation.json
+```
+
+Inspect the per-group counts, token-weighted loss, answers and failed probes.
+The initial screening threshold is eight of nine with weapons, actions,
+recall and overlap required. Review narrative coherence and copied text
+manually. Pattern checks alone cannot establish quality. Keep test data sealed
+until a release decision. See the [verification record](remediation-evidence.md).
 
 ## 3. Export, quantize, serve
 
 ```bash
 mkdir -p exports
-keith-llm export --ckpt checkpoints/prod-125m/latest.pt \
-    --out exports/keith-llm-125m-f16.gguf --name keith-llm-125m
+keith-llm export --ckpt checkpoints/candidate-125m/latest.pt \
+    --tokenizer data/candidate/tokens/tokenizer.json --out exports/keith-llm-125m-f16.gguf --name keith-llm-125m
 keith-llm quantize exports/keith-llm-125m-f16.gguf Q8_0
 keith-llm quantize exports/keith-llm-125m-f16.gguf Q5_K_M
 keith-llm quantize exports/keith-llm-125m-f16.gguf Q4_K_M
@@ -157,7 +221,7 @@ llama-completion -m exports/keith-llm-125m-Q8_0.gguf --special \
 # tokenizer parity: these two must print identical id lists
 llama-tokenize -m exports/keith-llm-125m-Q8_0.gguf -p "some test text" --ids
 python -c 'from keith_llm.tokenizer.wrapper import KeithTokenizer as K; \
-    t=K.load("data/tokenizer/tokenizer.json"); print([t.bos_id]+t.encode("some test text"))'
+    t=K.load("data/candidate/tokens/tokenizer.json"); print([t.bos_id]+t.encode("some test text"))'
 ```
 
 Register and run with ollama:
@@ -180,7 +244,7 @@ warmup), not just absolute limits.
 ## 5. Pull artifacts back (from your workstation)
 
 ```bash
-scripts/pull_artifacts.sh prod-125m
+scripts/pull_artifacts.sh candidate-125m
 ```
 
 ## Troubleshooting

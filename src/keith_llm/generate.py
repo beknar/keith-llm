@@ -56,6 +56,7 @@ def generate(
     repetition_penalty: float = 1.1,
     stop_ids: Sequence[int] = (),
     generator: torch.Generator | None = None,
+    vocab_size: int | None = None,
 ) -> list[int]:
     """Generate token ids from a prompt using the KV cache (prefill once,
     then one token per step). Returns prompt + continuation; a generated
@@ -74,7 +75,7 @@ def generate(
         logits, _ = model(torch.tensor([ids], device=device), start_pos=0)
         pos = len(ids)
         for _ in range(max_new_tokens):
-            last = logits[0, -1].float()
+            last = logits[0, -1, :vocab_size].float()
             last = _apply_repetition_penalty(last, ids, repetition_penalty)
             next_id = sample_token(last, temperature, top_k, top_p, generator)
             ids.append(next_id)

@@ -1,0 +1,114 @@
+{
+  "generic": {
+    "tokens": 178720356,
+    "percent": 22.0999
+  },
+  "dnd5e": {
+    "tokens": 66411192,
+    "percent": 8.2122
+  },
+  "dnd_magazines": {
+    "tokens": 65949296,
+    "percent": 8.155
+  },
+  "call_of_cthulhu": {
+    "tokens": 63281371,
+    "percent": 7.8251
+  },
+  "dnd_2e": {
+    "tokens": 62860251,
+    "percent": 7.7731
+  },
+  "dnd_3e": {
+    "tokens": 45876357,
+    "percent": 5.6729
+  },
+  "savage_worlds": {
+    "tokens": 35775410,
+    "percent": 4.4239
+  },
+  "dnd_becmi": {
+    "tokens": 26892318,
+    "percent": 3.3254
+  },
+  "shadowrun": {
+    "tokens": 26311915,
+    "percent": 3.2536
+  },
+  "dnd_4e": {
+    "tokens": 23399853,
+    "percent": 2.8935
+  },
+  "fate": {
+    "tokens": 22467381,
+    "percent": 2.7782
+  },
+  "add_1e": {
+    "tokens": 21209284,
+    "percent": 2.6227
+  },
+  "d20_modern": {
+    "tokens": 16751727,
+    "percent": 2.0715
+  },
+  "gurps": {
+    "tokens": 14577711,
+    "percent": 1.8026
+  },
+  "warhammer_40k": {
+    "tokens": 14492400,
+    "percent": 1.7921
+  },
+  "dnd_35": {
+    "tokens": 13230518,
+    "percent": 1.636
+  },
+  "d20_variants": {
+    "tokens": 12752067,
+    "percent": 1.5769
+  },
+  "l5r": {
+    "tokens": 11950157,
+    "percent": 1.4777
+  },
+  "battletech": {
+    "tokens": 11535558,
+    "percent": 1.4264
+  },
+  "deadlands": {
+    "tokens": 10807674,
+    "percent": 1.3364
+  },
+  "exalted": {
+    "tokens": 10446399,
+    "percent": 1.2918
+  },
+  "cypher": {
+    "tokens": 10427952,
+    "percent": 1.2895
+  },
+  "cyberpunk": {
+    "tokens": 9889418,
+    "percent": 1.2229
+  },
+  "d6": {
+    "tokens": 9411472,
+    "percent": 1.1638
+  },
+  "starfire": {
+    "tokens": 7385817,
+    "percent": 0.9133
+  },
+  "dcc": {
+    "tokens": 6272179,
+    "percent": 0.7756
+  },
+  "world_of_darkness": {
+    "tokens": 5414446,
+    "percent": 0.6695
+  },
+  "iron_kingdoms": {
+    "tokens": 4193087,
+    "percent": 0.5185
+  }
+}

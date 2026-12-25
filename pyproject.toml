@@ -13,7 +13,7 @@ authors = [{ name = "beknar" }]
 dependencies = [
     "torch>=2.7",
     "numpy>=1.26",
-    "tokenizers>=0.19",
+    "tokenizers>=0.19,<0.22",
     "pyyaml>=6.0",
     "gguf>=0.10",
     "pypdf>=4.0",
@@ -50,6 +50,7 @@ Repository = "https://github.com/beknar/keith-llm"
 where = ["src"]
 
 [tool.setuptools.package-data]
+"keith_llm" = ["legacy_exports.json"]
 "keith_llm.sft" = ["*.jsonl"]
 
 [tool.pytest.ini_options]

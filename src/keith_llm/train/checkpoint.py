@@ -23,10 +23,16 @@ def save_checkpoint(
     model_cfg: ModelConfig,
     train_cfg: TrainConfig,
     np_rng: np.random.Generator,
+    *,
+    artifacts=None,
+    progress=None,
 ) -> None:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     state: dict[str, Any] = {
+        "format_version": 1,
+        "artifacts": artifacts or {"verified": False},
+        "progress": progress or {},
         "model_state": model.state_dict(),
         "optimizer_state": optimizer.state_dict(),
         "step": step,
@@ -36,7 +42,7 @@ def save_checkpoint(
             "python": random.getstate(),
             "numpy": np_rng.bit_generator.state,
             "torch": torch.get_rng_state(),
-            "cuda": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None,
+            "cuda": torch.cuda.get_rng_state_all() if next(model.parameters()).is_cuda else None,
         },
     }
     tmp = path.with_suffix(".tmp")
@@ -45,14 +51,31 @@ def save_checkpoint(
 
 
 def load_checkpoint(path: str | Path, map_location: str | torch.device = "cpu") -> dict[str, Any]:
-    # weights_only=False: checkpoints are produced by this project and carry
-    # RNG state objects, not just tensors. Never load untrusted checkpoints.
-    return torch.load(path, map_location=map_location, weights_only=False)
+    return torch.load(path, map_location=map_location, weights_only=True)
 
 
-def restore_rng(rng_state: dict[str, Any], np_rng: np.random.Generator) -> None:
+def _rng_bytes(state: torch.Tensor) -> torch.Tensor:
+    if state.dtype != torch.uint8:
+        raise ValueError("Expected a byte tensor for RNG state")
+    return state.cpu().contiguous()
+
+
+def restore_rng(
+    rng_state: dict[str, Any], np_rng: np.random.Generator, *, device: torch.device
+) -> None:
+    cuda_states = []
+    if device.type == "cuda":
+        saved = rng_state.get("cuda") or []
+        visible = torch.cuda.device_count()
+        if len(saved) != visible:
+            raise ValueError(
+                f"CUDA RNG device count mismatch: checkpoint has {len(saved)}, "
+                f"runtime has {visible}. Resume with the original visible devices."
+            )
+        cuda_states = [_rng_bytes(state) for state in saved]
+    cpu_state = _rng_bytes(rng_state["torch"])
     random.setstate(rng_state["python"])
     np_rng.bit_generator.state = rng_state["numpy"]
-    torch.set_rng_state(rng_state["torch"])
-    if rng_state.get("cuda") is not None and torch.cuda.is_available():
-        torch.cuda.set_rng_state_all(rng_state["cuda"])
+    torch.set_rng_state(cpu_state)
+    if cuda_states:
+        torch.cuda.set_rng_state_all(cuda_states)

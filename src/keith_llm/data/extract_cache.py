@@ -30,7 +30,7 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 # Bump when extraction or cleaning logic changes in a way that alters output.
-EXTRACT_VERSION = "1"
+EXTRACT_VERSION = "2"
 
 
 def _dep_version(name: str) -> str:
@@ -90,12 +90,13 @@ class ExtractionCache:
         ).fetchone()
         return row[0] if row else None
 
-    def put(self, content_hash: str, text: str) -> None:
+    def put(self, content_hash: str, text: str, *, commit: bool = True) -> None:
         self.conn.execute(
             "INSERT OR REPLACE INTO entries (hash, version, text) VALUES (?, ?, ?)",
             (content_hash, self.version, text),
         )
-        self.conn.commit()
+        if commit:
+            self.conn.commit()
 
     def close(self) -> None:
         self.conn.close()

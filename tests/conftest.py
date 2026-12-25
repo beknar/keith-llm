@@ -114,7 +114,7 @@ def tiny_tokenizer_path(tmp_path_factory, tiny_corpus):
     from keith_llm.tokenizer.train import train_bpe
 
     path = tmp_path_factory.mktemp("tokenizer") / "tokenizer.json"
-    train_bpe(tiny_corpus, path, vocab_size=512)
+    train_bpe(tiny_corpus, path, vocab_size=512, val_mod=5)
     return path
 
 

@@ -74,10 +74,14 @@ def export_gguf(
     tokenizer_path: str | Path,
     out_path: str | Path,
     name: str = "keith-llm",
+    allow_unverified: bool = False,
 ) -> Path:
+    from keith_llm.artifacts import checked_tokenizer
     from keith_llm.train.checkpoint import load_checkpoint
 
     ckpt = load_checkpoint(ckpt_path)
+    _, identity = checked_tokenizer(ckpt, tokenizer_path, allow_unverified)
+    ckpt.pop("optimizer_state", None)
     cfg = ModelConfig(**ckpt["model_cfg"])
     state: dict[str, torch.Tensor] = ckpt["model_state"]
 
@@ -98,6 +102,7 @@ def export_gguf(
     out_path.parent.mkdir(parents=True, exist_ok=True)
     writer = gguf.GGUFWriter(out_path, arch="llama")
     writer.add_name(name)
+    writer.add_string("keith.artifacts", json.dumps(identity, sort_keys=True))
     writer.add_quantization_version(gguf.GGML_QUANT_VERSION)
     writer.add_file_type(gguf.LlamaFileType.MOSTLY_F16)
     writer.add_context_length(cfg.max_seq_len)

@@ -1,0 +1,81 @@
+{
+  "cost": [
+    "What’s the total cost when {hero} buys {count} items at {rate} coins each?",
+    "{hero} buys {count} items at {rate} coins each—how much total?",
+    "If {hero} buys {count} items each costing {rate} coins, what’s the total?",
+    "Calculate total cost for {hero} buying {count} items at {rate} coins each.",
+    "If {hero} purchases {count} items each costing {rate} coins, what's the total price?",
+    "What is the total cost when {hero} buys {count} items at a rate of {rate} coins each?",
+    "Can you tell me the total cost for {hero} buying {count} items at {rate} coins each?"
+  ],
+  "option": [
+    "{hero} can {move} or {alt}—list them now.",
+    "{hero} will {move} or {alt}; state the first then the second.",
+    "List {hero}'s actions: {move} followed by {alt}.",
+    "Recall that {hero} can {move} or {alt}; enumerate the actions in that sequence.",
+    "Write down {hero}'s options: first {move}, then {alt}."
+  ],
+  "survive": [
+    "{hero} has a {first} and a {second}. The {first} breaks. Which weapon is still usable?",
+    "{hero} has a {first} and a {second}. The {first} is shattered. What weapon can still be used?",
+    "As a GM, I note that {hero} has a {first} and a {second}. The {first} breaks. Which weapon remains usable?",
+    "I record for you: {hero} has a {first} and a {second}. The {first} is broken—identify the weapon that can still be used."
+  ],
+  "order": [
+    "Give me {first}, {second}, {third} alphabetically now.",
+    "Line up {first}, {second}, {third} alphabetically, quick.",
+    "Can you put {first}, {second}, {third} in ascending alphabetical order?",
+    "Would you sort {first}, {second}, {third} in ascending order alphabetically?"
+  ],
+  "middle": [
+    "What is the middle word of {first} {second} {third}?",
+    "Give me the center term from {first} {second} {third}.",
+    "Could you tell me just the middle word from the ordered sequence {first}, {second}, {third}?",
+    "Help me out: what’s the middle word of {first}, {second}, {third}?",
+    "Can you point out the middle word from {first}, {second}, {third}?"
+  ],
+  "double": [
+    "Write {first} twice separated by a single space, please.",
+    "Please write {first} twice separated by a single space.",
+    "I’m not sure I understand, could you write {first} twice with just one space in between?",
+    "Would you mind writing {first} twice, keeping only one space between them?",
+    "I’m a new player—could you write {first} twice and put just one space between the two?"
+  ],
+  "author": [
+    "Who wrote the note from {hero} to {friend} that mentions a {first}?",
+    "Name the writer of the note from {hero} to {friend} that references a {first}.",
+    "Could you tell me who wrote the note from {hero} to {friend} that mentions a {first}?",
+    "Who is the author of the note from {hero} to {friend} that mentions a {first}?",
+    "Can you identify the writer of the note from {hero} to {friend} that mentions a {first}?",
+    "Who composed the note from {hero} to {friend} that mentions a {first}?"
+  ],
+  "change": [
+    "What’s the new name of the {object}?",
+    "What is the new name of the {object} now that it has been renamed?",
+    "Could you tell me what the current name of the {object} is after its rename?",
+    "I’m not sure—what is the updated name of the {object} now?",
+    "What is the current name of the {object} following its recent rename?",
+    "Could you tell me the new designation of the {object} after the rename?",
+    "After the rename, what name is now being used for the {object}?",
+    "I need the updated name of the {object} post‑rename."
+  ],
+  "hp": [
+    "Hey, can you tell me how many HP {hero} has left if it starts with {hp} HP and loses {loss} HP?",
+    "If {hero} starts at {hp} HP and drops {loss} HP, how many HP does it still have?",
+    "I’m not sure—how many HP are left for {hero} if it starts with {hp} HP and loses {loss} HP?",
+    "What’s the remaining HP for {hero} when it starts at {hp} HP and loses {loss} HP?",
+    "{hero} begins with {hp} HP and then loses {loss} HP—how many HP remain?",
+    "With {hp} HP initially, {hero} drops {loss} HP; what’s left?",
+    "{hero} starts the quest at {hp} HP, loses {loss} HP—how many are left?"
+  ],
+  "recall": [
+    "I’m not sure I caught that—what’s the name of the {object} again?",
+    "Could you remind me what the name of the {object} is?",
+    "Could you kindly repeat the name that I provided for the {object} earlier?"
+  ],
+  "gear": [
+    "Narrative note: The {hero} wields a {first} and a {second}; please list the weapons sequentially as shown.",
+    "GM memo: Make sure to write down that the {hero} carries a {first} alongside a {second}—the list should reflect that order.",
+    "Dungeon master’s log: Note that the {hero} brandishes a {first} and a {second}; enumerate them in the given sequence."
+  ]
+}

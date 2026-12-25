@@ -8,10 +8,16 @@ from __future__ import annotations
 
 import hashlib
 import itertools
+import json
+import logging
 import random
 import re
+import sqlite3
 from collections import Counter, defaultdict
+from pathlib import Path
 from typing import Any
+
+from keith_llm.data.extract_cache import ExtractionCache
 
 Record = dict[str, Any]
 
@@ -86,6 +92,7 @@ def minhash_dedup(
     threshold: float = 0.85,
     num_hashes: int = 64,
     bands: int = 16,
+    cache_path: str | Path | None = None,
 ) -> list[Record]:
     """Drop near-duplicate documents (estimated Jaccard >= threshold on 5-word
     shingles), keeping the longer of each pair. LSH banding keeps comparisons
@@ -93,9 +100,32 @@ def minhash_dedup(
     rng = random.Random(42)
     perms = [(rng.randrange(1, _MERSENNE), rng.randrange(_MERSENNE)) for _ in range(num_hashes)]
     sigs: list[list[int] | None] = []
-    for rec in records:
-        hs = shingle_hashes(rec["text"])
-        sigs.append(_signature(hs, perms) if hs else None)
+    cache = None
+    try:
+        if cache_path is not None:
+            cache = ExtractionCache(cache_path, f"minhash-v1-k5-seed42-{num_hashes}")
+        pending = 0
+        for rec in records:
+            if cache:
+                digest = hashlib.sha256(rec["text"].encode()).hexdigest()
+                cached = cache.get(digest)
+                if cached is not None:
+                    sigs.append(json.loads(cached))
+                    continue
+            hs = shingle_hashes(rec["text"])
+            sig = _signature(hs, perms) if hs else None
+            sigs.append(sig)
+            if cache:
+                pending += 1
+                cache.put(digest, json.dumps(sig), commit=pending % 128 == 0)
+        if cache:
+            cache.conn.commit()
+    except (OSError, sqlite3.Error, json.JSONDecodeError) as exc:
+        logging.getLogger(__name__).warning("Signature cache unavailable: %s", exc)
+        return minhash_dedup(records, threshold, num_hashes, bands)
+    finally:
+        if cache:
+            cache.close()
 
     rows = num_hashes // bands
     buckets: dict[tuple[int, tuple[int, ...]], list[int]] = defaultdict(list)

@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 940098,
+    "length": 134,
+    "offset": 940151,
+    "answer": "60 feet",
+    "question": "What is the telepathy range of a psionic thri-kreen?"
+  },
+  {
+    "book": 0,
+    "start": 1037865,
+    "length": 167,
+    "offset": 1037892,
+    "answer": "20 feet",
+    "question": "How far must a boar move straight toward its target before a tusk hit on the same turn can deal extra slashing damage?"
+  },
+  {
+    "book": 0,
+    "start": 1090714,
+    "length": 53,
+    "offset": 1090760,
+    "answer": "5 feet",
+    "question": "What burrowing speed does a swarm of beetles gain?"
+  },
+  {
+    "book": 0,
+    "start": 1040869,
+    "length": 49,
+    "offset": 1040907,
+    "answer": "15 minutes",
+    "question": "How long can a crocodile hold its breath?"
+  },
+  {
+    "book": 0,
+    "start": 676798,
+    "length": 115,
+    "offset": 676856,
+    "answer": "30 feet",
+    "question": "How close must an invisible creature be for a kuo-toa to sense its presence?"
+  },
+  {
+    "book": 0,
+    "start": 63526,
+    "length": 110,
+    "offset": 63592,
+    "answer": "5d8",
+    "question": "Which dice determine the extra radiant damage when a planetar hits with a weapon?"
+  },
+  {
+    "book": 0,
+    "start": 871723,
+    "length": 114,
+    "offset": 871786,
+    "answer": "1d6",
+    "question": "Which die determines the extra fire damage on a hit with a metal melee weapon wielded by a salamander?"
+  },
+  {
+    "book": 0,
+    "start": 471526,
+    "length": 161,
+    "offset": 471606,
+    "answer": "60 feet",
+    "question": "How far away can a flumph perceive the content of telepathic communication?"
+  },
+  {
+    "book": 1,
+    "start": 527920,
+    "length": 57,
+    "offset": 527941,
+    "answer": "100 gp",
+    "question": "What is the price of a vial of basic poison?"
+  },
+  {
+    "book": 1,
+    "start": 525021,
+    "length": 59,
+    "offset": 525060,
+    "answer": "1d4",
+    "question": "Which die do I roll for a light hammer's bludgeoning damage?"
+  },
+  {
+    "book": 1,
+    "start": 259135,
+    "length": 177,
+    "offset": 259159,
+    "answer": "30 minutes",
+    "question": "How long must I spend meditating during a rest to regain my ki points?"
+  },
+  {
+    "book": 1,
+    "start": 887399,
+    "length": 95,
+    "offset": 887423,
+    "answer": "10 minutes",
+    "question": "How long does it take the strands to regrow if burned or torn away during guards and wards?"
+  },
+  {
+    "book": 1,
+    "start": 526547,
+    "length": 72,
+    "offset": 526602,
+    "answer": "1d6",
+    "question": "What piercing damage die does a hand crossbow use?"
+  },
+  {
+    "book": 1,
+    "start": 883133,
+    "length": 102,
+    "offset": 883199,
+    "answer": "24 hours",
+    "question": "How long after casting the spell do uneaten berries lose their potency?"
+  },
+  {
+    "book": 1,
+    "start": 536175,
+    "length": 94,
+    "offset": 536261,
+    "answer": "30 feet",
+    "question": "What is the radius of bright light from a hooded lantern?"
+  },
+  {
+    "book": 1,
+    "start": 716388,
+    "length": 168,
+    "offset": 716465,
+    "answer": "5 feet",
+    "question": "How close does a hostile creature that can see me and isn't incapacitated have to be to impose disadvantage on my ranged attack roll?"
+  },
+  {
+    "book": 2,
+    "start": 425499,
+    "length": 100,
+    "offset": 425549,
+    "answer": "1d4 + 1",
+    "question": "What do I roll to determine how many guards corner the adventurers in Guard Harassment?"
+  },
+  {
+    "book": 2,
+    "start": 430019,
+    "length": 176,
+    "offset": 430058,
+    "answer": "8 hours",
+    "question": "How many hours per day can characters row a boat without risking exhaustion?"
+  },
+  {
+    "book": 2,
+    "start": 434732,
+    "length": 49,
+    "offset": 434768,
+    "answer": "2 gp",
+    "question": "How much does a small private cabin usually cost per day?"
+  },
+  {
+    "book": 2,
+    "start": 717372,
+    "length": 121,
+    "offset": 717431,
+    "answer": "5 feet",
+    "question": "How close to the balor must a creature be to take fire damage from its aura at the start of the balor's turn?"
+  },
+  {
+    "book": 2,
+    "start": 410545,
+    "length": 95,
+    "offset": 410587,
+    "answer": "1d4+1",
+    "question": "How far does a creature sink into quicksand when it first enters the area, in dice and modifiers?"
+  },
+  {
+    "book": 2,
+    "start": 360060,
+    "length": 108,
+    "offset": 360096,
+    "answer": "1d4",
+    "question": "Which die determines the loyalty increase when party members help an NPC achieve a goal tied to its bond?"
+  },
+  {
+    "book": 2,
+    "start": 194858,
+    "length": 148,
+    "offset": 194977,
+    "answer": "30 feet",
+    "question": "How far into the other plane can Ethereal denizens see?"
+  },
+  {
+    "book": 2,
+    "start": 485309,
+    "length": 113,
+    "offset": 485382,
+    "answer": "1d6",
+    "question": "On a scroll mishap roll of 1, which die determines the force damage per spell level to the caster?"
+  },
+  {
+    "book": 3,
+    "start": 1121553,
+    "length": 90,
+    "offset": 1121620,
+    "answer": "11d8 + 44",
+    "question": "What is the hit point formula for a flesh golem?"
+  },
+  {
+    "book": 3,
+    "start": 502685,
+    "length": 103,
+    "offset": 502768,
+    "answer": "10 feet",
+    "question": "What is the maximum diameter of a glyph placed on a surface?"
+  },
+  {
+    "book": 3,
+    "start": 731137,
+    "length": 79,
+    "offset": 731202,
+    "answer": "3d4",
+    "question": "What dice determine how many dry beans are inside a Bag of Beans?"
+  },
+  {
+    "book": 3,
+    "start": 745348,
+    "length": 119,
+    "offset": 745453,
+    "answer": "1 mile",
+    "question": "How far away can the broom be and still come back when I speak the command word?"
+  },
+  {
+    "book": 3,
+    "start": 1209716,
+    "length": 94,
+    "offset": 1209768,
+    "answer": "120 feet",
+    "question": "At what maximum distance can a sahuagin magically command a shark?"
+  },
+  {
+    "book": 3,
+    "start": 299844,
+    "length": 77,
+    "offset": 299909,
+    "answer": "5 feet",
+    "question": "In the squeezing example, how wide is the passage a Large creature can squeeze through?"
+  },
+  {
+    "book": 3,
+    "start": 963149,
+    "length": 160,
+    "offset": 963251,
+    "answer": "24 hours",
+    "question": "After a successful saving throw, how long is a creature immune to the cloaker's moan?"
+  },
+  {
+    "book": 3,
+    "start": 946913,
+    "length": 132,
+    "offset": 947002,
+    "answer": "120 feet",
+    "question": "How far can the solar magically teleport with its equipment to an unoccupied space it can see?"
+  }
+]

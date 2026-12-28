@@ -86,3 +86,26 @@ def test_relaxed_scope(tmp_path):
     assert not search(conn, "dnd5e", "crimson", relaxed=True)
     assert not search(conn, "dnd5e", query + " inventedxyz", relaxed=True)
     conn.close()
+
+
+@pytest.mark.parametrize("stem", [False, True])
+def test_next_exclusion(tmp_path, stem):
+    from keith_llm.quantities import sentences
+    from keith_llm.retrieval import chunks
+    from keith_llm.source_choice import campaign_books, resolve
+
+    docs = setup_pool(tmp_path)
+    docs[1]["source"] = "DND Next Final Playtest/Bestiary.pdf.txt"
+    raw = "".join(json.dumps(d) + "\n" for d in docs).encode()
+    (tmp_path / "train.jsonl").write_bytes(raw)
+    manifest = tmp_path / "manifest.json"
+    meta = json.loads(manifest.read_text())
+    meta["files"]["train"] = hashlib.sha256(raw).hexdigest()
+    manifest.write_text(json.dumps(meta))
+    path = tmp_path / "db"
+    build(tmp_path, path, splitter=sentences if stem else chunks, stem=stem)
+    db = connect(path, tmp_path)
+    assert db.execute("SELECT doc FROM passages").fetchall() == [(docs[0]["id"],)]
+    assert resolve(db, "dnd_4e", docs[1]["id"]) == {"answer": UNKNOWN}
+    assert not campaign_books(db, "dnd_4e", ["Bestiary"])
+    db.close()

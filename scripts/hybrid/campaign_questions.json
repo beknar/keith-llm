@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 860606,
+    "length": 91,
+    "offset": 860684,
+    "answer": "5 feet",
+    "question": "How close must a visible nonmagical ferrous metal object be for a rust monster to corrode it?"
+  },
+  {
+    "book": 0,
+    "start": 673328,
+    "length": 115,
+    "offset": 673386,
+    "answer": "30 feet",
+    "question": "What is the range at which a kuo-toa senses invisible creatures or those on the Ethereal Plane?"
+  },
+  {
+    "book": 0,
+    "start": 768826,
+    "length": 66,
+    "offset": 768866,
+    "answer": "1 hour",
+    "question": "How long can a myconid spend in direct sunlight before exceeding the fatal limit?"
+  },
+  {
+    "book": 0,
+    "start": 1036448,
+    "length": 129,
+    "offset": 1036535,
+    "answer": "40 feet",
+    "question": "How far can the dog magically teleport with its equipment to an unoccupied space it can see?"
+  },
+  {
+    "book": 0,
+    "start": 50162,
+    "length": 142,
+    "offset": 50247,
+    "answer": "5 feet",
+    "question": "Within what distance does hitting an aboleth with a melee attack require a Constitution saving throw?"
+  },
+  {
+    "book": 0,
+    "start": 146432,
+    "length": 93,
+    "offset": 146511,
+    "answer": "97",
+    "question": "How many hit points does a couatl have?"
+  },
+  {
+    "book": 0,
+    "start": 511027,
+    "length": 70,
+    "offset": 511074,
+    "answer": "11",
+    "question": "What is the armor class of a ghost?"
+  },
+  {
+    "book": 0,
+    "start": 844199,
+    "length": 91,
+    "offset": 844276,
+    "answer": "110",
+    "question": "How many hit points does a rakshasa have?"
+  },
+  {
+    "book": 1,
+    "start": 808328,
+    "length": 69,
+    "offset": 808388,
+    "answer": "24 hours",
+    "question": "How long before the bland but nourishing food created with water spoils if uneaten?"
+  },
+  {
+    "book": 1,
+    "start": 1121767,
+    "length": 96,
+    "offset": 1121855,
+    "answer": "25 feet",
+    "question": "How far can a lion long jump after a 10-foot running start?"
+  },
+  {
+    "book": 1,
+    "start": 185348,
+    "length": 89,
+    "offset": 185392,
+    "answer": "30 feet",
+    "question": "How far away can an undead creature that sees or hears you be and still have to save against Turn Undead?"
+  },
+  {
+    "book": 1,
+    "start": 798079,
+    "length": 85,
+    "offset": 798102,
+    "answer": "6d6",
+    "question": "What psychic damage do you take on the failed save that leaves you insane until a long rest?"
+  },
+  {
+    "book": 1,
+    "start": 822706,
+    "length": 113,
+    "offset": 822804,
+    "answer": "30 feet",
+    "question": "What is the range for searching for thoughts as an action during the spell?"
+  },
+  {
+    "book": 1,
+    "start": 403771,
+    "length": 119,
+    "offset": 403782,
+    "answer": "8 hours",
+    "question": "How much study time lets you exchange one or both chosen spells for others of the same levels?"
+  },
+  {
+    "book": 1,
+    "start": 946206,
+    "length": 109,
+    "offset": 946291,
+    "answer": "60 feet",
+    "question": "How far can you move the beam in any direction as an action after casting the spell?"
+  },
+  {
+    "book": 1,
+    "start": 360450,
+    "length": 87,
+    "offset": 360494,
+    "answer": "20 feet",
+    "question": "How far can you teleport on each turn as a bonus action during the next minute?"
+  },
+  {
+    "book": 2,
+    "start": 520446,
+    "length": 68,
+    "offset": 520503,
+    "answer": "1d12",
+    "question": "Which die determines how many hours the item charms its wielder on a failed save?"
+  },
+  {
+    "book": 2,
+    "start": 186289,
+    "length": 131,
+    "offset": 186330,
+    "answer": "250 gp",
+    "question": "What is the minimum cost of crafting the fork with the correct specifications?"
+  },
+  {
+    "book": 2,
+    "start": 586831,
+    "length": 96,
+    "offset": 586918,
+    "answer": "300 feet",
+    "question": "What flying speed does a character gain under the wind walk spell?"
+  },
+  {
+    "book": 2,
+    "start": 194229,
+    "length": 127,
+    "offset": 194348,
+    "answer": "30 feet",
+    "question": "What is the visibility limit in the swirling mist and fog of the Deep Ethereal?"
+  },
+  {
+    "book": 2,
+    "start": 644439,
+    "length": 132,
+    "offset": 644511,
+    "answer": "1d6",
+    "question": "Which die determines the minutes spent harvesting poison before the Nature check?"
+  },
+  {
+    "book": 2,
+    "start": 343297,
+    "length": 99,
+    "offset": 343351,
+    "answer": "1 hour",
+    "question": "How long does invisibility last after ingesting the berry if the creature neither attacks nor casts a spell?"
+  },
+  {
+    "book": 2,
+    "start": 197293,
+    "length": 130,
+    "offset": 197366,
+    "answer": "1d4",
+    "question": "Which die sets the rounds of warning from a deep hum in ethereal matter for travelers with passive Perception of 15 or more?"
+  },
+  {
+    "book": 2,
+    "start": 677116,
+    "length": 82,
+    "offset": 677184,
+    "answer": "120 feet",
+    "question": "How far can a character propel a grenade with a grenade launcher?"
+  },
+  {
+    "book": 3,
+    "start": 395259,
+    "length": 68,
+    "offset": 395306,
+    "answer": "1 action",
+    "question": "What is the casting time of Blink?"
+  },
+  {
+    "book": 3,
+    "start": 526178,
+    "length": 72,
+    "offset": 526241,
+    "answer": "300 feet",
+    "question": "What is the range of Ice Storm?"
+  },
+  {
+    "book": 3,
+    "start": 566192,
+    "length": 77,
+    "offset": 566242,
+    "answer": "1 bonus action",
+    "question": "How much casting time does Misty Step require?"
+  },
+  {
+    "book": 3,
+    "start": 662161,
+    "length": 75,
+    "offset": 662227,
+    "answer": "120 feet",
+    "question": "What is the range of Wall of Fire?"
+  },
+  {
+    "book": 3,
+    "start": 952665,
+    "length": 94,
+    "offset": 952746,
+    "answer": "52",
+    "question": "How many hit points does a basilisk have?"
+  },
+  {
+    "book": 3,
+    "start": 1300019,
+    "length": 77,
+    "offset": 1300069,
+    "answer": "13",
+    "question": "What armor class does a giant eagle have?"
+  },
+  {
+    "book": 3,
+    "start": 1197909,
+    "length": 127,
+    "offset": 1198022,
+    "answer": "59",
+    "question": "What is the HP total of an owlbear?"
+  },
+  {
+    "book": 3,
+    "start": 1165640,
+    "length": 97,
+    "offset": 1165727,
+    "answer": "8d10 + 24",
+    "question": "What is the hit point formula for a manticore?"
+  }
+]

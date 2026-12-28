@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 860075,
+    "length": 91,
+    "offset": 860152,
+    "answer": "30 feet",
+    "question": "At what maximum distance can a rust monster pinpoint ferrous metal by scent?"
+  },
+  {
+    "book": 0,
+    "start": 75968,
+    "length": 109,
+    "offset": 76035,
+    "answer": "1d6",
+    "question": "What die determines an azer's extra fire damage on a hit with a metal melee weapon?"
+  },
+  {
+    "book": 0,
+    "start": 874599,
+    "length": 50,
+    "offset": 874640,
+    "answer": "1 minute",
+    "question": "How long is the creature charmed by the satyr?"
+  },
+  {
+    "book": 0,
+    "start": 158528,
+    "length": 120,
+    "offset": 158604,
+    "answer": "10 minutes",
+    "question": "How long can the darkness last if the darkmantle maintains concentration?"
+  },
+  {
+    "book": 0,
+    "start": 624561,
+    "length": 161,
+    "offset": 624596,
+    "answer": "5 feet",
+    "question": "Beyond what distance from the harpy can its charmed target Dash toward it by the most direct route?"
+  },
+  {
+    "book": 0,
+    "start": 1073520,
+    "length": 194,
+    "offset": 1073547,
+    "answer": "20 feet",
+    "question": "How far must a lion move straight toward a creature before a claw hit on the same turn can knock it prone?"
+  },
+  {
+    "book": 0,
+    "start": 209956,
+    "length": 118,
+    "offset": 210053,
+    "answer": "1 mile",
+    "question": "How far apart can a bonded quasit and its master be for the master to sense what the quasit senses?"
+  },
+  {
+    "book": 0,
+    "start": 566778,
+    "length": 147,
+    "offset": 566816,
+    "answer": "30 feet",
+    "question": "How close must a visible creature with Rampage be to the gnoll to use its reaction for a melee attack if it hears the gnoll?"
+  },
+  {
+    "book": 1,
+    "start": 524850,
+    "length": 72,
+    "offset": 524901,
+    "answer": "1d8",
+    "question": "What is the damage die for a greatclub's bludgeoning attack?"
+  },
+  {
+    "book": 1,
+    "start": 841128,
+    "length": 171,
+    "offset": 841164,
+    "answer": "5d6",
+    "question": "What damage dice apply on a failed save that knocks a creature prone and buries it in rubble requiring a DC 20 Athletics check to escape?"
+  },
+  {
+    "book": 1,
+    "start": 127376,
+    "length": 108,
+    "offset": 127406,
+    "answer": "60 feet",
+    "question": "How far can you see in dim light as if it were bright light when darkness also looks like dim light?"
+  },
+  {
+    "book": 1,
+    "start": 687105,
+    "length": 138,
+    "offset": 687162,
+    "answer": "2d4",
+    "question": "In the dagger critical hit example, what dice do you roll before adding the ability modifier?"
+  },
+  {
+    "book": 1,
+    "start": 190183,
+    "length": 193,
+    "offset": 190362,
+    "answer": "60 feet",
+    "question": "After a creature fails its save, how close must it be for you to read its surface thoughts and current emotions?"
+  },
+  {
+    "book": 1,
+    "start": 526620,
+    "length": 83,
+    "offset": 526678,
+    "answer": "50 gp",
+    "question": "How much does a heavy crossbow cost?"
+  },
+  {
+    "book": 1,
+    "start": 359565,
+    "length": 82,
+    "offset": 359584,
+    "answer": "60 feet",
+    "question": "How far can you teleport to an unoccupied space of your choice that you can see?"
+  },
+  {
+    "book": 1,
+    "start": 1026475,
+    "length": 135,
+    "offset": 1026554,
+    "answer": "30 feet",
+    "question": "How far from the glyph must the frightened target move on each turn if able?"
+  },
+  {
+    "book": 2,
+    "start": 183203,
+    "length": 148,
+    "offset": 183336,
+    "answer": "1d4 + 1",
+    "question": "Which dice expression gives the example of a portal's open duration measured in rounds?"
+  },
+  {
+    "book": 2,
+    "start": 690257,
+    "length": 73,
+    "offset": 690302,
+    "answer": "24 hours",
+    "question": "How often does the wound reduce your hit point maximum by one while it persists?"
+  },
+  {
+    "book": 2,
+    "start": 243111,
+    "length": 112,
+    "offset": 243173,
+    "answer": "10 feet",
+    "question": "How much radius must be added to the sphere to increase the DC by 5?"
+  },
+  {
+    "book": 2,
+    "start": 245590,
+    "length": 105,
+    "offset": 245645,
+    "answer": "1d4+2",
+    "question": "Which dice expression determines how many days a corrupted creature has to leave the plane before its alignment changes to chaotic evil?"
+  },
+  {
+    "book": 2,
+    "start": 404369,
+    "length": 132,
+    "offset": 404398,
+    "answer": "50 miles",
+    "question": "How many miles across is the example civilized province with one city and a few rural towns?"
+  },
+  {
+    "book": 2,
+    "start": 708394,
+    "length": 153,
+    "offset": 708528,
+    "answer": "5d8 + 5",
+    "question": "What hit point formula does the example give for a Medium monster with 5 Hit Dice and Constitution 13?"
+  },
+  {
+    "book": 2,
+    "start": 624222,
+    "length": 189,
+    "offset": 624370,
+    "answer": "5 feet",
+    "question": "How much movement does each diagonal square cost under the simple grid method described in the Diagonals optional rule?"
+  },
+  {
+    "book": 2,
+    "start": 610261,
+    "length": 104,
+    "offset": 610351,
+    "answer": "59 hit points",
+    "question": "In the encounter example with three ogres, how many hit points does each ogre have?"
+  },
+  {
+    "book": 3,
+    "start": 1254533,
+    "length": 91,
+    "offset": 1254601,
+    "answer": "9d10 + 36",
+    "question": "What dice and modifier determine an ogre zombie's hit points?"
+  },
+  {
+    "book": 3,
+    "start": 476618,
+    "length": 135,
+    "offset": 476693,
+    "answer": "100 feet",
+    "question": "At what maximum distance can I communicate telepathically with my familiar?"
+  },
+  {
+    "book": 3,
+    "start": 1098267,
+    "length": 123,
+    "offset": 1098290,
+    "answer": "5 hit points",
+    "question": "How many hit points does the AC 10 webbing with vulnerability to fire have?"
+  },
+  {
+    "book": 3,
+    "start": 753142,
+    "length": 84,
+    "offset": 753190,
+    "answer": "1d20",
+    "question": "What die determines the expended charges regained at dawn by the cube that starts with 36 charges?"
+  },
+  {
+    "book": 3,
+    "start": 731648,
+    "length": 160,
+    "offset": 731756,
+    "answer": "1 minute",
+    "question": "How long after watering a bean planted in dirt or sand does it produce an effect?"
+  },
+  {
+    "book": 3,
+    "start": 440055,
+    "length": 87,
+    "offset": 440138,
+    "answer": "1d6",
+    "question": "By what die does the damage increase if the bead hasn't detonated by the end of your turn?"
+  },
+  {
+    "book": 3,
+    "start": 901848,
+    "length": 103,
+    "offset": 901918,
+    "answer": "30 feet",
+    "question": "How far per round do you descend if you are flying when the duration expires?"
+  },
+  {
+    "book": 3,
+    "start": 209250,
+    "length": 125,
+    "offset": 209276,
+    "answer": "2 rounds",
+    "question": "For how many rounds does the lit oil burn and deal fire damage to creatures entering the area?"
+  }
+]

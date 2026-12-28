@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 388467,
+    "length": 87,
+    "offset": 388496,
+    "answer": "1 mile",
+    "question": "How far from the dragon's lair can intelligent creatures be prone to fits of giggling?"
+  },
+  {
+    "book": 0,
+    "start": 790408,
+    "length": 83,
+    "offset": 790446,
+    "answer": "8 feet",
+    "question": "How tall is an adult half-ogre or ogrillon?"
+  },
+  {
+    "book": 0,
+    "start": 616185,
+    "length": 74,
+    "offset": 616244,
+    "answer": "30 feet",
+    "question": "How close must a frightened creature be for the hag to target it if she can see it?"
+  },
+  {
+    "book": 0,
+    "start": 949710,
+    "length": 60,
+    "offset": 949763,
+    "answer": "5 feet",
+    "question": "What speed does a severed leg that can no longer attack have?"
+  },
+  {
+    "book": 0,
+    "start": 971109,
+    "length": 87,
+    "offset": 971137,
+    "answer": "2d4",
+    "question": "What dice determine the number of bat or rat swarms the vampire calls while the sun is down?"
+  },
+  {
+    "book": 0,
+    "start": 65572,
+    "length": 107,
+    "offset": 65635,
+    "answer": "6d8",
+    "question": "How much extra radiant damage does a solar deal when it hits with any weapon?"
+  },
+  {
+    "book": 0,
+    "start": 728926,
+    "length": 68,
+    "offset": 728981,
+    "answer": "5 feet",
+    "question": "What is the range of a mephit's attack that belches viscid mud onto a creature?"
+  },
+  {
+    "book": 0,
+    "start": 164079,
+    "length": 80,
+    "offset": 164145,
+    "answer": "10 feet",
+    "question": "How far away can the demilich target up to three creatures it sees?"
+  },
+  {
+    "book": 1,
+    "start": 696401,
+    "length": 86,
+    "offset": 696452,
+    "answer": "15 feet",
+    "question": "If my speed is 30 feet, how much movement must I spend to mount a horse?"
+  },
+  {
+    "book": 1,
+    "start": 361090,
+    "length": 69,
+    "offset": 361150,
+    "answer": "5d6",
+    "question": "What dice determine the number of days of immunity to alcohol intoxication?"
+  },
+  {
+    "book": 1,
+    "start": 779731,
+    "length": 118,
+    "offset": 779747,
+    "answer": "4d4",
+    "question": "What slashing damage does a creature take on entering the spell's area for the first time on a turn or starting its turn there?"
+  },
+  {
+    "book": 1,
+    "start": 655704,
+    "length": 53,
+    "offset": 655727,
+    "answer": "250 days",
+    "question": "How many days does the training that costs one gold piece per day last?"
+  },
+  {
+    "book": 1,
+    "start": 361160,
+    "length": 51,
+    "offset": 361202,
+    "answer": "24 hours",
+    "question": "How long until your hair grows back after it falls out?"
+  },
+  {
+    "book": 1,
+    "start": 814380,
+    "length": 120,
+    "offset": 814402,
+    "answer": "20 feet",
+    "question": "What is the maximum distance allowed between a light and another light created by the same spell?"
+  },
+  {
+    "book": 1,
+    "start": 362170,
+    "length": 100,
+    "offset": 362235,
+    "answer": "10 feet",
+    "question": "Within what distance do illusory butterflies and flower petals flutter around you for the next minute?"
+  },
+  {
+    "book": 1,
+    "start": 283009,
+    "length": 140,
+    "offset": 283104,
+    "answer": "60 feet",
+    "question": "How far away can you locate a celestial, fiend, or undead that isn't behind total cover until the end of your next turn?"
+  },
+  {
+    "book": 2,
+    "start": 486016,
+    "length": 92,
+    "offset": 486095,
+    "answer": "1d10",
+    "question": "Which die determines the minutes that smoke might billow from a fireball caster's ears?"
+  },
+  {
+    "book": 2,
+    "start": 342926,
+    "length": 101,
+    "offset": 343015,
+    "answer": "1d4",
+    "question": "Which die determines how many minutes pass before the monsters arrive following a monster encounter result?"
+  },
+  {
+    "book": 2,
+    "start": 41948,
+    "length": 113,
+    "offset": 42054,
+    "answer": "1 mile",
+    "question": "How many miles does each hex represent on a province scale map?"
+  },
+  {
+    "book": 2,
+    "start": 690426,
+    "length": 106,
+    "offset": 690523,
+    "answer": "24 hours",
+    "question": "How often can someone tending the wound make the DC 15 Wisdom (Medicine) check?"
+  },
+  {
+    "book": 2,
+    "start": 408670,
+    "length": 143,
+    "offset": 408740,
+    "answer": "2 hours",
+    "question": "How many hours of travel does each hour of traveling at high altitude count as?"
+  },
+  {
+    "book": 2,
+    "start": 360533,
+    "length": 138,
+    "offset": 360567,
+    "answer": "2d4",
+    "question": "What dice do you roll to reduce an NPC's loyalty score after purely selfish abuse by other party members?"
+  },
+  {
+    "book": 2,
+    "start": 676309,
+    "length": 108,
+    "offset": 676404,
+    "answer": "60 feet",
+    "question": "How far can a creature throw a stick of dynamite after lighting it as an action?"
+  },
+  {
+    "book": 2,
+    "start": 243619,
+    "length": 105,
+    "offset": 243716,
+    "answer": "10 feet",
+    "question": "What is the maximum conversation distance when yelling is the only way to communicate?"
+  },
+  {
+    "book": 3,
+    "start": 1225372,
+    "length": 133,
+    "offset": 1225462,
+    "answer": "120 feet",
+    "question": "How far can the sphinx magically teleport with its equipment to an unoccupied space it can see?"
+  },
+  {
+    "book": 3,
+    "start": 1103014,
+    "length": 117,
+    "offset": 1103054,
+    "answer": "60 feet",
+    "question": "How far can the djinni move its whirlwind as an action with restrained creatures inside?"
+  },
+  {
+    "book": 3,
+    "start": 829372,
+    "length": 125,
+    "offset": 829445,
+    "answer": "10 minutes",
+    "question": "How long can a breathing creature survive in a closed portable hole before it starts suffocating?"
+  },
+  {
+    "book": 3,
+    "start": 1099832,
+    "length": 120,
+    "offset": 1099914,
+    "answer": "1d4",
+    "question": "Which die determines how many extra turns the shrieker keeps shrieking after the disturbance moves out of range?"
+  },
+  {
+    "book": 3,
+    "start": 959008,
+    "offset": 959090,
+    "answer": "114",
+    "length": 98,
+    "question": "How many hit points does a chimera have?"
+  },
+  {
+    "book": 3,
+    "start": 1126496,
+    "offset": 1126544,
+    "answer": "19",
+    "length": 94,
+    "question": "What is a gorgon's armor class?"
+  },
+  {
+    "book": 3,
+    "start": 1098391,
+    "offset": 1098469,
+    "answer": "10d10 + 30",
+    "length": 89,
+    "question": "What is the hit point formula for an ettin?"
+  },
+  {
+    "book": 3,
+    "start": 540344,
+    "offset": 540396,
+    "answer": "1 action",
+    "length": 91,
+    "question": "What is the casting time of Lightning Bolt?"
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 1053485,
+    "length": 90,
+    "offset": 1053567,
+    "answer": "10 feet",
+    "question": "How far does the beetle's dim light extend beyond its bright light?"
+  },
+  {
+    "book": 0,
+    "start": 1043021,
+    "length": 163,
+    "offset": 1043128,
+    "answer": "5 feet",
+    "question": "How close must a wolf's ally be to the target to grant advantage on the attack roll if the ally isn't incapacitated?"
+  },
+  {
+    "book": 0,
+    "start": 321392,
+    "length": 198,
+    "offset": 321502,
+    "answer": "1d10",
+    "question": "After the dragon dies, which die determines how many days it takes the thickets to lose their thorns and become normal difficult terrain?"
+  },
+  {
+    "book": 0,
+    "start": 971362,
+    "length": 108,
+    "offset": 971384,
+    "answer": "1 hour",
+    "question": "How long do the beasts remain if the vampire stays alive and doesn't dismiss them?"
+  },
+  {
+    "book": 0,
+    "start": 121672,
+    "length": 164,
+    "offset": 121702,
+    "answer": "15 feet",
+    "question": "How far must a bulette jump as part of its movement before using its action to land in a space occupied by other creatures?"
+  },
+  {
+    "book": 0,
+    "start": 682280,
+    "length": 127,
+    "offset": 682341,
+    "answer": "1d10",
+    "question": "Which die determines how many days a destroyed lich with a phylactery takes to gain a new body?"
+  },
+  {
+    "book": 0,
+    "start": 614018,
+    "length": 96,
+    "offset": 614044,
+    "answer": "7 days",
+    "question": "How long does crafting a soul bag take in addition to the humanoid sacrifice?"
+  },
+  {
+    "book": 0,
+    "start": 981207,
+    "length": 132,
+    "offset": 981285,
+    "answer": "5 feet",
+    "question": "How close must a living creature at zero hit points be for a will-o'-wisp that sees it to target it as a bonus action?"
+  },
+  {
+    "book": 1,
+    "start": 525747,
+    "length": 58,
+    "offset": 525781,
+    "answer": "30 gp",
+    "question": "How much does a greataxe cost?"
+  },
+  {
+    "book": 1,
+    "start": 528284,
+    "length": 52,
+    "offset": 528298,
+    "answer": "50 feet",
+    "question": "What length of hempen rope is listed for one gold piece?"
+  },
+  {
+    "book": 1,
+    "start": 828377,
+    "length": 144,
+    "offset": 828402,
+    "answer": "3d6",
+    "question": "What psychic damage dice apply on the failed save that forces the target to use its reaction to move away?"
+  },
+  {
+    "book": 1,
+    "start": 1007746,
+    "length": 150,
+    "offset": 1007763,
+    "answer": "20 feet",
+    "question": "How far from the chosen point can creatures be affected in ascending order of their current hit points?"
+  },
+  {
+    "book": 1,
+    "start": 272987,
+    "length": 125,
+    "offset": 273097,
+    "answer": "120 feet",
+    "question": "When spending one ki point to choose an area of ice or water, how far away can that area be?"
+  },
+  {
+    "book": 1,
+    "start": 204629,
+    "length": 211,
+    "offset": 204831,
+    "answer": "120 feet",
+    "question": "When you move your Invoke Duplicity duplicates as a bonus action, what is their maximum range?"
+  },
+  {
+    "book": 1,
+    "start": 920994,
+    "length": 197,
+    "offset": 921169,
+    "answer": "30 feet",
+    "question": "How close must you have seen a creature of a particular kind at least once to locate the nearest one?"
+  },
+  {
+    "book": 1,
+    "start": 823926,
+    "length": 174,
+    "offset": 824046,
+    "answer": "4d6",
+    "question": "What force damage dice apply to each traveler when an occupied destination causes teleportation to fail?"
+  },
+  {
+    "book": 2,
+    "start": 676155,
+    "length": 152,
+    "offset": 676299,
+    "answer": "30 feet",
+    "question": "How far beyond the bright light does the dim light extend when an ounce of gunpowder flares?"
+  },
+  {
+    "book": 2,
+    "start": 191138,
+    "length": 108,
+    "offset": 191221,
+    "answer": "1d4",
+    "question": "Which die do I roll before multiplying by 10 to find the hours of travel to the correct color pool?"
+  },
+  {
+    "book": 2,
+    "start": 435166,
+    "length": 167,
+    "offset": 435303,
+    "answer": "20 gp",
+    "question": "How much do materials and labor cost to repair 1 hit point of damage to a berthed ship?"
+  },
+  {
+    "book": 2,
+    "start": 613202,
+    "length": 137,
+    "offset": 613315,
+    "answer": "1d6 + 5",
+    "question": "In the goblin example, what is the slashing damage expression on a critical hit?"
+  },
+  {
+    "book": 2,
+    "start": 725979,
+    "length": 152,
+    "offset": 726053,
+    "answer": "1 round",
+    "question": "For how many rounds does the magmin's Death Burst increase effective damage output?"
+  },
+  {
+    "book": 2,
+    "start": 646397,
+    "length": 124,
+    "offset": 646505,
+    "answer": "1d10",
+    "question": "Which die determines the hours of long-term madness before multiplying by 10?"
+  },
+  {
+    "book": 2,
+    "start": 411557,
+    "length": 218,
+    "offset": 411715,
+    "answer": "1d10",
+    "question": "What slashing damage die applies on a failed Dexterity save when a creature first touches razorvine on a turn?"
+  },
+  {
+    "book": 2,
+    "start": 672401,
+    "length": 84,
+    "offset": 672478,
+    "answer": "1 hour",
+    "question": "How long is a long rest under Epic Heroism?"
+  },
+  {
+    "book": 3,
+    "start": 895372,
+    "length": 231,
+    "offset": 895534,
+    "answer": "30 feet",
+    "question": "When you spend a charge of the Wand of Secrets, how close must a secret door or trap be for the wand to point to it?"
+  },
+  {
+    "book": 3,
+    "start": 1291185,
+    "length": 87,
+    "offset": 1291250,
+    "answer": "3d10 + 3",
+    "question": "What is the hit point formula for a draft horse?"
+  },
+  {
+    "book": 3,
+    "start": 954905,
+    "length": 75,
+    "offset": 954968,
+    "answer": "5 feet",
+    "question": "How wide is the line of lightning exhaled by the behir?"
+  },
+  {
+    "book": 3,
+    "start": 1343961,
+    "length": 97,
+    "offset": 1344027,
+    "answer": "30 feet",
+    "question": "What flying speed does a swarm of wasps have?"
+  },
+  {
+    "book": 3,
+    "start": 479152,
+    "length": 85,
+    "offset": 479179,
+    "answer": "1 mile",
+    "question": "How far away can your steed be for you to communicate with it telepathically?"
+  },
+  {
+    "book": 3,
+    "start": 281696,
+    "length": 172,
+    "offset": 281810,
+    "answer": "1 hit point",
+    "question": "What is the minimum number of hit points a character needs at the start of a long rest to gain its benefits?"
+  },
+  {
+    "book": 3,
+    "start": 1292964,
+    "length": 153,
+    "offset": 1293105,
+    "answer": "2d6",
+    "question": "What dice determine the extra damage if an elk moves at least 20 feet straight toward a target and hits it with a ram on the same turn?"
+  },
+  {
+    "book": 3,
+    "start": 771158,
+    "length": 91,
+    "offset": 771225,
+    "answer": "1d6 + 4",
+    "question": "What dice expression determines how many pinches are in a packet of Dust of Dryness?"
+  }
+]

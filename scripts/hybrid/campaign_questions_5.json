@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 265059,
+    "length": 91,
+    "offset": 265136,
+    "answer": "60 feet",
+    "question": "How far away can a doppelganger magically read a creature's surface thoughts?"
+  },
+  {
+    "book": 0,
+    "start": 1073348,
+    "length": 163,
+    "offset": 1073455,
+    "answer": "5 feet",
+    "question": "How near to the target must a lion's ally be to give the lion advantage on the attack if the ally isn't incapacitated?"
+  },
+  {
+    "book": 0,
+    "start": 465568,
+    "length": 78,
+    "offset": 465633,
+    "answer": "5 feet",
+    "question": "Within what distance can the dragon target a creature with a puff of euphoria gas?"
+  },
+  {
+    "book": 0,
+    "start": 774153,
+    "length": 73,
+    "offset": 774213,
+    "answer": "5 feet",
+    "question": "How close must a visible creature be for a myconid to eject spores at it?"
+  },
+  {
+    "book": 0,
+    "start": 197329,
+    "length": 132,
+    "offset": 197418,
+    "answer": "120 feet",
+    "question": "What is the maximum distance a balor can teleport to a visible unoccupied space with its equipment?"
+  },
+  {
+    "book": 0,
+    "start": 247625,
+    "length": 99,
+    "offset": 247710,
+    "answer": "60 feet",
+    "question": "How far away can a devil form an opaque wall of ice on a visible solid surface?"
+  },
+  {
+    "book": 0,
+    "start": 320639,
+    "length": 176,
+    "offset": 320679,
+    "answer": "30 hit points",
+    "question": "How many hit points does each 10-foot cube of thickets have?"
+  },
+  {
+    "book": 0,
+    "start": 205005,
+    "length": 161,
+    "offset": 205046,
+    "answer": "10 feet",
+    "question": "How near to the hezrou must a creature start its turn to risk being poisoned on a failed Constitution save?"
+  },
+  {
+    "book": 1,
+    "start": 1036961,
+    "length": 52,
+    "offset": 1037004,
+    "answer": "1 minute",
+    "question": "How long do the harmless tremors you cause in the ground last?"
+  },
+  {
+    "book": 1,
+    "start": 528425,
+    "length": 48,
+    "offset": 528463,
+    "answer": "25 gp",
+    "question": "What is the cost of a component pouch in gold pieces?"
+  },
+  {
+    "book": 1,
+    "start": 525667,
+    "length": 48,
+    "offset": 525695,
+    "answer": "1d8",
+    "question": "What is the bludgeoning damage die for a flail?"
+  },
+  {
+    "book": 1,
+    "start": 526012,
+    "length": 48,
+    "offset": 526039,
+    "answer": "2d6",
+    "question": "What bludgeoning damage does a maul deal?"
+  },
+  {
+    "book": 1,
+    "start": 319060,
+    "length": 138,
+    "offset": 319143,
+    "answer": "5 feet",
+    "question": "How far away can creatures be when you use an action to make a melee attack with a separate roll for each target?"
+  },
+  {
+    "book": 1,
+    "start": 802589,
+    "length": 84,
+    "offset": 802665,
+    "answer": "20 feet",
+    "question": "By how much can you raise the water level of all standing water in the area?"
+  },
+  {
+    "book": 1,
+    "start": 1046294,
+    "length": 123,
+    "offset": 1046395,
+    "answer": "50 feet",
+    "question": "How far does the wall move away from you with the creatures in it at the start of each turn after it appears?"
+  },
+  {
+    "book": 1,
+    "start": 297972,
+    "length": 134,
+    "offset": 298043,
+    "answer": "30 feet",
+    "question": "Within what distance must a fey or fiend that hears you make a Wisdom save when you present your holy symbol?"
+  },
+  {
+    "book": 2,
+    "start": 411952,
+    "length": 86,
+    "offset": 411997,
+    "answer": "3d10",
+    "question": "Which dice do you roll before multiplying by 10 to determine the weight tolerance of a 10-foot square of thin ice?"
+  },
+  {
+    "book": 2,
+    "start": 343397,
+    "length": 52,
+    "offset": 343440,
+    "answer": "12 hours",
+    "question": "How long after being picked does a berry lose its magic?"
+  },
+  {
+    "book": 2,
+    "start": 360169,
+    "length": 171,
+    "offset": 360215,
+    "answer": "1d4",
+    "question": "Which die determines the increase to an NPC's loyalty score for particularly good treatment?"
+  },
+  {
+    "book": 2,
+    "start": 433844,
+    "length": 79,
+    "offset": 433910,
+    "answer": "2 gp",
+    "question": "What is the minimum daily cost for one skilled hireling?"
+  },
+  {
+    "book": 2,
+    "start": 68756,
+    "length": 175,
+    "offset": 68884,
+    "answer": "2 gp",
+    "question": "What is a taol worth in Waterdeep?"
+  },
+  {
+    "book": 2,
+    "start": 194172,
+    "length": 56,
+    "offset": 194220,
+    "answer": "60 feet",
+    "question": "What is the visibility limit in the Border Ethereal?"
+  },
+  {
+    "book": 2,
+    "start": 408814,
+    "length": 107,
+    "offset": 408887,
+    "answer": "30 days",
+    "question": "How many days at high altitude are needed at minimum for breathing creatures to become acclimated?"
+  },
+  {
+    "book": 2,
+    "start": 675517,
+    "length": 95,
+    "offset": 675599,
+    "answer": "60 feet",
+    "question": "How far can a character throw a bomb after lighting it as an action?"
+  },
+  {
+    "book": 3,
+    "start": 997025,
+    "length": 118,
+    "offset": 997134,
+    "answer": "24 hours",
+    "question": "How long does immunity to the pit fiend's Fear Aura last after a successful save?"
+  },
+  {
+    "book": 3,
+    "start": 491575,
+    "length": 168,
+    "offset": 491613,
+    "answer": "30 days",
+    "question": "For how many days must you cast forbiddance daily in the same location for it to last until dispelled?"
+  },
+  {
+    "book": 3,
+    "start": 1149179,
+    "length": 130,
+    "offset": 1149294,
+    "answer": "120 feet",
+    "question": "What is the range of each of the three lightning bolts a kraken creates against visible targets?"
+  },
+  {
+    "book": 3,
+    "start": 404728,
+    "length": 172,
+    "offset": 404810,
+    "answer": "120 days",
+    "question": "How long does a clone inside a sealed vessel take to grow to full size and maturity?"
+  },
+  {
+    "book": 3,
+    "start": 216999,
+    "length": 71,
+    "offset": 217059,
+    "answer": "50 gp",
+    "question": "What is the price of alchemist's supplies in the artisan's tools table?"
+  },
+  {
+    "book": 3,
+    "start": 972253,
+    "length": 114,
+    "offset": 972343,
+    "answer": "15d10 + 75",
+    "question": "What is the hit point formula for a glabrezu?"
+  },
+  {
+    "book": 3,
+    "start": 492234,
+    "length": 192,
+    "offset": 492278,
+    "answer": "10 feet",
+    "question": "What is the maximum length of each side of a box-shaped prison that prevents matter from passing through?"
+  },
+  {
+    "book": 3,
+    "start": 736959,
+    "length": 87,
+    "offset": 737038,
+    "answer": "20 feet",
+    "question": "How far can you throw the fuzzy object you pull from the bag as an action?"
+  }
+]

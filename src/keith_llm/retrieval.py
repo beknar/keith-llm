@@ -9,9 +9,10 @@ from itertools import combinations
 from pathlib import Path
 
 from keith_llm.constants import SYSTEMS
+from keith_llm.editions import excluded_from_lookup
 
 POOL = Path("data/fresh/instructions/sources")
-INDEX = Path("data/correction3/passages.sqlite")
+INDEX = Path("data/correction3/passages-v2.sqlite")
 UNKNOWN = "Insufficient evidence."
 IGNORE = set(
     "the and this with that which where what have from does when how for are was "
@@ -34,7 +35,7 @@ def chunks(text):
         start = end - 260
 
 
-def build(pool=POOL, path=INDEX):
+def build(pool=POOL, path=INDEX, *, splitter=chunks, stem=False):
     manifest = json.loads((pool / "manifest.json").read_text())
     if not manifest["artifacts"]["verified"]:
         raise ValueError("unverified source manifest")
@@ -46,12 +47,14 @@ def build(pool=POOL, path=INDEX):
     tmp.touch(exist_ok=False, mode=0o600)
     conn = sqlite3.connect(tmp)
     try:
-        conn.executescript("""
+        tokenizer = "porter unicode61" if stem else "unicode61"
+        conn.executescript(f"""
         PRAGMA journal_mode=OFF;
         PRAGMA synchronous=OFF;
         PRAGMA cache_size=-262144;
         CREATE TABLE docs(id TEXT PRIMARY KEY,source TEXT,system TEXT,grp TEXT);
-        CREATE VIRTUAL TABLE passages USING fts5(body,system,doc UNINDEXED,offset UNINDEXED);
+        CREATE VIRTUAL TABLE passages USING fts5(
+            body,system,doc UNINDEXED,offset UNINDEXED, tokenize='{tokenizer}');
         CREATE VIRTUAL TABLE terms USING fts5vocab(passages,'row');
         CREATE TABLE metadata(digest TEXT);
         """)
@@ -65,13 +68,15 @@ def build(pool=POOL, path=INDEX):
                     or hashlib.sha1(r["text"].encode()).hexdigest() != r["id"]
                 ):
                     raise ValueError("invalid training document")
+                if excluded_from_lookup(r):
+                    continue
                 conn.execute(
                     "INSERT INTO docs VALUES(?,?,?,?)",
                     (r["id"], r["source"], r["system"], r["source_group"]),
                 )
                 conn.executemany(
                     "INSERT INTO passages VALUES(?,?,?,?)",
-                    ((body, r["system"], r["id"], start) for start, body in chunks(r["text"])),
+                    ((body, r["system"], r["id"], start) for start, body in splitter(r["text"])),
                 )
                 count += 1
                 if i % 500 == 0:
@@ -192,6 +197,37 @@ def answer(hits, question, generate, *, masked=None):
     return dict(answer=UNKNOWN)
 
 
+def ranked_sentence(conn, system, query, source=None):
+    """Experimental sentence selection for quantity questions."""
+    import math
+
+    def terms(text):
+        return set(re.findall(r"[a-z0-9]{3,}", text.lower())) - IGNORE
+
+    candidates = search(conn, system, query, source, limit=20, relaxed=True)
+    if not candidates:
+        return []
+    weights = {}
+    for t in sorted(terms(query))[:48]:
+        row = conn.execute("SELECT doc FROM terms WHERE term=?", (t,)).fetchone()
+        if row:
+            weights[t] = max(1, math.log(1_000_000 / row[0]))
+
+    best = None
+    high = 0
+    for hit in candidates:
+        for m in re.finditer(r"\S.*?(?:[.!?](?=\s|$)|$)", hit["text"], re.S):
+            body = m.group()
+            shared = terms(body) & weights.keys()
+            if len(shared) < 3 or not re.search(r"\d", body):
+                continue
+            score = sum(weights[t] for t in sorted(shared))
+            if score >= 0.4 * sum(weights.values()) and score > high:
+                high = score
+                best = dict(hit, text=body, start=hit["start"] + m.start())
+    return [best] if best else []
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--build", action="store_true")
@@ -202,12 +238,19 @@ if __name__ == "__main__":
     parser.add_argument(
         "--cited", action="store_true", help="use the evidence-trained model format"
     )
+    parser.add_argument(
+        "--ranked-quantity",
+        action="store_true",
+        help="experimental single-sentence ranking for quantity questions",
+    )
     args = parser.parse_args()
     if args.build:
         build()
     elif args.system and args.question:
         db = connect()
-        hits = search(db, args.system, args.question, args.source)
+        lookup = ranked_sentence if args.ranked_quantity else search
+        hits = lookup(db, args.system, args.question, args.source)
+        db.close()
         if args.ckpt:
             from keith_llm.cli import _inference
             from keith_llm.sft.balanced import TOKENIZER

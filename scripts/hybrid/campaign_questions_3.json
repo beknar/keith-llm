@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 1020084,
+    "length": 136,
+    "offset": 1020178,
+    "answer": "60 feet",
+    "question": "How far can an arcanaloth magically teleport with the equipment it carries?"
+  },
+  {
+    "book": 0,
+    "start": 615294,
+    "length": 130,
+    "offset": 615335,
+    "answer": "30 feet",
+    "question": "How near to the hag must a humanoid start its turn to risk a Wisdom save when it sees her true form?"
+  },
+  {
+    "book": 0,
+    "start": 695942,
+    "length": 94,
+    "offset": 696029,
+    "answer": "1 hour",
+    "question": "How long can a lizardfolk remain in crocodile form after magically polymorphing?"
+  },
+  {
+    "book": 0,
+    "start": 858248,
+    "length": 78,
+    "offset": 858299,
+    "answer": "25 feet",
+    "question": "What is the maximum distance a roper can pull each grappled creature straight toward itself?"
+  },
+  {
+    "book": 0,
+    "start": 226597,
+    "length": 143,
+    "offset": 226652,
+    "answer": "60 feet",
+    "question": "How far from its summoner can a summoned devil appear in an unoccupied space?"
+  },
+  {
+    "book": 0,
+    "start": 49588,
+    "length": 111,
+    "offset": 49667,
+    "answer": "5 feet",
+    "question": "How close must an aarakocra be to an elemental to return with it to the Elemental Plane of Air?"
+  },
+  {
+    "book": 0,
+    "start": 156157,
+    "length": 88,
+    "offset": 156232,
+    "answer": "30 feet",
+    "question": "Beyond what distance does a cyclops have disadvantage on attack rolls against a target?"
+  },
+  {
+    "book": 0,
+    "start": 165053,
+    "length": 89,
+    "offset": 165074,
+    "answer": "30 feet",
+    "question": "How close must a creature be to the demilich to have to make the DC 15 Constitution save?"
+  },
+  {
+    "book": 1,
+    "start": 829909,
+    "length": 130,
+    "offset": 830012,
+    "answer": "1d4",
+    "question": "How much extra radiant damage do your weapon attacks deal on a hit while the prayer empowers you?"
+  },
+  {
+    "book": 1,
+    "start": 411109,
+    "length": 73,
+    "offset": 411168,
+    "answer": "60 feet",
+    "question": "What is the range for seeing into the Ethereal Plane with Ethereal Sight?"
+  },
+  {
+    "book": 1,
+    "start": 818480,
+    "length": 121,
+    "offset": 818553,
+    "answer": "30 feet",
+    "question": "How long is each dimension of the empty demiplane room made of wood or stone?"
+  },
+  {
+    "book": 1,
+    "start": 398931,
+    "length": 147,
+    "offset": 399038,
+    "answer": "10 gp",
+    "question": "What is the gold cost per spell level when copying a spell you already know in your own notation?"
+  },
+  {
+    "book": 1,
+    "start": 362831,
+    "length": 102,
+    "offset": 362860,
+    "answer": "30 feet",
+    "question": "How close to you must other creatures be to gain vulnerability to piercing damage for the next minute?"
+  },
+  {
+    "book": 1,
+    "start": 896940,
+    "length": 91,
+    "offset": 896993,
+    "answer": "2d8",
+    "question": "What fire damage does a creature in physical contact with the object take when you cast the spell?"
+  },
+  {
+    "book": 1,
+    "start": 196382,
+    "length": 100,
+    "offset": 196456,
+    "answer": "30 feet",
+    "question": "How far from you does presenting your holy symbol dispel magical darkness?"
+  },
+  {
+    "book": 1,
+    "start": 819896,
+    "length": 119,
+    "offset": 819951,
+    "answer": "30 feet",
+    "question": "Within what distance can you sense a magically consecrated or desecrated place or object?"
+  },
+  {
+    "book": 2,
+    "start": 197830,
+    "length": 209,
+    "offset": 198028,
+    "answer": "1d10",
+    "question": "Which die determines the hours of travel delay if at least half the group succeeds against an ether cyclone?"
+  },
+  {
+    "book": 2,
+    "start": 587206,
+    "length": 118,
+    "offset": 587279,
+    "answer": "100 feet",
+    "question": "What is the speed of the magical mount created by phantom steed?"
+  },
+  {
+    "book": 2,
+    "start": 44564,
+    "length": 92,
+    "offset": 44647,
+    "answer": "60 miles",
+    "question": "How many miles does one hex represent when mapping a whole continent?"
+  },
+  {
+    "book": 2,
+    "start": 501229,
+    "length": 131,
+    "offset": 501311,
+    "answer": "300 feet",
+    "question": "How far can the bearer make their voice carry clearly by using an action until the end of their next turn?"
+  },
+  {
+    "book": 2,
+    "start": 360403,
+    "length": 129,
+    "offset": 360528,
+    "answer": "1d4",
+    "question": "Which die determines the reduction in an NPC's loyalty when the party acts against that NPC's alignment or bond?"
+  },
+  {
+    "book": 2,
+    "start": 71903,
+    "length": 125,
+    "offset": 72013,
+    "answer": "3 gp",
+    "question": "How much is each polished slice of ivory in a Shaar ring worth?"
+  },
+  {
+    "book": 2,
+    "start": 433215,
+    "length": 109,
+    "offset": 433288,
+    "answer": "10 miles",
+    "question": "How far can a lookout in a crow's nest spot a ship or coastline under clear skies?"
+  },
+  {
+    "book": 2,
+    "start": 503691,
+    "length": 142,
+    "offset": 503802,
+    "answer": "10 hours",
+    "question": "How many hours does a bearer attuned to a slothful item need to finish a long rest?"
+  },
+  {
+    "book": 3,
+    "start": 209716,
+    "length": 68,
+    "offset": 209761,
+    "answer": "1 minute",
+    "question": "How long does the applied poison retain its potency before drying?"
+  },
+  {
+    "book": 3,
+    "start": 436657,
+    "length": 97,
+    "offset": 436719,
+    "answer": "60 feet",
+    "question": "How far can you move the lights to a new spot within range as a bonus action?"
+  },
+  {
+    "book": 3,
+    "start": 882427,
+    "length": 109,
+    "offset": 882528,
+    "answer": "15 feet",
+    "question": "How much additional distance does the dim light from the sword's luminous blade cover beyond its bright radius?"
+  },
+  {
+    "book": 3,
+    "start": 946046,
+    "length": 96,
+    "offset": 946129,
+    "answer": "5 feet",
+    "question": "Within what distance of the solar can its released greatsword hover in an unoccupied space?"
+  },
+  {
+    "book": 3,
+    "start": 955972,
+    "offset": 956034,
+    "answer": "16",
+    "length": 109,
+    "question": "What armor class does a bugbear have?"
+  },
+  {
+    "book": 3,
+    "start": 1138529,
+    "offset": 1138594,
+    "answer": "38",
+    "length": 77,
+    "question": "How many hit points does a harpy have?"
+  },
+  {
+    "book": 3,
+    "start": 1128624,
+    "offset": 1128691,
+    "answer": "7d10 + 21",
+    "length": 77,
+    "question": "What is the hit point formula for a griffon?"
+  },
+  {
+    "book": 3,
+    "start": 617398,
+    "offset": 617459,
+    "answer": "60 feet",
+    "length": 68,
+    "question": "What is the range of Shatter?"
+  }
+]

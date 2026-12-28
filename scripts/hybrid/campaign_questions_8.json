@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 109275,
+    "length": 85,
+    "offset": 109351,
+    "answer": "24 hours",
+    "question": "How long can a spectator sustain itself with the food and water it magically creates?"
+  },
+  {
+    "book": 0,
+    "start": 248183,
+    "length": 72,
+    "offset": 248202,
+    "answer": "1 minute",
+    "question": "How long does the wall last if the devil stays alive and isn't incapacitated?"
+  },
+  {
+    "book": 0,
+    "start": 295570,
+    "length": 69,
+    "offset": 295626,
+    "answer": "10 feet",
+    "question": "How wide is the dragon's 120-foot line of lightning?"
+  },
+  {
+    "book": 0,
+    "start": 1048540,
+    "length": 111,
+    "offset": 1048631,
+    "answer": "1 hit point",
+    "question": "If a boar takes 10 damage that would drop it to zero hit points, how many hit points does it have instead?"
+  },
+  {
+    "book": 0,
+    "start": 1025118,
+    "length": 111,
+    "offset": 1025220,
+    "answer": "24 hours",
+    "question": "After a successful saving throw, how long is the target immune to the ultroloth's gaze?"
+  },
+  {
+    "book": 0,
+    "start": 583117,
+    "length": 91,
+    "offset": 583151,
+    "answer": "40 hit points",
+    "question": "What is the highest hit point total at which taking damage can cause the golem to go berserk again?"
+  },
+  {
+    "book": 0,
+    "start": 512712,
+    "length": 108,
+    "offset": 512795,
+    "answer": "24 hours",
+    "question": "How soon after the aging effect occurs must greater restoration be used to reverse it?"
+  },
+  {
+    "book": 0,
+    "start": 1034284,
+    "length": 167,
+    "offset": 1034395,
+    "answer": "5 feet",
+    "question": "How close to the target must a baboon's ally be to grant the baboon advantage on its attack roll if the ally isn't incapacitated?"
+  },
+  {
+    "book": 1,
+    "start": 525081,
+    "length": 57,
+    "offset": 525118,
+    "answer": "1d6",
+    "question": "What bludgeoning damage die does a mace use?"
+  },
+  {
+    "book": 1,
+    "start": 1045271,
+    "length": 151,
+    "offset": 1045413,
+    "answer": "120 feet",
+    "question": "What range applies to truesight, noticing secret doors hidden by magic and seeing into the Ethereal Plane?"
+  },
+  {
+    "book": 1,
+    "start": 384120,
+    "length": 86,
+    "offset": 384192,
+    "answer": "30 feet",
+    "question": "How far away can a creature I can see be for me to communicate telepathically with it?"
+  },
+  {
+    "book": 1,
+    "start": 953473,
+    "length": 155,
+    "offset": 953540,
+    "answer": "30 days",
+    "question": "How many days in a row must I cast the same effect on the same creature or object for the illusion to last until dispelled?"
+  },
+  {
+    "book": 1,
+    "start": 201136,
+    "length": 133,
+    "offset": 201155,
+    "answer": "2d8",
+    "question": "What dice determine the damage on a failed saving throw when I can choose lightning or thunder damage?"
+  },
+  {
+    "book": 1,
+    "start": 525964,
+    "length": 47,
+    "offset": 525994,
+    "answer": "1d8",
+    "question": "What is the slashing damage die for a longsword?"
+  },
+  {
+    "book": 1,
+    "start": 203543,
+    "length": 81,
+    "offset": 203610,
+    "answer": "30 feet",
+    "question": "How far away can the visible unoccupied space where the illusion appears be?"
+  },
+  {
+    "book": 1,
+    "start": 1058359,
+    "length": 133,
+    "offset": 1058428,
+    "answer": "2d4",
+    "question": "When a 5-foot cube of webs burns away, what fire damage dice apply to a creature starting its turn in the fire?"
+  },
+  {
+    "book": 2,
+    "start": 729676,
+    "length": 99,
+    "offset": 729745,
+    "answer": "2 rounds",
+    "question": "How many rounds of acid damage does the behir's Swallow trait assume for one swallowed creature?"
+  },
+  {
+    "book": 2,
+    "start": 646653,
+    "length": 129,
+    "offset": 646694,
+    "answer": "1d10",
+    "question": "Which die determines the duration in minutes of short-term madness?"
+  },
+  {
+    "book": 2,
+    "start": 676808,
+    "length": 103,
+    "offset": 676902,
+    "answer": "6 rounds",
+    "question": "What is the usual upper limit in rounds for a longer dynamite fuse?"
+  },
+  {
+    "book": 2,
+    "start": 45367,
+    "length": 179,
+    "offset": 45396,
+    "answer": "180 miles",
+    "question": "How many miles separate the two cities that are three hexes apart on the continent map in the example?"
+  },
+  {
+    "book": 2,
+    "start": 543372,
+    "length": 115,
+    "offset": 543474,
+    "answer": "1d4 + 6",
+    "question": "What dice and modifier determine the number of days a character gains inspiration at dawn as a training benefit?"
+  },
+  {
+    "book": 2,
+    "start": 411402,
+    "length": 154,
+    "offset": 411483,
+    "answer": "25 hit points",
+    "question": "How many hit points does a 10-foot-high, 10-foot-wide, 5-foot-thick hedge of razorvine have?"
+  },
+  {
+    "book": 2,
+    "start": 728225,
+    "length": 137,
+    "offset": 728286,
+    "answer": "1 round",
+    "question": "For how many rounds does the tiger's Pounce trait increase its effective damage in the monster design table?"
+  },
+  {
+    "book": 2,
+    "start": 516785,
+    "length": 84,
+    "offset": 516861,
+    "answer": "30 feet",
+    "question": "On a roll of 1 for Sentient Magic Item Senses, what range applies to hearing and normal vision?"
+  },
+  {
+    "book": 3,
+    "start": 201912,
+    "length": 124,
+    "offset": 202018,
+    "answer": "10 feet",
+    "question": "How long is each side of the level square covered by spilling the tiny metal balls from their pouch?"
+  },
+  {
+    "book": 3,
+    "start": 1283258,
+    "length": 85,
+    "offset": 1283322,
+    "answer": "4d8 + 4",
+    "question": "What is the hit point dice expression for a blink dog?"
+  },
+  {
+    "book": 3,
+    "start": 955972,
+    "length": 122,
+    "offset": 956073,
+    "answer": "5d8 + 5",
+    "question": "What is the bugbear's hit point formula?"
+  },
+  {
+    "book": 3,
+    "start": 42110,
+    "length": 146,
+    "offset": 42203,
+    "answer": "1 minute",
+    "question": "How much prayer and meditation time is required per spell level for each spell when preparing a new cleric spell list?"
+  },
+  {
+    "book": 3,
+    "start": 800854,
+    "length": 109,
+    "offset": 800942,
+    "answer": "10 feet",
+    "question": "How far can a creature move the fixed rod with a successful DC 30 Strength check?"
+  },
+  {
+    "book": 3,
+    "start": 622895,
+    "length": 145,
+    "offset": 623008,
+    "answer": "100 gp",
+    "question": "What is the cost in rare herbs and minerals per hit point when repairing a damaged simulacrum in an alchemical laboratory?"
+  },
+  {
+    "book": 3,
+    "start": 1196392,
+    "length": 130,
+    "offset": 1196476,
+    "answer": "120 feet",
+    "question": "How far can an otyugh transmit simple messages and images to a creature that understands a language?"
+  },
+  {
+    "book": 3,
+    "start": 465219,
+    "length": 87,
+    "offset": 465289,
+    "answer": "1d4",
+    "question": "Which die determines the extra damage dealt by the target's attacks with enlarged weapons?"
+  }
+]

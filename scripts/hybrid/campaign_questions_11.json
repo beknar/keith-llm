@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 484743,
+    "length": 85,
+    "offset": 484814,
+    "answer": "60 feet",
+    "question": "How far away can the visible boulders be when a galeb duhr magically animates them?"
+  },
+  {
+    "book": 0,
+    "start": 375159,
+    "length": 88,
+    "offset": 375184,
+    "answer": "6 miles",
+    "question": "How far from the dragon's lair do underwater plants take on dazzlingly brilliant hues?"
+  },
+  {
+    "book": 0,
+    "start": 250696,
+    "length": 226,
+    "offset": 250779,
+    "answer": "1d10",
+    "question": "Which die determines how many days a lemure killed in the Nine Hells normally takes to return to life?"
+  },
+  {
+    "book": 0,
+    "start": 233706,
+    "length": 98,
+    "offset": 233730,
+    "answer": "10 feet",
+    "question": "How close must the imp be for its master to share its Magic Resistance trait?"
+  },
+  {
+    "book": 0,
+    "start": 141964,
+    "length": 202,
+    "offset": 141985,
+    "answer": "60 feet",
+    "question": "How close to the cloaker must a non-aberration that hears its moan be to require the DC 13 Wisdom save?"
+  },
+  {
+    "book": 0,
+    "start": 86817,
+    "length": 145,
+    "offset": 86927,
+    "answer": "15 feet",
+    "question": "How much movement does it cost a swallowed creature to escape a dead behir's corpse?"
+  },
+  {
+    "book": 0,
+    "start": 937249,
+    "length": 149,
+    "offset": 937363,
+    "answer": "30 feet",
+    "question": "How much movement must a swallowed creature use to escape the corpse of a tarrasque?"
+  },
+  {
+    "book": 0,
+    "start": 511562,
+    "length": 99,
+    "offset": 511580,
+    "answer": "60 feet",
+    "question": "When on the Material Plane, how far into the Ethereal Plane can the ghost see?"
+  },
+  {
+    "book": 1,
+    "start": 195797,
+    "length": 205,
+    "offset": 195839,
+    "answer": "30 feet",
+    "question": "How close must a visible attacker be for me to use my reaction to impose disadvantage with a flare of light?"
+  },
+  {
+    "book": 1,
+    "start": 361476,
+    "length": 81,
+    "offset": 361535,
+    "answer": "4d10",
+    "question": "What lightning damage dice apply to each of the up to three chosen creatures within 30 feet?"
+  },
+  {
+    "book": 1,
+    "start": 936250,
+    "length": 246,
+    "offset": 936309,
+    "answer": "2d4",
+    "question": "On a hit with the acid arrow, what damage dice apply at the end of the target's next turn?"
+  },
+  {
+    "book": 1,
+    "start": 886242,
+    "length": 68,
+    "offset": 886271,
+    "answer": "20 feet",
+    "question": "What is the maximum height of the warded area that I can shape as desired?"
+  },
+  {
+    "book": 1,
+    "start": 629440,
+    "length": 155,
+    "offset": 629479,
+    "answer": "10 miles",
+    "question": "What is the upper end of the suggested spacing between fresh mounts for covering larger distances?"
+  },
+  {
+    "book": 1,
+    "start": 525806,
+    "length": 51,
+    "offset": 525835,
+    "answer": "50 gp",
+    "question": "What is the price of a greatsword?"
+  },
+  {
+    "book": 1,
+    "start": 740386,
+    "length": 244,
+    "offset": 740491,
+    "answer": "500 feet",
+    "question": "How far away can a creature made with the spell be when I mentally command it as a bonus action?"
+  },
+  {
+    "book": 1,
+    "start": 804066,
+    "length": 76,
+    "offset": 804129,
+    "answer": "25 feet",
+    "question": "How deep must the body of water be if the effect requires it to be at least 50 feet square?"
+  },
+  {
+    "book": 2,
+    "start": 429343,
+    "length": 159,
+    "offset": 429452,
+    "answer": "2 hours",
+    "question": "For exhaustion purposes, how many hours does one hour swimming just below the 100-foot depth mark count as for a creature without a swimming speed?"
+  },
+  {
+    "book": 2,
+    "start": 624596,
+    "length": 146,
+    "offset": 624734,
+    "answer": "10 feet",
+    "question": "In the grid rule where diagonal squares alternate in cost, how much movement does the second diagonal square cost?"
+  },
+  {
+    "book": 2,
+    "start": 715610,
+    "length": 148,
+    "offset": 715683,
+    "answer": "3d12",
+    "question": "What slashing damage dice does a Huge giant roll with an appropriately sized greataxe before adding its Strength bonus?"
+  },
+  {
+    "book": 2,
+    "start": 675929,
+    "length": 164,
+    "offset": 676078,
+    "answer": "7d6",
+    "question": "Which dice determine fire damage from an exploding keg of gunpowder?"
+  },
+  {
+    "book": 2,
+    "start": 183645,
+    "length": 96,
+    "offset": 183677,
+    "answer": "1d6 + 6",
+    "question": "Which dice expression determines how many travelers the portal typically allows through before shutting down?"
+  },
+  {
+    "book": 2,
+    "start": 436137,
+    "length": 133,
+    "offset": 436254,
+    "answer": "9 hours",
+    "question": "What is the maximum number of hours a flying mount can fly per day?"
+  },
+  {
+    "book": 2,
+    "start": 71512,
+    "length": 235,
+    "offset": 71630,
+    "answer": "10 gp",
+    "question": "How much is one of Mirabar's black iron spindle-shaped trade bars worth in Mirabar?"
+  },
+  {
+    "book": 2,
+    "start": 203801,
+    "length": 217,
+    "offset": 203886,
+    "answer": "1 day",
+    "question": "What is the minimum stay in the Feywild before the DM can roll on the Feywild Time Warp table when a group leaves?"
+  },
+  {
+    "book": 3,
+    "start": 933225,
+    "length": 167,
+    "offset": 933316,
+    "answer": "2d10",
+    "question": "What dice determine a monster's assumed ammunition supply for a projectile weapon such as a bow?"
+  },
+  {
+    "book": 3,
+    "start": 280943,
+    "length": 208,
+    "offset": 281143,
+    "answer": "2 hours",
+    "question": "How long can a character spend standing watch during a long rest at most?"
+  },
+  {
+    "book": 3,
+    "start": 1195450,
+    "length": 104,
+    "offset": 1195533,
+    "answer": "2d8 + 6",
+    "question": "What is the hit point formula for an orc?"
+  },
+  {
+    "book": 3,
+    "start": 121924,
+    "length": 138,
+    "offset": 121980,
+    "answer": "5 feet",
+    "question": "What is the minimum spell range that Distant Spell can double for one sorcery point?"
+  },
+  {
+    "book": 3,
+    "start": 600315,
+    "length": 106,
+    "offset": 600411,
+    "answer": "2 minutes",
+    "question": "How long does it take to restore the target's severed fingers, legs or tails?"
+  },
+  {
+    "book": 3,
+    "start": 1167793,
+    "length": 169,
+    "offset": 1167858,
+    "answer": "30 feet",
+    "question": "How close must a polished surface be for a medusa to be affected by its own reflected gaze in bright light?"
+  },
+  {
+    "book": 3,
+    "start": 252567,
+    "length": 122,
+    "offset": 252681,
+    "answer": "10 feet",
+    "question": "By how much does your speed drop when you first exceed five times your Strength score and become encumbered?"
+  },
+  {
+    "book": 3,
+    "start": 1251420,
+    "length": 117,
+    "offset": 1251457,
+    "answer": "10 feet",
+    "question": "How close to the wraith must the humanoid that died violently within the last minute be for the wraith to target it?"
+  }
+]

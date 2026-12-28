@@ -1,0 +1,11 @@
+[
+  {
+    "index": 89,
+    "question_sha256": "bf83edb5261b208887acf8d1afb8cfad05aec83aed469029c543ed0b55889776",
+    "system": "dnd5e",
+    "id": "b3958d2e7d460dec27e3c271f884e32005b07652",
+    "offset": 23089,
+    "answer": "10 feet",
+    "reason": "Beyond Damage Dice describes the tijino poleaxe with the requested reach and adjacent-target restriction."
+  }
+]

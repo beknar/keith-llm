@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 971197,
+    "length": 56,
+    "offset": 971234,
+    "answer": "3d6",
+    "question": "Which dice determine how many wolves the vampire can call outdoors?"
+  },
+  {
+    "book": 0,
+    "start": 93280,
+    "length": 70,
+    "offset": 93340,
+    "answer": "1d10",
+    "question": "What die determines how many days the effects take to fade after the beholder dies?"
+  },
+  {
+    "book": 0,
+    "start": 905356,
+    "length": 88,
+    "offset": 905374,
+    "answer": "10 hit points",
+    "question": "How many hit points does the slaad regain at the start of its turn if it still has at least one hit point?"
+  },
+  {
+    "book": 0,
+    "start": 804048,
+    "length": 148,
+    "offset": 804182,
+    "answer": "10 hit points",
+    "question": "What is the minimum hit point total a Medium or larger jelly needs to split after lightning or slashing damage?"
+  },
+  {
+    "book": 0,
+    "start": 513767,
+    "length": 127,
+    "offset": 513819,
+    "answer": "24 hours",
+    "question": "How long is the target immune to a ghost's Possession after a successful saving throw or the end of the possession?"
+  },
+  {
+    "book": 0,
+    "start": 1090789,
+    "length": 169,
+    "offset": 1090876,
+    "answer": "1 hour",
+    "question": "How long does the poison last after a swarm of centipedes reduces a creature to zero hit points?"
+  },
+  {
+    "book": 0,
+    "start": 118695,
+    "length": 154,
+    "offset": 118821,
+    "answer": "2d6",
+    "question": "Which dice determine a bugbear's extra damage if it surprises a creature and hits during the first round?"
+  },
+  {
+    "book": 0,
+    "start": 992971,
+    "length": 122,
+    "offset": 993079,
+    "answer": "60 feet",
+    "question": "How far away can a xorn pinpoint precious metals and stones by scent?"
+  },
+  {
+    "book": 1,
+    "start": 527535,
+    "length": 60,
+    "offset": 527552,
+    "answer": "100 gp",
+    "question": "What is the price of a magnifying glass?"
+  },
+  {
+    "book": 1,
+    "start": 527266,
+    "length": 108,
+    "offset": 527308,
+    "answer": "50 gp",
+    "question": "How much does one vial of antitoxin cost?"
+  },
+  {
+    "book": 1,
+    "start": 1015803,
+    "length": 125,
+    "offset": 1015861,
+    "answer": "20 feet",
+    "question": "How far can you move the weapon as a bonus action before repeating the attack?"
+  },
+  {
+    "book": 1,
+    "start": 917712,
+    "length": 149,
+    "offset": 917756,
+    "answer": "20 feet",
+    "question": "By how much can you change the target's altitude in either direction on your turn?"
+  },
+  {
+    "book": 1,
+    "start": 1127490,
+    "length": 126,
+    "offset": 1127532,
+    "answer": "20 feet",
+    "question": "How near must the creature chosen by a quasit be to risk becoming frightened on a failed Wisdom save?"
+  },
+  {
+    "book": 1,
+    "start": 198790,
+    "length": 97,
+    "offset": 198842,
+    "answer": "30 feet",
+    "question": "How far away can a beast or plant creature that sees you be and still need to make the Wisdom save?"
+  },
+  {
+    "book": 1,
+    "start": 526239,
+    "length": 48,
+    "offset": 526270,
+    "answer": "1d6",
+    "question": "What piercing damage does a shortsword deal?"
+  },
+  {
+    "book": 1,
+    "start": 316654,
+    "length": 164,
+    "offset": 316719,
+    "answer": "30 feet",
+    "question": "How far away can you locate an invisible creature that isn't hidden from you if you aren't blinded or deafened?"
+  },
+  {
+    "book": 2,
+    "start": 587519,
+    "length": 190,
+    "offset": 587590,
+    "answer": "2 miles",
+    "question": "What distance can characters usually see outdoors on a clear day before accounting for obstructions?"
+  },
+  {
+    "book": 2,
+    "start": 342488,
+    "length": 162,
+    "offset": 342513,
+    "answer": "1d4",
+    "question": "Which die sets the number of hours spent following tracks before encountering gnolls or finding their corpses?"
+  },
+  {
+    "book": 2,
+    "start": 71067,
+    "length": 145,
+    "offset": 71144,
+    "answer": "10 gp",
+    "question": "How much is a two-pound bar of silver worth?"
+  },
+  {
+    "book": 2,
+    "start": 402135,
+    "length": 145,
+    "offset": 402212,
+    "answer": "6 miles",
+    "question": "How many miles does a hex represent on a kingdom-scale map used for a journey of several days?"
+  },
+  {
+    "book": 2,
+    "start": 402694,
+    "length": 172,
+    "offset": 402741,
+    "answer": "50 miles",
+    "question": "How far across is the wilderness area that can support roughly half a dozen monster lairs and one apex predator?"
+  },
+  {
+    "book": 2,
+    "start": 424212,
+    "length": 143,
+    "offset": 424244,
+    "answer": "1d4 + 2",
+    "question": "What dice expression determines the number of bullies harassing an out-of-towner?"
+  },
+  {
+    "book": 2,
+    "start": 715234,
+    "length": 151,
+    "offset": 715297,
+    "answer": "1d12",
+    "question": "What slashing damage die does a Medium monster roll for a greataxe before adding its Strength modifier?"
+  },
+  {
+    "book": 2,
+    "start": 587817,
+    "length": 165,
+    "offset": 587856,
+    "answer": "40 miles",
+    "question": "How far can characters see from a mountain or tall hill on a clear day?"
+  },
+  {
+    "book": 3,
+    "start": 547541,
+    "length": 175,
+    "offset": 547652,
+    "answer": "100 feet",
+    "question": "What is the maximum distance to the container when returning to it from a possessed host body?"
+  },
+  {
+    "book": 3,
+    "start": 507821,
+    "length": 151,
+    "offset": 507878,
+    "answer": "10 feet",
+    "question": "How close to the guardian must a hostile creature move for the first time on a turn to trigger a Dexterity save?"
+  },
+  {
+    "book": 3,
+    "start": 1321201,
+    "length": 76,
+    "offset": 1321260,
+    "answer": "1d6",
+    "question": "What is the hit point formula for a jackal?"
+  },
+  {
+    "book": 3,
+    "start": 777205,
+    "length": 134,
+    "offset": 777325,
+    "answer": "2 feet",
+    "question": "How small across can distant objects be for you to make out details under clear visibility?"
+  },
+  {
+    "book": 3,
+    "start": 517796,
+    "length": 91,
+    "offset": 517873,
+    "answer": "70 hit points",
+    "question": "How many hit points does the surge of positive energy restore to the creature?"
+  },
+  {
+    "book": 3,
+    "start": 785962,
+    "length": 83,
+    "offset": 786007,
+    "answer": "2d6",
+    "question": "How much extra fire damage does the sword deal when it hits a target while ablaze?"
+  },
+  {
+    "book": 3,
+    "start": 1357252,
+    "length": 141,
+    "offset": 1357370,
+    "answer": "10d8 + 20",
+    "question": "What is the hit point formula for a bandit captain?"
+  },
+  {
+    "book": 3,
+    "start": 796065,
+    "length": 189,
+    "offset": 796086,
+    "answer": "60 feet",
+    "question": "Within what distance of the helm must other creatures make the Dexterity saving throw to avoid a radiant beam?"
+  }
+]

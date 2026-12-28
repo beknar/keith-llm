@@ -1,7 +1,7 @@
 """Compare prompts with identical evidence for both questions of each pair."""
 
 import json
-from argparse import Namespace
+from argparse import ArgumentParser, Namespace
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -41,12 +41,29 @@ def pairs():
 
 def main():
     cases = list(pairs())
-    ckpt = Path("checkpoints/correction3/evidence/best.pt")
-    if fingerprint(ckpt) != "239438a5702543e15533b36972d38250ac01f8689e5f32db3263b72fd799945a":
+    parser = ArgumentParser()
+    parser.add_argument("--matched", action="store_true")
+    matched = parser.parse_args().matched
+    base = Path("checkpoints/correction3/evidence")
+    ckpt = (base.parent / "matched" if matched else base) / "best.pt"
+    if (
+        fingerprint(base / "best.pt")
+        != "239438a5702543e15533b36972d38250ac01f8689e5f32db3263b72fd799945a"
+    ):
         raise ValueError("unexpected checkpoint")
     model, tok, _, _ = _inference(
         Namespace(ckpt=ckpt, device="cuda", tokenizer=TOKENIZER, allow_unverified=False)
     )
+
+    def generate(prompt):
+        return chat_once(model, tok, prompt, max_new_tokens=32, temperature=0).strip()
+
+    report = compare_pairs(cases, generate, base / "pairs.json" if matched else None)
+    print(report["counts"])
+    (ckpt.parent / "pairs.json").write_text(json.dumps(report, indent=2))
+
+
+def compare_pairs(cases, generate, baseline):
     rows = []
     counts = defaultdict(Counter)
     for ctx, r, n in cases:
@@ -58,7 +75,7 @@ def main():
                     if mode == "cited"
                     else ctx + "\n\n" + q + " Quote only the answer from the passage."
                 )
-                return chat_once(model, tok, prompt, max_new_tokens=32, temperature=0).strip()
+                return generate(prompt)
 
             positive = ask(r["question"])
             negative = ask(n["question"])
@@ -73,8 +90,11 @@ def main():
             rows.append(
                 dict(mode=mode, ids=[r["source"], n["id"]], positive=positive, negative=negative)
             )
-    print(counts)
-    (ckpt.parent / "pairs.json").write_text(json.dumps(dict(counts=counts, rows=rows), indent=2))
+    if baseline:
+        original = json.loads(baseline.read_text())["rows"]
+        if [(r["ids"], r["mode"]) for r in original] != [(r["ids"], r["mode"]) for r in rows]:
+            raise ValueError("paired questions changed")
+    return dict(counts=counts, rows=rows)
 
 
 if __name__ == "__main__":

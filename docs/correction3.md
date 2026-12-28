@@ -465,3 +465,238 @@ in notes. Keep the frozen baseline intact. Re-score a separately versioned
 reviewed set before deciding on another pilot. For a future pilot,
 use matched answerable and unsupported questions from training groups
 only, and evaluate against the unchanged pairs and wrong-system controls.
+
+### Accepted answer set re-score
+
+The user accepted all 23 answers in the local
+`data/correction3/answers.csv`. Preserve those answers as provided in
+`data/correction3/reviewed-v1.jsonl`. Its answer file SHA-256 is
+`b09afa0027a0e05ae5f45a9273475dd655dcebf00c1fc7a08fa55f42878e89c1`,
+and reviewed set SHA-256 is
+`7281447f2ec7086fd0c3857e115058be6f886946f53e84a705eafb7613d5c071`.
+The CSV was decoded as Windows-1252 because several apostrophes are
+encoded in that charset.
+
+Re-score using `scripts/correction3/score_reviewed.py`. The evidence
+pilot exactly matched 6/23 expected answers with the supplied passages
+and attached the expected source for those 6. With live retrieval it
+matched 5/23 expected answers, but only 2/23 included the expected source.
+The authored baseline abstained on all 23 questions in both conditions.
+These measures use the accepted answer text exactly, including
+explanatory answers.
+
+Do not train against this set yet. Some accepted answers contradict the
+cited passage and quantity. This means optimizing the model against them
+could teach unsupported claims. The re-score is complete, but the next
+training-data step needs a decision on which source should define the
+ground truth when an accepted answer and its cited passage disagree.
+
+### Source-defined ground truth and reviewed-v2 re-score
+
+The user resolved the ground-truth question. Use the cited passage and
+quantity. Keep the accepted free-text answer in
+`data/correction3/reviewed-v2.jsonl` as an audit field and use the
+verified frozen quantity as `expected`. The original 23 accepted answers
+are retained without modification. Six matched the source quantity as
+written. The other 17 remain accepted user responses, but are not the
+answer key for this source-grounded evaluation.
+
+Source IDs, systems, sentences, and quantities were checked against the
+frozen lookup records. The source-grounded set SHA-256 is
+`a24feb6b7b5333d0306fc477f86566f88e9c70a5e8ca37b3101ef0c625873219`.
+Re-score both checkpoints with:
+
+```bash
+.venv/bin/python scripts/correction3/score_reviewed.py \
+  --ckpt checkpoints/correction3/evidence/best.pt \
+  --out checkpoints/correction3/evidence/reviewed-v2.json
+.venv/bin/python scripts/correction3/score_reviewed.py \
+  --ckpt checkpoints/correction3/authored/best.pt \
+  --out checkpoints/correction3/authored/reviewed-v2.json
+```
+
+| Checkpoint and evidence | Exact answer | Exact answer and source |
+|---|---:|---:|
+| Evidence, supplied passage | 23/23 | 23/23 |
+| Evidence, live search | 10/23 | 7/23 |
+| Authored, supplied passage | 0/23 | 0/23 |
+| Authored, live search | 0/23 | 0/23 |
+
+The gap points to search as the immediate bottleneck on this small
+accepted set. The paired diagnostic remains poor, so do not start another
+answerability training run from these 23 rows. The next bounded experiment
+can focus on retrieval ranking and query coverage, with the 94 unchanged
+answerable/unsupported pairs and wrong-system controls as regression
+tests. Keep strict system scoping and require source-verified answers.
+
+### Sentence ranking and matched question pilot
+
+Use the cited quantity as recorded, including dice expressions that omit
+units. All 23 reference sentences occur in their original training documents.
+An earlier candidate lookup retained only one sentence per document and
+incorrectly flagged mismatches. Six sentences also appear in other documents
+within the same system. Preserve the expected document ID for strict scoring.
+Record duplicates separately to explain differences between quantity and
+citation scores. Keep the reviewed rows out of training.
+
+For quantity questions, retrieve up to twenty candidates using relaxed
+search within the requested system and optional document. Score individual
+sentences containing digits by the sum of inverse frequency weights of
+matching terms. Require at least three terms and 40% of the query weight.
+Pass only the highest scoring sentence to the citation model. This is
+available with `--ranked-quantity --cited` in `keith_llm.retrieval`.
+The default search stays strict. The experiment changes context length
+as well as ranking, so it cannot isolate the effect of ranking alone.
+
+With the evidence checkpoint, four relaxed passages yielded 7/23 exact
+answers with the expected document. Sentence ranking yielded 16/23.
+The three other accepted answers each had the correct quantity in a
+different document containing the same sentence. Wrong-system responses
+fell from five to one. All returned offsets were checked against the
+original documents. The 23 questions have been used in development.
+These scores do not establish performance on independent questions.
+
+To address false abstention, pair 1,024 previously used training positives
+with fresh annotated unsupported questions from the same paragraphs in
+the pinned SQuAD 2.0 training shard. Add 256 general replay examples
+and 256 supported RPG examples. Keep the 591 validation rows unchanged.
+Continue from the evidence checkpoint for one epoch at 5e-6, batch four,
+selecting by validation loss every 160 updates. The 640 updates took
+58 seconds. Update 320 had the lowest loss at 0.400630, above the
+parent's 0.395591. Check all 94 original paired question IDs and both
+prompts before comparing. Keep the corpus test sealed.
+
+Run from the repository root with private inputs and fresh pilot output
+directories. The answer importer verifies existing versioned files.
+
+```bash
+umask 077
+.venv/bin/python scripts/correction3/apply_answers.py
+.venv/bin/python scripts/correction3/audit_reviewed.py
+.venv/bin/python scripts/correction3/ranking.py checkpoints/correction3/evidence
+.venv/bin/python scripts/correction3/matched.py
+bash scripts/correction3/matched.sh
+```
+
+### Matched pilot decision
+
+Private checkpoint `checkpoints/correction3/matched/best.pt` has SHA-256
+`5ebef3b60a64b2cc3806e3023b8aad484e922155fd46e9aaa0ffd7af2a795727`.
+The launch script pins the parent, training set and validation set.
+
+| Measure | Evidence parent | Matched pilot |
+|---|---:|---:|
+| Cited pairs both correct | 3/94 | 0/94 |
+| Cited false abstentions | 76/94 | 79/94 |
+| Cited correct abstentions | 75/94 | 78/94 |
+| Quote pairs both correct | 3/94 | 2/94 |
+| Supplied RPG sentence correct | 23/23 | 19/23 |
+| Four passages correct with expected source | 7/23 | 5/23 |
+| Ranked sentence correct with expected source | 16/23 | 13/23 |
+| Ranked wrong-system answers accepted | 1/23 | 2/23 |
+| Grouped validation loss | 3.0612 | 3.0658 |
+| Greedy release probes passed | 2/9 | 3/9 |
+
+Retain the evidence parent for retrieval experiments. The matched pilot
+increased abstention on both kinds of questions. Its extra greedy probe
+pass leaves it below the required eight, with weapons, recall and overlap
+still failing. Do not expand this recipe.
+
+Each sampled setting passed 4/9. Greedy matched 171/224 familiar questions
+and 31/240 unfamiliar questions with 1/120 complete pairs. The evidence
+parent had 172, 34 and zero respectively. On the general challenge,
+exact cited positives fell from 10/157 to 3/157. Explicit abstentions on
+unsupported questions rose from 135/156 to 136/156.
+
+The next project decision is whether to benchmark a separately pretrained
+instruction model as a potential replacement foundation. Recommend a
+local comparison on the same probes, paired questions and retrieval
+controls before investing in more training. If training from scratch
+remains essential, retain Keith and plan a new pretraining experiment
+with independent data and an explicit compute budget.
+
+## Option A — local pretrained instruction model comparison
+
+Benchmark the installed Mistral 7.2B Q4_K_M model in Ollama 0.32.13.
+The local tag is `mistral:latest` with manifest digest
+`6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf`.
+Ollama reported 5.0 GB resident on the GPU with a 4,096-token context.
+Use the native chat template, no added system message, and the existing
+Keith decoding settings and response limits. Use all four settings for
+the nine release probes and greedy decoding for the other comparisons.
+Model tokenizers, prompt wrappers and sampling implementations differ.
+Scores measure the local systems as configured. Pretraining overlap with
+public comprehension examples is unknown.
+
+The runners check the model digest and frozen input identities. They use
+the same graders, paired question IDs, citation filter, wrong-system
+controls and offset verification. Exact scoring retains explanatory
+text. Save raw responses locally in `checkpoints/correction3/mistral-v1`.
+The runners skip completed reports, so use a fresh output directory for
+an independent repeat.
+
+```bash
+umask 077
+.venv/bin/python scripts/correction3/foundation.py
+.venv/bin/python scripts/correction3/foundation_grounding.py
+```
+
+The first run gave verbose explanations on tasks graded by exact match.
+In a second exploratory run, prepend one fixed instruction requesting
+a minimal response in the specified format, including required citations
+and fallback wording. Apply the same prefix to every current user prompt,
+including creative and paraphrase tasks. This may hurt open-ended tasks.
+Use the original graders throughout. The prefix was chosen after observing
+the first results, so validate it on fresh prompts before deployment.
+
+```bash
+KEITH_CONCISE=1 .venv/bin/python scripts/correction3/foundation.py
+KEITH_CONCISE=1 .venv/bin/python scripts/correction3/foundation_grounding.py
+```
+
+Mistral with the prefix scored 24/40 on intervals, 33/40 on exceptions,
+27/40 on handoffs, 35/40 on aliases, 40/40 on routes and 38/40 on
+reserved seats. The prefix improved exact format compliance from 0/240
+to 221/240. Exact match mixes reasoning and formatting. For example,
+the original model sometimes explained a correct yes or no answer and
+received no credit. It also made arithmetic errors. All eight combinations
+of prompt and decoding setting missed the required weapons probe.
+
+| Measure | Keith evidence | Mistral | Mistral concise |
+|---|---:|---:|---:|
+| Best release probes | 3/9 | 5/9 | 6/9 |
+| Familiar exact | 172/224 | 7/224 | 84/224 |
+| Unfamiliar exact | 34/240 | 0/240 | 197/240 |
+| Complete transfer pairs | 0/120 | 0/120 | 84/120 |
+| Supplied RPG sentence with source | 23/23 | 1/23 | 9/23 |
+| Four passages with source | 7/23 | 0/23 | 4/23 |
+| Ranked sentence with source | 16/23 | 1/23 | 7/23 |
+| Ranked wrong-system accepted | 1/23 | 0/23 | 1/23 |
+| Cited positive exact | 6/94 | 4/94 | 31/94 |
+| Cited unsupported exact fallback | 75/94 | 0/94 | 0/94 |
+| Cited pairs both correct | 3/94 | 0/94 | 0/94 |
+
+The exact fallback count understates some abstention behavior. The phrase
+“insufficient evidence” occurred in 41/94 unsupported cited responses
+without the prefix and 18/94 with it, including replies that appended a
+citation. Treat this as a wording diagnostic only. The original Mistral
+model also produced almost no accepted ranked answers, making its zero
+wrong-system acceptances weak evidence of reliability.
+
+Keep Keith as the retrieval baseline. The concise candidate clears the
+proposed transfer and complete-pair targets but falls short on familiar
+tasks, citations and release probes. Do not replace or publish Keith on
+these results. The next architecture decision is whether to evaluate a
+two-model system. A bounded comparison could use Mistral for general
+instructions and Keith for source extraction. Route using the user prompt
+alone and count routing errors on an independent mixed set. Include
+latency and GPU memory in the comparison. Keep the release gate unchanged.
+
+## Hybrid implementation
+
+The [local hybrid pilot](hybrid.md) implements deterministic routing,
+a unified loopback API, Keith citation checks and a trained Mistral
+adapter. On the same NF4 foundation the adapter improved familiar exact
+answers from 58 to 146 of 224 and unfamiliar answers from 194 to 212 of
+240. The release gate remains closed at 6/9, including a missed weapons
+probe. No sealed corpus test was used.

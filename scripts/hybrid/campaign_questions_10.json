@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 83286,
+    "length": 138,
+    "offset": 83329,
+    "answer": "30 feet",
+    "question": "How close must the basilisk's reflection be in bright light for it to mistake itself for a rival?"
+  },
+  {
+    "book": 0,
+    "start": 625072,
+    "length": 86,
+    "offset": 625149,
+    "answer": "24 hours",
+    "question": "How long does a successful save grant immunity to this harpy's song?"
+  },
+  {
+    "book": 0,
+    "start": 1057547,
+    "length": 63,
+    "offset": 1057603,
+    "answer": "1 hour",
+    "question": "How long can an octopus hold its breath out of water?"
+  },
+  {
+    "book": 0,
+    "start": 158302,
+    "length": 89,
+    "offset": 158372,
+    "answer": "5 feet",
+    "question": "How much movement must a darkmantle spend to detach itself from a target on its turn?"
+  },
+  {
+    "book": 0,
+    "start": 966777,
+    "length": 110,
+    "offset": 966842,
+    "answer": "5 feet",
+    "question": "What is a vampire's walking speed in bat form?"
+  },
+  {
+    "book": 0,
+    "start": 967916,
+    "length": 144,
+    "offset": 968036,
+    "answer": "2 hours",
+    "question": "How long does a vampire at zero hit points in mist form have to reach its resting place before being destroyed?"
+  },
+  {
+    "book": 0,
+    "start": 241553,
+    "length": 134,
+    "offset": 241598,
+    "answer": "20 hit points",
+    "question": "How many hit points does each animated chain with AC 20 have?"
+  },
+  {
+    "book": 0,
+    "start": 646491,
+    "length": 229,
+    "offset": 646573,
+    "answer": "300 feet",
+    "question": "How far away can an intellect devourer sense a creature with Intelligence 3 or higher through barriers if mind blank doesn't protect it?"
+  },
+  {
+    "book": 1,
+    "start": 664377,
+    "length": 177,
+    "offset": 664494,
+    "answer": "10 feet",
+    "question": "In the Extra Attack example, how far does the fighter move before making the first attack?"
+  },
+  {
+    "book": 1,
+    "start": 751411,
+    "length": 175,
+    "offset": 751442,
+    "answer": "2d6",
+    "question": "What necrotic damage dice apply on a failed save that prevents the target from taking reactions until its next turn?"
+  },
+  {
+    "book": 1,
+    "start": 950301,
+    "length": 144,
+    "offset": 950407,
+    "answer": "100 feet",
+    "question": "How much does the cube's size increase per slot level beyond fourth when cast with a fifth-level or higher slot?"
+  },
+  {
+    "book": 1,
+    "start": 525460,
+    "length": 62,
+    "offset": 525499,
+    "answer": "25 gp",
+    "question": "How much does a shortbow cost?"
+  },
+  {
+    "book": 1,
+    "start": 429984,
+    "length": 111,
+    "offset": 429988,
+    "answer": "2d4",
+    "question": "Which dice did Tika roll for the weight example where she gained an extra 36 pounds?"
+  },
+  {
+    "book": 1,
+    "start": 528337,
+    "length": 49,
+    "offset": 528349,
+    "answer": "50 feet",
+    "question": "What length of silk rope does the equipment table list for 10 gp?"
+  },
+  {
+    "book": 1,
+    "start": 804988,
+    "length": 154,
+    "offset": 805064,
+    "answer": "2d8",
+    "question": "What bludgeoning damage dice apply the first time an object enters the vortex on a turn?"
+  },
+  {
+    "book": 1,
+    "start": 524963,
+    "length": 57,
+    "offset": 525003,
+    "answer": "1d6",
+    "question": "Which die determines a javelin's piercing damage?"
+  },
+  {
+    "book": 2,
+    "start": 481477,
+    "length": 184,
+    "offset": 481564,
+    "answer": "6d10",
+    "question": "On the magical explosion result for Potion Miscibility, what force damage dice apply to the mixer?"
+  },
+  {
+    "book": 2,
+    "start": 479114,
+    "length": 243,
+    "offset": 479255,
+    "answer": "100 feet",
+    "question": "What distance must an item exceed for at least 24 hours for separation to end a creature's attunement?"
+  },
+  {
+    "book": 2,
+    "start": 242094,
+    "length": 176,
+    "offset": 242256,
+    "answer": "30 feet",
+    "question": "Under Power of the Mind on Limbo, how far away can a visible object be for a creature to move it with an Intelligence check?"
+  },
+  {
+    "book": 2,
+    "start": 590261,
+    "length": 93,
+    "offset": 590270,
+    "answer": "10 minutes",
+    "question": "How long does it take to find a trail in a confined area such as a dungeon?"
+  },
+  {
+    "book": 2,
+    "start": 587710,
+    "length": 106,
+    "offset": 587756,
+    "answer": "1 mile",
+    "question": "What is the normal maximum visibility in rain?"
+  },
+  {
+    "book": 2,
+    "start": 677199,
+    "length": 197,
+    "offset": 677220,
+    "answer": "20 feet",
+    "question": "How close to an exploding fragmentation grenade must a creature be to make the Dexterity saving throw?"
+  },
+  {
+    "book": 2,
+    "start": 673093,
+    "length": 84,
+    "offset": 673143,
+    "answer": "8 hours",
+    "question": "How long is a short rest under Gritty Realism?"
+  },
+  {
+    "book": 2,
+    "start": 71818,
+    "length": 84,
+    "offset": 71857,
+    "answer": "10 gp",
+    "question": "How much is a Gond bell worth in ordinary trade outside a temple?"
+  },
+  {
+    "book": 3,
+    "start": 1000531,
+    "length": 108,
+    "offset": 1000617,
+    "answer": "8d8 + 16",
+    "question": "What dice expression determines a doppelganger's hit points?"
+  },
+  {
+    "book": 3,
+    "start": 536996,
+    "length": 161,
+    "offset": 537084,
+    "answer": "10 minutes",
+    "question": "How long is arcane lock suppressed so that the target can be opened and shut normally?"
+  },
+  {
+    "book": 3,
+    "start": 742487,
+    "length": 124,
+    "offset": 742541,
+    "answer": "10 minutes",
+    "question": "How much total use of the boots' property causes their magic to stop working until you finish a long rest?"
+  },
+  {
+    "book": 3,
+    "start": 835309,
+    "length": 153,
+    "offset": 835401,
+    "answer": "1d4 + 1",
+    "question": "Which dice expression determines the number of doses in a glass jar of Restorative Ointment?"
+  },
+  {
+    "book": 3,
+    "start": 1325632,
+    "length": 80,
+    "offset": 1325691,
+    "answer": "2d8 + 2",
+    "question": "What is the hit point formula for a mule?"
+  },
+  {
+    "book": 3,
+    "start": 122495,
+    "length": 168,
+    "offset": 122555,
+    "answer": "1 minute",
+    "question": "What is the shortest spell duration eligible for Extended Spell?"
+  },
+  {
+    "book": 3,
+    "start": 197029,
+    "length": 86,
+    "offset": 197079,
+    "answer": "20 feet",
+    "question": "What is the normal range of an improvised thrown weapon?"
+  },
+  {
+    "book": 3,
+    "start": 771310,
+    "length": 138,
+    "offset": 771341,
+    "answer": "15 feet",
+    "question": "How long is each side of the cube of water that the dust turns into a single marble-sized pellet?"
+  }
+]

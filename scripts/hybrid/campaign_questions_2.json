@@ -1,0 +1,258 @@
+[
+  {
+    "book": 0,
+    "start": 647782,
+    "length": 93,
+    "offset": 647844,
+    "answer": "10 feet",
+    "question": "How close must a visible creature with a brain be for an intellect devourer to target it?"
+  },
+  {
+    "book": 0,
+    "start": 944361,
+    "length": 79,
+    "offset": 944426,
+    "answer": "60 feet",
+    "question": "How far from a treant can the one or two trees it magically animates be?"
+  },
+  {
+    "book": 0,
+    "start": 667423,
+    "length": 132,
+    "offset": 667507,
+    "answer": "60 feet",
+    "question": "What is the maximum distance a kraken can throw a grappled creature in a random direction?"
+  },
+  {
+    "book": 0,
+    "start": 1063233,
+    "length": 64,
+    "offset": 1063250,
+    "answer": "30 feet",
+    "question": "What is the length of a giant shark normally found in deep oceans?"
+  },
+  {
+    "book": 0,
+    "start": 874115,
+    "length": 143,
+    "offset": 874135,
+    "answer": "60 feet",
+    "question": "How far away can a creature hear a satyr's pipes and still be required to make the Wisdom save?"
+  },
+  {
+    "book": 0,
+    "start": 865393,
+    "length": 119,
+    "offset": 865483,
+    "answer": "4 hours",
+    "question": "How long can the sahuagin go between submersions to avoid suffocating?"
+  },
+  {
+    "book": 0,
+    "start": 516622,
+    "offset": 516682,
+    "answer": "22",
+    "length": 68,
+    "question": "How many hit points does a ghoul have?"
+  },
+  {
+    "book": 0,
+    "start": 80255,
+    "offset": 80303,
+    "answer": "12",
+    "length": 71,
+    "question": "What is the armor class of a banshee?"
+  },
+  {
+    "book": 1,
+    "start": 756478,
+    "length": 98,
+    "offset": 756561,
+    "answer": "2d6",
+    "question": "What dice expression determines the hit points restored to one creature in the aura as a bonus action?"
+  },
+  {
+    "book": 1,
+    "start": 913506,
+    "length": 102,
+    "offset": 913567,
+    "answer": "300 feet",
+    "question": "How far away can the loud knock emanating from the target object be heard?"
+  },
+  {
+    "book": 1,
+    "start": 536014,
+    "length": 92,
+    "offset": 536098,
+    "answer": "60 feet",
+    "question": "How much additional distance does the dim light of a bullseye lantern cover beyond its bright cone?"
+  },
+  {
+    "book": 1,
+    "start": 298185,
+    "length": 142,
+    "offset": 298313,
+    "answer": "30 feet",
+    "question": "Within what distance of you is a turned creature forbidden to move willingly?"
+  },
+  {
+    "book": 1,
+    "start": 535858,
+    "length": 83,
+    "offset": 535933,
+    "answer": "30 feet",
+    "question": "How far does a lamp cast dim light beyond its bright radius?"
+  },
+  {
+    "book": 1,
+    "start": 1048038,
+    "length": 107,
+    "offset": 1048108,
+    "answer": "60 feet",
+    "question": "What distance from you must a commanded servant exceed for the task to end the spell?"
+  },
+  {
+    "book": 1,
+    "start": 654286,
+    "length": 109,
+    "offset": 654299,
+    "answer": "24 hours",
+    "question": "How long does the advantage on saving throws against one disease or poison currently affecting you last?"
+  },
+  {
+    "book": 1,
+    "start": 866349,
+    "length": 92,
+    "offset": 866387,
+    "answer": "5 feet",
+    "question": "How close to the sphere must a creature end its turn to trigger the Dexterity saving throw?"
+  },
+  {
+    "book": 2,
+    "start": 410438,
+    "length": 106,
+    "offset": 410531,
+    "answer": "10 feet",
+    "question": "How deep is a typical quicksand pit?"
+  },
+  {
+    "book": 2,
+    "start": 502692,
+    "length": 124,
+    "offset": 502807,
+    "answer": "24 hours",
+    "question": "How recently must fresh humanoid blood have been applied for the item's magical properties to function?"
+  },
+  {
+    "book": 2,
+    "start": 637202,
+    "length": 100,
+    "offset": 637245,
+    "answer": "10 feet",
+    "question": "How much movement can you spend to avoid razorvine instead of making the Dexterity save?"
+  },
+  {
+    "book": 2,
+    "start": 69166,
+    "length": 144,
+    "offset": 69273,
+    "answer": "1 gp",
+    "question": "What is the value of an electrum moon in Silverymoon itself?"
+  },
+  {
+    "book": 2,
+    "start": 677029,
+    "length": 86,
+    "offset": 677102,
+    "answer": "60 feet",
+    "question": "How far can a character throw a grenade by hand as an action?"
+  },
+  {
+    "book": 2,
+    "start": 584967,
+    "length": 68,
+    "offset": 585017,
+    "answer": "24 miles",
+    "question": "What distance can characters walk in a day at a normal pace?"
+  },
+  {
+    "book": 2,
+    "start": 414155,
+    "length": 105,
+    "offset": 414221,
+    "answer": "1d6",
+    "question": "Which die sets the hours spent getting back on course before the party's navigator can repeat the check?"
+  },
+  {
+    "book": 2,
+    "start": 763971,
+    "length": 54,
+    "offset": 763992,
+    "answer": "10 feet",
+    "question": "What distance does each passage extend beyond the starting area?"
+  },
+  {
+    "book": 3,
+    "start": 756551,
+    "length": 110,
+    "offset": 756620,
+    "answer": "30 feet",
+    "question": "How far can the hovering sword fly to return to your hand after its fourth attack?"
+  },
+  {
+    "book": 3,
+    "start": 1179628,
+    "length": 131,
+    "offset": 1179671,
+    "answer": "24 hours",
+    "question": "How long does a destroyed mummy lord with an intact heart take to gain a new body?"
+  },
+  {
+    "book": 3,
+    "start": 814152,
+    "length": 94,
+    "offset": 814227,
+    "answer": "6d6",
+    "question": "What psychic damage does someone unable to use a manual of golems take for trying to read it?"
+  },
+  {
+    "book": 3,
+    "start": 1143484,
+    "offset": 1143560,
+    "answer": "172",
+    "length": 92,
+    "question": "What is a hydra's hit point total?"
+  },
+  {
+    "book": 3,
+    "start": 1166511,
+    "offset": 1166597,
+    "answer": "17d8 + 51",
+    "length": 96,
+    "question": "What is the hit point formula for a medusa?"
+  },
+  {
+    "book": 3,
+    "start": 489767,
+    "offset": 489832,
+    "answer": "120 feet",
+    "length": 73,
+    "question": "What is the range of Fog Cloud?"
+  },
+  {
+    "book": 3,
+    "start": 442231,
+    "offset": 442291,
+    "answer": "1 action",
+    "length": 80,
+    "question": "What is the casting time of Detect Magic?"
+  },
+  {
+    "book": 3,
+    "start": 445422,
+    "offset": 445492,
+    "answer": "500 feet",
+    "length": 78,
+    "question": "How far is the listed range of Dimension Door?"
+  }
+]
